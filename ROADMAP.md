@@ -10,9 +10,9 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 1.2 Test mobile layouts, navigation and responsive tables
 - [ ] 1.3 Test every search, filter, export and company profile link
 - [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-work CI passed: run 46201615136; continue checking subsequent changes.
-- [ ] 1.5 Confirm consistent scoring methodologies — in progress: Four intelligence pages now share screening helpers; other legacy rankings still need review.
-- [ ] 1.6 Consolidate duplicated JavaScript into shared modules — in progress: intelligence-core.js centralizes six helpers across insurance, executive, map and research; static QA passed; runtime testing pending.
-- [ ] 1.7 Add automated browser-based functional tests — in progress: Playwright desktop/mobile smoke tests committed; initial runner failed at Chromium dependency installation; retry configured.
+- [ ] 1.5 Confirm consistent scoring methodologies — in progress: Five pages share exposure classification; evidence rankings remain explicitly distinct from provisional opportunity screening. Regression tests added.
+- [x] 1.6 Consolidate duplicated JavaScript into shared modules — implemented: Shared intelligence-core.js now used by five pages; static QA passed on earlier four-page refactor; final runtime verification tracked separately.
+- [ ] 1.7 Add automated browser-based functional tests — in progress: Browser installation failed twice; pinned Playwright container configured. Awaiting successful execution.
 - [ ] 1.8 Review performance, accessibility and error handling
 
 ## 2. Company database quality (Critical)
@@ -28,14 +28,14 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 3. Decision-maker and contact intelligence (Critical)
 
-- [ ] 3.1 Prioritize the 224 previously identified prospects
+- [x] 3.1 Prioritize the 224 previously identified prospects — implemented: Recalculated all 597 records using shared functions: 224 priority prospects, all with incomplete research; priority research queue exists.
 - [ ] 3.2 Identify publicly listed owners, presidents and CEOs
 - [ ] 3.3 Identify publicly listed CFOs, controllers and financial decision-makers
 - [ ] 3.4 Identify fleet, operations and risk management contacts
 - [ ] 3.5 Research missing official websites and business telephone numbers
 - [ ] 3.6 Record public business contact channels and professional profile links
 - [ ] 3.7 Assign verification status, source and last-reviewed date
-- [ ] 3.8 Create decision-maker research queue and track completion
+- [ ] 3.8 Create decision-maker research queue and track completion — in progress: Priority research queue exists; decision-maker-specific roles and completion tracking outstanding.
 
 ## 4. Geographic intelligence and geocoding (High)
 
