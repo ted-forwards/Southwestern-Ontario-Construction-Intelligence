@@ -253,7 +253,8 @@
         {
           "id": "6.1",
           "title": "Assess feasibility of 30–50 Ontario procurement sources",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "41 candidate sources inventoried; endpoint, licence and accessibility tests pending."
         },
         {
           "id": "6.2",
@@ -345,7 +346,8 @@
         {
           "id": "8.1",
           "title": "Develop detailed industry insurance exposure profiles",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Eight industry discovery profiles documented; detailed expansion and validation outstanding."
         },
         {
           "id": "8.2",
@@ -380,7 +382,8 @@
         {
           "id": "8.8",
           "title": "Develop practical insurance discovery questions",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "INSURANCE-DISCOVERY.md provides practical industry-specific questions and evidence rules."
         }
       ]
     },
@@ -690,12 +693,14 @@
         {
           "id": "15.4",
           "title": "Maintain procurement and research source registry",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "SOURCE-REGISTRY.md and data/procurement-sources.json establish maintained registry structure; individual source assessment tracked separately."
         },
         {
           "id": "15.5",
           "title": "Establish licensing, privacy and retention policies",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "GOVERNANCE.md proposes privacy, licence and retention policy; organizational approval pending."
         },
         {
           "id": "15.6",
@@ -711,7 +716,8 @@
         {
           "id": "15.8",
           "title": "Establish maintenance, testing and release process",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "GOVERNANCE.md documents maintenance, testing, release and rollback procedure."
         }
       ]
     }
