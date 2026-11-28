@@ -22,7 +22,8 @@
         {
           "id": "1.4",
           "title": "Review GitHub Actions results and resolve errors",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "Latest pre-work CI passed: run 46201615136; continue checking subsequent changes."
         },
         {
           "id": "1.5",
@@ -53,12 +54,14 @@
         {
           "id": "2.1",
           "title": "Audit all 597 records against a standardized schema",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "Audited 597 records against required field types, IDs, score sums and coordinate pairing; no issues in initial audit."
         },
         {
           "id": "2.2",
           "title": "Identify duplicates, alternate names and subsidiaries",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "No duplicate IDs or exact normalized names; alternate names and subsidiaries still need research."
         },
         {
           "id": "2.3",
@@ -83,12 +86,14 @@
         {
           "id": "2.7",
           "title": "Implement automated database quality checks before updates",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Expanded validator and CI integration committed; pre-update enforcement and execution verification outstanding."
         },
         {
           "id": "2.8",
           "title": "Create data dictionary and maintenance guide",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "DATA-DICTIONARY.md documents observed schema and maintenance procedure."
         }
       ]
     },
@@ -651,7 +656,8 @@
         {
           "id": "15.1",
           "title": "Create permanent Development Roadmap website tab",
-          "status": "implemented"
+          "status": "implemented",
+          "evidence": "Roadmap page and consistent navigation committed; static audit passed."
         },
         {
           "id": "15.2",
