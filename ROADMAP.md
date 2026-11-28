@@ -8,7 +8,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [ ] 1.1 Conduct live desktop browser review of all eight existing pages
 - [ ] 1.2 Test mobile layouts, navigation and responsive tables — in progress: Desktop and mobile smoke tests passed; visual layout and responsive table review outstanding.
-- [ ] 1.3 Test every search, filter, export and company profile link
+- [ ] 1.3 Test every search, filter, export and company profile link — in progress: Company profile smoke test added; broader filters and exports still need testing.
 - [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-work CI passed: run 46201615136; continue checking subsequent changes.
 - [ ] 1.5 Confirm consistent scoring methodologies — in progress: Five pages share exposure classification; evidence rankings remain explicitly distinct from provisional opportunity screening. Regression tests added.
 - [x] 1.6 Consolidate duplicated JavaScript into shared modules — implemented: Shared intelligence-core.js now used by five pages; static QA passed on earlier four-page refactor; final runtime verification tracked separately.
@@ -138,7 +138,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 13. Sales enablement tools (High)
 
-- [ ] 13.1 Build standardized downloadable company briefs
+- [ ] 13.1 Build standardized downloadable company briefs — in progress: Dedicated company.html profile by stable ID with print/save PDF and linked evidence; browser test added, downloadable standalone briefs not yet verified.
 - [ ] 13.2 Develop daily recommended prospect research list
 - [ ] 13.3 Create tailored introductory call preparation guides
 - [ ] 13.4 Generate company-specific insurance discovery questionnaires
@@ -161,8 +161,8 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 ## 15. Platform governance and documentation (High)
 
 - [x] 15.1 Create permanent Development Roadmap website tab — implemented: Roadmap page and consistent navigation committed; static audit passed.
-- [ ] 15.2 Publish detailed architecture diagram
-- [ ] 15.3 Document automated data collection workflows
+- [x] 15.2 Publish detailed architecture diagram — implemented: ARCHITECTURE.md includes Mermaid system diagram and data boundaries.
+- [x] 15.3 Document automated data collection workflows — implemented: ARCHITECTURE.md documents current automated workflows and known limitations.
 - [ ] 15.4 Maintain procurement and research source registry
 - [ ] 15.5 Establish licensing, privacy and retention policies
 - [ ] 15.6 Secure API credentials and review repository exposure
