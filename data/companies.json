@@ -197,8 +197,8 @@
     "sector": "Earthworks",
     "contact": "Not established; Public business phone: 519-424-2214",
     "owner": "Not verified",
-    "features": "$13.62M submitted bid for Innovation Park",
-    "website": "",
+    "features": "$13.62M submitted bid for Innovation Park Approximately 100 employees as of 2020; over 80 pieces of equipment reported on corporate website.",
+    "website": "https://vanrooyen.ca/",
     "source": "https://london.lillianskinner.ca/Meetings%2FInfrastructure%20and%20Corporate%20Services%20Committee%2F2025%2F02-24%2FAgenda_Revised.pdf",
     "tier": "A",
     "revenue": "Not estimated",
@@ -234,8 +234,17 @@
         "website": null,
         "source": "https://www.conestogaheavy.ca/members/members_byname_main.html",
         "status": "Source checked 2026-11-28; directory links not independently tested"
+      },
+      {
+        "website": "https://vanrooyen.ca/",
+        "phone": "519-424-2214",
+        "address": "714389 Middletown Line",
+        "city": "Woodstock",
+        "source": "https://vanrooyen.ca/",
+        "status": "Official corporate site checked"
       }
-    ]
+    ],
+    "websiteSource": "https://vanrooyen.ca/"
   },
   {
     "rank": 6,
@@ -1104,17 +1113,17 @@
     "name": "Pro Electric",
     "city": "London",
     "sector": "Mechanical / electrical",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-451-8740",
     "owner": "Not verified",
-    "features": "Private multi-trade contractor; 192–238 employees in city profile",
-    "website": "",
+    "features": "Private multi-trade contractor; 192–238 employees in city profile Privately owned multi-trade contractor established 1973.",
+    "website": "https://www.proelectric.com/",
     "source": "https://london.ca/sites/default/files/2025-06/Construction_NAICS23_Sector%20Profile_June%2010_2025-%20final.pdf",
     "tier": "A",
     "revenue": "$48–119M scenario",
     "value": "Not established",
     "why": "Review installation liability, equipment, fleet and subcontract bonds.",
     "id": "SOCI-0025",
-    "phone": "",
+    "phone": "519-451-8740",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 10,
     "scoreBreakdown": {
@@ -1132,7 +1141,20 @@
     "employeeEvidence": "Private multi-trade contractor; 192–238 employees in city profile",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://www.proelectric.com/",
+    "address": "347 Sovereign Road",
+    "addressSource": "https://www.proelectric.com/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.proelectric.com/",
+        "phone": "519-451-8740",
+        "address": "347 Sovereign Road",
+        "city": "London",
+        "source": "https://www.proelectric.com/",
+        "status": "Official corporate site checked"
+      }
+    ]
   },
   {
     "rank": 26,
@@ -2854,17 +2876,17 @@
     "name": "Dielco Industrial Contractors",
     "city": "London",
     "sector": "Industrial construction",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-685-2224",
     "owner": "Not verified",
-    "features": "150 London jobs in 2025 city profile",
-    "website": "",
+    "features": "150 London jobs in 2025 city profile Industrial millwrighting, rigging, piping and fabrication.",
+    "website": "https://dielco.com/contact-us/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "A",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Industrial site liability, equipment, installation and project surety.",
     "id": "SOCI-0063",
-    "phone": "",
+    "phone": "519-685-2224",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2882,24 +2904,37 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://dielco.com/contact-us/",
+    "address": "80 Enterprise Drive South",
+    "addressSource": "https://dielco.com/contact-us/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://dielco.com/contact-us/",
+        "phone": "519-685-2224",
+        "address": "80 Enterprise Drive South",
+        "city": "London",
+        "source": "https://dielco.com/contact-us/",
+        "status": "Official corporate site checked"
+      }
+    ]
   },
   {
     "rank": 64,
     "name": "Arcon Electric",
     "city": "London",
     "sector": "Mechanical / electrical",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-451-6699",
     "owner": "Not verified",
-    "features": "Notable employer in city construction profile",
-    "website": "",
+    "features": "Notable employer in city construction profile Electrical and mechanical contractor; corporate site states licensed, bonded and insured.",
+    "website": "https://www.arconelectric.ca/contact/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "B",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Installation floater, completed operations, fleet and subcontract bonding.",
     "id": "SOCI-0064",
-    "phone": "",
+    "phone": "519-451-6699",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2917,7 +2952,20 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://www.arconelectric.ca/contact/",
+    "address": "1065 Clarke Road",
+    "addressSource": "https://www.arconelectric.ca/contact/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.arconelectric.ca/contact/",
+        "phone": "519-451-6699",
+        "address": "1065 Clarke Road",
+        "city": "London",
+        "source": "https://www.arconelectric.ca/contact/",
+        "status": "Official corporate site checked"
+      }
+    ]
   },
   {
     "rank": 65,
