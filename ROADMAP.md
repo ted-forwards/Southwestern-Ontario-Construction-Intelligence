@@ -10,9 +10,9 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 1.2 Test mobile layouts, navigation and responsive tables
 - [ ] 1.3 Test every search, filter, export and company profile link
 - [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-work CI passed: run 46201615136; continue checking subsequent changes.
-- [ ] 1.5 Confirm consistent scoring methodologies
-- [ ] 1.6 Consolidate duplicated JavaScript into shared modules
-- [ ] 1.7 Add automated browser-based functional tests
+- [ ] 1.5 Confirm consistent scoring methodologies — in progress: Four intelligence pages now share screening helpers; other legacy rankings still need review.
+- [ ] 1.6 Consolidate duplicated JavaScript into shared modules — in progress: intelligence-core.js centralizes six helpers across insurance, executive, map and research; static QA passed; runtime testing pending.
+- [ ] 1.7 Add automated browser-based functional tests — in progress: Playwright desktop/mobile smoke tests committed; initial runner failed at Chromium dependency installation; retry configured.
 - [ ] 1.8 Review performance, accessibility and error handling
 
 ## 2. Company database quality (Critical)
@@ -39,10 +39,10 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 4. Geographic intelligence and geocoding (High)
 
-- [ ] 4.1 Standardize and validate 199 previously recorded street addresses
+- [ ] 4.1 Standardize and validate 199 previously recorded street addresses — in progress: Address worklist normalizes whitespace; factual address verification outstanding.
 - [ ] 4.2 Research 326 previously identified broad or unverified locations
 - [ ] 4.3 Select geocoding service with appropriate usage rights
-- [ ] 4.4 Build reusable Python geocoding workflow with caching
+- [ ] 4.4 Build reusable Python geocoding workflow with caching — in progress: Offline CSV export and reviewed GeoJSON import implemented in scripts/geocode_worklist.py; provider selection, caching and execution testing outstanding.
 - [ ] 4.5 Record match accuracy, source and verification status
 - [ ] 4.6 Generate verified business location GeoJSON
 - [ ] 4.7 Implement marker clustering and synchronized filters
