@@ -127,23 +127,23 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 12. Executive reporting (High)
 
-- [ ] 12.1 Generate automated weekly executive report
+- [ ] 12.1 Generate automated weekly executive report — in progress: Weekly generator, schedule and initial snapshot committed; scheduled execution and publication pending.
 - [ ] 12.2 Include new companies and researched contacts
 - [ ] 12.3 Include significant procurement and award developments
 - [ ] 12.4 Summarize priority ranking changes
-- [ ] 12.5 Report regional and industry research progress
-- [ ] 12.6 Generate downloadable PDF and CSV reports
+- [ ] 12.5 Report regional and industry research progress — in progress: Initial city and industry counts included; historical progress requires monitoring.
+- [ ] 12.6 Generate downloadable PDF and CSV reports — in progress: CSV baseline downloadable; dedicated PDF report not yet generated.
 - [ ] 12.7 Add monthly and quarterly trends
 - [ ] 12.8 Establish authorized delivery and distribution controls
 
 ## 13. Sales enablement tools (High)
 
-- [ ] 13.1 Build standardized downloadable company briefs — in progress: Dedicated company.html profile by stable ID with print/save PDF and linked evidence; browser test added, downloadable standalone briefs not yet verified.
+- [ ] 13.1 Build standardized downloadable company briefs — in progress: Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review.
 - [ ] 13.2 Develop daily recommended prospect research list
 - [ ] 13.3 Create tailored introductory call preparation guides
 - [ ] 13.4 Generate company-specific insurance discovery questionnaires
 - [ ] 13.5 Develop industry-specific outreach templates
-- [ ] 13.6 Create pre-meeting research checklist
+- [x] 13.6 Create pre-meeting research checklist — implemented: USER-GUIDE.md includes practical pre-meeting checklist.
 - [ ] 13.7 Add shortlisted prospect comparison tool
 - [ ] 13.8 Include CASL guidance and human outreach review
 
@@ -166,7 +166,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 15.4 Maintain procurement and research source registry
 - [ ] 15.5 Establish licensing, privacy and retention policies
 - [ ] 15.6 Secure API credentials and review repository exposure
-- [ ] 15.7 Create representative user guide
+- [x] 15.7 Create representative user guide — implemented: USER-GUIDE.md documents representative workflow and interpretation.
 - [ ] 15.8 Establish maintenance, testing and release process
 
 ## Implementation releases
