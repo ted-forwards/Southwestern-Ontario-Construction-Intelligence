@@ -178,7 +178,17 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "7074 Nauvoo Road",
-    "addressSource": "https://ldhca.com/ldhca-contractors/"
+    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-828-3641",
+        "address": "7074 Nauvoo Rd",
+        "city": "Warwick",
+        "website": "https://vanbree.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 5,
@@ -305,7 +315,17 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "7902 Birnam Line",
-    "addressSource": "https://ldhca.com/ldhca-contractors/"
+    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-828-3449",
+        "address": "7046 Nauvoo Road",
+        "city": "Warwick",
+        "website": "https://birnam.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 8,
@@ -1146,7 +1166,17 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "7908 Jariott Street",
-    "addressSource": "https://ldhca.com/ldhca-contractors/"
+    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "226-678-4715",
+        "address": "7908 Jariot St",
+        "city": "Watford",
+        "website": "https://schouten.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 27,
@@ -1282,7 +1312,17 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "8513 Churchill Line",
-    "addressSource": "https://ldhca.com/ldhca-contractors/"
+    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-384-2994",
+        "address": "8513 Churchill Line",
+        "city": "Watford",
+        "website": "https://allseasonexcavating.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 30,
@@ -1507,7 +1547,17 @@
       "website": "https://murphycontracting.ca",
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
-    }
+    },
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-668-5666",
+        "address": "4412 Manning Dr",
+        "city": "London",
+        "website": "https://murphycontracting.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 35,
@@ -1677,7 +1727,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-676-7226",
+        "address": "342 Chatham St S",
+        "city": "Blenheim",
+        "website": "https://clarkecon.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "342 Chatham St S",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 39,
@@ -1712,7 +1774,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-344-5221",
+        "address": "120 Scott Rd",
+        "city": "Sarnia",
+        "website": null,
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "120 Scott Rd",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 40,
@@ -1747,14 +1821,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-332-3610",
+        "address": null,
+        "city": "Sarnia",
+        "website": "https://currancontractors.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 41,
     "name": "Dicocco Contractors 2015",
     "city": "Sarnia",
     "sector": "Civil infrastructure",
-    "contact": "Roy Murphy",
+    "contact": "Roy Murphy; Public business phone: 519-344-8446",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://dicocco.ca",
@@ -1764,7 +1848,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0041",
-    "phone": "",
+    "phone": "519-344-8446",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1782,14 +1866,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-344-8446",
+        "address": "550 McGregor Rd",
+        "city": "Sarnia",
+        "website": "https://dicocco.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "550 McGregor Rd",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 42,
     "name": "Dig R Wright Excavating",
     "city": "Blenheim",
     "sector": "Earthworks",
-    "contact": "Jordan Hoekstra",
+    "contact": "Jordan Hoekstra; Public business phone: 519-352-3805",
     "owner": "Not verified",
     "features": "Excavation contractor",
     "website": "https://digrwrightexcavating.com",
@@ -1799,7 +1895,7 @@
     "value": "Not established",
     "why": "Heavy equipment, commercial fleet, underground utility damage and pollution liability.",
     "id": "SOCI-0042",
-    "phone": "",
+    "phone": "519-352-3805",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1817,14 +1913,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-352-3805",
+        "address": "21630 Communication Rd",
+        "city": "Blenheim",
+        "website": "https://digrwrightexcavating.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "21630 Communication Rd",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 43,
     "name": "Gillier Construction",
     "city": "Thamesville",
     "sector": "Civil infrastructure",
-    "contact": "Caden Gillier",
+    "contact": "Caden Gillier; Public business phone: 519-692-3300",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://gilliergroup.ca",
@@ -1834,7 +1942,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0043",
-    "phone": "",
+    "phone": "519-692-3300",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1852,14 +1960,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-692-3300",
+        "address": "12647 Longwoods Road",
+        "city": "Thamesville",
+        "website": "https://gilliergroup.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "12647 Longwoods Road",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 44,
     "name": "Henderson Builders",
     "city": "Sarnia",
     "sector": "General construction",
-    "contact": "Scott Henderson",
+    "contact": "Scott Henderson; Public business phone: 519-332-4532",
     "owner": "Not verified",
     "features": "Builder listed in heavy construction association",
     "website": "https://hendersonbuilders.com",
@@ -1869,7 +1989,7 @@
     "value": "Not established",
     "why": "Builder's risk, liability and contract bonding.",
     "id": "SOCI-0044",
-    "phone": "",
+    "phone": "519-332-4532",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1887,14 +2007,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-332-4532",
+        "address": "753 Evett St",
+        "city": "Sarnia",
+        "website": "https://hendersonbuilders.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "753 Evett St",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 45,
     "name": "Henry Heyink Construction",
     "city": "Chatham",
     "sector": "Civil infrastructure",
-    "contact": "Rebecka Heyink",
+    "contact": "Rebecka Heyink; Public business phone: 519-354-4593",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://heyink.on.ca",
@@ -1904,7 +2036,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0045",
-    "phone": "",
+    "phone": "519-354-4593",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1922,14 +2054,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-354-4593",
+        "address": null,
+        "city": "Chatham",
+        "website": "https://heyink.on.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 46,
     "name": "J&L Henderson Excavating & Trucking",
     "city": "Arkona",
     "sector": "Earthworks",
-    "contact": "John Henderson",
+    "contact": "John Henderson; Public business phone: 519-828-3996",
     "owner": "Not verified",
     "features": "Excavation and trucking",
     "website": "https://jlhenderson.ca",
@@ -1939,7 +2081,7 @@
     "value": "Not established",
     "why": "Heavy equipment, commercial fleet, underground utility damage and pollution liability.",
     "id": "SOCI-0046",
-    "phone": "",
+    "phone": "519-828-3996",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1957,7 +2099,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-828-3996",
+        "address": "6880 Arkona Rd",
+        "city": "Arkona",
+        "website": "https://jlhenderson.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "6880 Arkona Rd",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 47,
@@ -1992,14 +2146,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-892-3369",
+        "address": null,
+        "city": "Sombra",
+        "website": "https://klompstra.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ]
   },
   {
     "rank": 48,
     "name": "McKenzie & Henderson",
     "city": "Forest",
     "sector": "Civil infrastructure",
-    "contact": "Alan McKenzie (general manager)",
+    "contact": "Alan McKenzie (general manager); Public business phone: 519-828-3440",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://mckenziehenderson.ca",
@@ -2009,7 +2173,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0048",
-    "phone": "",
+    "phone": "519-828-3440",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2027,14 +2191,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-828-3440",
+        "address": "5996 Townsend Line",
+        "city": "Forest",
+        "website": "https://mckenziehenderson.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "5996 Townsend Line",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 49,
     "name": "McNally Excavating",
     "city": "Inwood",
     "sector": "Earthworks",
-    "contact": "Dan McNally",
+    "contact": "Dan McNally; Public business phone: 519-383-9373",
     "owner": "Not verified",
     "features": "Excavation contractor",
     "website": "https://mcnallyexcavating.com",
@@ -2044,7 +2220,7 @@
     "value": "Not established",
     "why": "Heavy equipment, commercial fleet, underground utility damage and pollution liability.",
     "id": "SOCI-0049",
-    "phone": "",
+    "phone": "519-383-9373",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2062,14 +2238,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-383-9373",
+        "address": "6490 Courtright Line",
+        "city": "Inwood",
+        "website": "https://mcnallyexcavating.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "6490 Courtright Line",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 50,
     "name": "SevCon Paving",
     "city": "Sarnia",
     "sector": "Paving",
-    "contact": "Don Severin",
+    "contact": "Don Severin; Public business phone: 519-383-0039",
     "owner": "Not verified",
     "features": "Paving contractor",
     "website": "https://sevconpaving.com",
@@ -2079,7 +2267,7 @@
     "value": "Not established",
     "why": "Mobile equipment, fleet, hot asphalt operations and contract bonding.",
     "id": "SOCI-0050",
-    "phone": "",
+    "phone": "519-383-0039",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2097,14 +2285,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-383-0039",
+        "address": "5494 Telfer Side Rd",
+        "city": "Sarnia",
+        "website": "https://sevconpaving.com",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "5494 Telfer Side Rd",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 51,
     "name": "William Johnson Construction",
     "city": "Wyoming",
     "sector": "Civil infrastructure",
-    "contact": "Rob Johnson",
+    "contact": "Rob Johnson; Public business phone: 519-845-3313",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://johnsonconstruct.ca",
@@ -2114,7 +2314,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0051",
-    "phone": "",
+    "phone": "519-845-3313",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2132,7 +2332,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-845-3313",
+        "address": "354 Broadway St",
+        "city": "Wyoming",
+        "website": "https://johnsonconstruct.ca",
+        "source": "https://www.shcaon.com/contractors/",
+        "status": "Published association listing; website not independently tested"
+      }
+    ],
+    "address": "354 Broadway St",
+    "addressSource": "https://www.shcaon.com/contractors/"
   },
   {
     "rank": 52,
