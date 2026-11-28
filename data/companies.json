@@ -34,14 +34,22 @@
     "employeeEvidence": "580+ team members; integrated heavy construction and concrete; $16.91M awarded tender; 15+ years listed; excavation (user-supplied listing)",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-2104",
+      "address": "3003 Page Street",
+      "city": "London",
+      "website": "https://j-aar.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 2,
     "name": "Bre-Ex Construction",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Chris Brekelmans",
+    "contact": "Chris Brekelmans; Public business phone: 519-652-3225",
     "owner": "Not verified",
     "features": "$12.90M bid on London infrastructure tender",
     "website": "https://www.bre-ex.com",
@@ -51,7 +59,7 @@
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "id": "SOCI-0002",
-    "phone": "",
+    "phone": "519-652-3225",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -69,7 +77,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-3225",
+      "address": "4206 Raney Crescent",
+      "city": "London",
+      "website": "https://bre-ex.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "4206 Raney Crescent",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 3,
@@ -106,14 +124,22 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-649-1082",
+      "address": "2070 Huron Street Suite A",
+      "city": "London",
+      "website": "https://l82construction.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 4,
     "name": "Van Bree Infrastructure",
     "city": "Warwick",
     "sector": "Civil infrastructure",
-    "contact": "P.J. Van Bree",
+    "contact": "P.J. Van Bree; Public business phone: 519-828-3641",
     "owner": "Not verified",
     "features": "$14.89M submitted bid for Innovation Park; business representative also listed in regional heavy construction directory.",
     "website": "https://vanbree.ca",
@@ -124,7 +150,7 @@
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "additionalSource": "https://www.shcaon.com/contractors/",
     "id": "SOCI-0004",
-    "phone": "",
+    "phone": "519-828-3641",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -142,7 +168,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-828-3641",
+      "address": "7074 Nauvoo Road",
+      "city": "Warwick",
+      "website": "https://vanbree.on.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "7074 Nauvoo Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 5,
@@ -215,14 +251,22 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-4043",
+      "address": "4769 Woodhull Road",
+      "city": "London",
+      "website": "https://pvexconstruction.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 7,
     "name": "Birnam Excavating",
     "city": "Arkona",
     "sector": "Earthworks",
-    "contact": "Kevin Van Bree; Bryan Van Bree",
+    "contact": "Kevin Van Bree; Bryan Van Bree; Public business phone: 519-828-3449",
     "owner": "Not verified",
     "features": "$15.98M submitted bid for Innovation Park; business representative also listed in regional heavy construction directory.; $8.184M submitted bid on Strathroy 2024148 road reconstruction (2024).",
     "website": "https://www.birnam.ca",
@@ -233,7 +277,7 @@
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "additionalSource": "https://strathroy-caradoc.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/4a62179c-cc43-46b0-bfc3-f4c93beb2307",
     "id": "SOCI-0007",
-    "phone": "",
+    "phone": "519-828-3449",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -251,7 +295,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-828-3449",
+      "address": "7902 Birnam Line",
+      "city": "Arkona",
+      "website": "https://birnam.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "7902 Birnam Line",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 8,
@@ -289,7 +343,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-268-0291",
+      "address": "2675 Elgin Road Unit C",
+      "city": "Dorchester",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 9,
@@ -326,7 +388,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-659-2400",
+      "address": "1995 Crumlin Side Road",
+      "city": "London",
+      "website": "https://bluecon.on.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 10,
@@ -364,7 +434,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-6188",
+      "address": "4104 Breck Avenue",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 11,
@@ -436,14 +514,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-631-5041",
+      "address": "140 Burwell Road",
+      "city": "St. Thomas",
+      "website": "https://elginconstruction.net",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "140 Burwell Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 13,
     "name": "McLean Taylor Construction",
     "city": "St. Marys",
     "sector": "Civil infrastructure",
-    "contact": "Scott Schiedel",
+    "contact": "Scott Schiedel; Public business phone: 519-284-2580",
     "owner": "Not verified",
     "features": "Heavy construction association member; $12.292M submitted bid on Cambridge T23-01 rail underpass and road reconstruction (2023).",
     "website": "https://www.mcleantaylor.com",
@@ -454,7 +542,7 @@
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "additionalSource": "https://pub-cambridge.escribemeetings.com/filestream.ashx?DocumentId=9761",
     "id": "SOCI-0013",
-    "phone": "",
+    "phone": "519-284-2580",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -472,14 +560,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-284-2580",
+      "address": "100 Water Street South",
+      "city": "St. Marys",
+      "website": "https://mcleantaylor.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "100 Water Street South",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 14,
     "name": "Oxford Civil Group",
     "city": "Woodstock",
     "sector": "Civil infrastructure",
-    "contact": "Ryan Braun; Jon Janssens",
+    "contact": "Ryan Braun; Jon Janssens; Public business phone: 519-537-3524",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://www.oxfordcivilgroup.com",
@@ -489,7 +587,7 @@
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "id": "SOCI-0014",
-    "phone": "",
+    "phone": "519-537-3524",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -507,7 +605,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-537-3524",
+      "address": "313 Tecumseh Street",
+      "city": "Woodstock",
+      "website": "https://oxfordcivilgroup.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "313 Tecumseh Street",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 15,
@@ -542,7 +650,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "226-721-1226",
+      "address": "627 Wright Street",
+      "city": "Strathroy",
+      "website": "https://bktexcavating.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "627 Wright Street",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 16,
@@ -579,7 +697,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-659-7744",
+      "address": "2787 Catherine Street",
+      "city": "Dorchester",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 17,
@@ -616,14 +742,22 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-471-6610",
+      "address": "1887 Gainsborough Road",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 18,
     "name": "Del-Ko Paving & Construction",
     "city": "London",
     "sector": "Paving",
-    "contact": "Richard Parsons; Theo Hendrikson; John Parsons",
+    "contact": "Richard Parsons; Theo Hendrikson; John Parsons; Public business phone: 519-451-9060",
     "owner": "Not verified",
     "features": "Paving contractor association member",
     "website": "https://www.delkopaving.com",
@@ -633,7 +767,7 @@
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "id": "SOCI-0018",
-    "phone": "",
+    "phone": "519-451-9060",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -651,14 +785,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-451-9060",
+      "address": "2420 Fanshawe Park Road East",
+      "city": "London",
+      "website": "https://delkopaving.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2420 Fanshawe Park Road East",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 19,
     "name": "Fortese Concrete",
     "city": "London",
     "sector": "Concrete",
-    "contact": "Angelo Fortese; Louie Fortese",
+    "contact": "Angelo Fortese; Louie Fortese; Public business phone: 519-652-9615",
     "owner": "Not verified",
     "features": "Concrete contractor association member",
     "website": "",
@@ -668,7 +812,7 @@
     "value": "Not established",
     "why": "Review product liability, equipment, fleet and pollution exposure.",
     "id": "SOCI-0019",
-    "phone": "",
+    "phone": "519-652-9615",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -686,14 +830,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-9615",
+      "address": "3681 Homewood Lane",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "3681 Homewood Lane",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 20,
     "name": "Gary Falconer Limited",
     "city": "Mount Brydges",
     "sector": "Civil infrastructure",
-    "contact": "Gary Falconer; Shawn Bilinski",
+    "contact": "Gary Falconer; Shawn Bilinski; Public business phone: 519-264-1161",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://www.falconerltd.com",
@@ -703,7 +857,7 @@
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "id": "SOCI-0020",
-    "phone": "",
+    "phone": "519-264-1161",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -721,14 +875,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-264-1161",
+      "address": "23688 Adelaide Road",
+      "city": "Mount Brydges",
+      "website": "https://falconerltd.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "23688 Adelaide Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 21,
     "name": "J. Franze Concrete",
     "city": "London",
     "sector": "Concrete",
-    "contact": "Joe Franze; Mitchell Mazza",
+    "contact": "Joe Franze; Mitchell Mazza; Public business phone: 519-652-9488",
     "owner": "Not verified",
     "features": "Concrete contractor association member",
     "website": "",
@@ -738,7 +902,7 @@
     "value": "Not established",
     "why": "Review product liability, equipment, fleet and pollution exposure.",
     "id": "SOCI-0021",
-    "phone": "",
+    "phone": "519-652-9488",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -756,14 +920,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-9488",
+      "address": "4130 Brigham Road",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "4130 Brigham Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 22,
     "name": "JNF Concrete",
     "city": "London",
     "sector": "Concrete",
-    "contact": "Fred Fortese",
+    "contact": "Fred Fortese; Public business phone: 519-652-9506",
     "owner": "Not verified",
     "features": "Concrete and ready-mix association member",
     "website": "https://www.jnfreadymix.com",
@@ -773,7 +947,7 @@
     "value": "Not established",
     "why": "Review product liability, equipment, fleet and pollution exposure.",
     "id": "SOCI-0022",
-    "phone": "",
+    "phone": "519-652-9506",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -791,14 +965,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-9506",
+      "address": "2045 River Road",
+      "city": "London",
+      "website": "https://jnfreadymix.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2045 River Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 23,
     "name": "McCann Redi-Mix",
     "city": "Dashwood",
     "sector": "Concrete",
-    "contact": "Bill McCann; Jesse McCann; James Gilpin",
+    "contact": "Bill McCann; Jesse McCann; James Gilpin; Public business phone: 519-237-3647",
     "owner": "Not verified",
     "features": "Ready-mix association member",
     "website": "https://www.mccannredimix.ca",
@@ -808,7 +992,7 @@
     "value": "Not established",
     "why": "Review product liability, equipment, fleet and pollution exposure.",
     "id": "SOCI-0023",
-    "phone": "",
+    "phone": "519-237-3647",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -826,14 +1010,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-237-3647",
+      "address": "69478 Bronson Line",
+      "city": "Dashwood",
+      "website": "https://mccannredimix.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "69478 Bronson Line",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 24,
     "name": "N. Piccoli Construction",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Mario Piccoli; Terry Lizmore; Matt Stoner",
+    "contact": "Mario Piccoli; Terry Lizmore; Matt Stoner; Public business phone: 519-473-9665",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "https://www.piccoliconstruction.com",
@@ -843,7 +1037,7 @@
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "id": "SOCI-0024",
-    "phone": "",
+    "phone": "519-473-9665",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -861,7 +1055,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-473-9665",
+      "address": "1933 Gore Road Unit 2",
+      "city": "London",
+      "website": "https://piccoliconstruction.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "1933 Gore Road Unit 2",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 25,
@@ -903,7 +1107,7 @@
     "name": "Schouten Excavating",
     "city": "Watford",
     "sector": "Earthworks",
-    "contact": "Calvin Schouten; Rick Bruinsma",
+    "contact": "Calvin Schouten; Rick Bruinsma; Public business phone: 226-678-4715",
     "owner": "Not verified",
     "features": "London municipal tender plan taker; business representative also listed in regional heavy construction directory.; $9.593M submitted bid on Strathroy 2024148 (2024).",
     "website": "https://www.schouten.ca",
@@ -914,7 +1118,7 @@
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "additionalSource": "https://strathroy-caradoc.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/4a62179c-cc43-46b0-bfc3-f4c93beb2307",
     "id": "SOCI-0026",
-    "phone": "",
+    "phone": "226-678-4715",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -932,14 +1136,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "226-678-4715",
+      "address": "7908 Jariott Street",
+      "city": "Watford",
+      "website": "https://schouten.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "7908 Jariott Street",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 27,
     "name": "ASG Excavating",
     "city": "Strathroy",
     "sector": "Earthworks",
-    "contact": "Bill Kaiser; Andrew DeSousa; Matt Strachen",
+    "contact": "Bill Kaiser; Andrew DeSousa; Matt Strachen; Public business phone: 519-630-1044",
     "owner": "Not verified",
     "features": "London municipal tender plan taker; business representative also listed in regional heavy construction directory.",
     "website": "",
@@ -950,7 +1164,7 @@
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "additionalSource": "https://ldhca.com/ldhca-contractors/",
     "id": "SOCI-0027",
-    "phone": "",
+    "phone": "519-630-1044",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -968,7 +1182,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-630-1044",
+      "address": "710 Wright Street Unit C",
+      "city": "Strathroy",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "710 Wright Street Unit C",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 28,
@@ -1005,14 +1229,22 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-2529",
+      "address": "10009 Longwoods Road",
+      "city": "London",
+      "website": "https://aarconexcavating.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 29,
     "name": "All Season Excavating",
     "city": "Watford",
     "sector": "Earthworks",
-    "contact": "Jeremy Van Haaren; Rob Stevens",
+    "contact": "Jeremy Van Haaren; Rob Stevens; Public business phone: 519-384-2994",
     "owner": "Not verified",
     "features": "Heavy excavation association member",
     "website": "https://allseasonexcavating.com",
@@ -1022,7 +1254,7 @@
     "value": "Not established",
     "why": "Heavy equipment, commercial fleet, underground utility damage and pollution liability.",
     "id": "SOCI-0029",
-    "phone": "",
+    "phone": "519-384-2994",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1040,14 +1272,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-384-2994",
+      "address": "8513 Churchill Line",
+      "city": "Watford",
+      "website": "https://allseasonexcavating.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "8513 Churchill Line",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 30,
     "name": "Artscrushing & Recycling",
     "city": "London",
     "sector": "Demolition / recycling",
-    "contact": "Anthony Aarts; Terry Aarts",
+    "contact": "Anthony Aarts; Terry Aarts; Public business phone: 519-455-1988",
     "owner": "Not verified",
     "features": "Crushing and recycling contractor",
     "website": "https://artscrushing.ca",
@@ -1057,7 +1299,7 @@
     "value": "Not established",
     "why": "Demolition liability, pollution, mobile equipment and fleet.",
     "id": "SOCI-0030",
-    "phone": "",
+    "phone": "519-455-1988",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1075,14 +1317,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-455-1988",
+      "address": "2517 Fanshawe Park Road East",
+      "city": "London",
+      "website": "https://artscrushing.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2517 Fanshawe Park Road East",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 31,
     "name": "Dufferin Construction",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Peter Hamstra",
+    "contact": "Peter Hamstra; Public business phone: 519-453-1500",
     "owner": "CRH Canada Group Inc. (division)",
     "features": "CRH Canada division; 200 London jobs in 2025 city profile",
     "website": "https://dufferinconstruction.com",
@@ -1092,7 +1344,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0031",
-    "phone": "",
+    "phone": "519-453-1500",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1110,14 +1362,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-453-1500",
+      "address": "2200 Jetstream Road",
+      "city": "London",
+      "website": "https://dufferinconstruction.com",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2200 Jetstream Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 32,
     "name": "GIP Paving",
     "city": "London",
     "sector": "Paving",
-    "contact": "Eric Hickey",
+    "contact": "Eric Hickey; Public business phone: 519-451-2750",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "",
@@ -1127,7 +1389,7 @@
     "value": "Not established",
     "why": "Mobile equipment, fleet, hot asphalt operations and contract bonding.",
     "id": "SOCI-0032",
-    "phone": "",
+    "phone": "519-451-2750",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1145,14 +1407,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-451-2750",
+      "address": "1865 Clarke Road",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "1865 Clarke Road",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 33,
     "name": "Peeters Landscaping",
     "city": "London",
     "sector": "Landscaping",
-    "contact": "Bill Groenewegen; Marcia White",
+    "contact": "Bill Groenewegen; Marcia White; Public business phone: 519-657-2601",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "",
@@ -1162,7 +1434,7 @@
     "value": "Not established",
     "why": "Commercial fleet, equipment and seasonal operations liability.",
     "id": "SOCI-0033",
-    "phone": "",
+    "phone": "519-657-2601",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1180,7 +1452,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-657-2601",
+      "address": "9070 Elviage Drive",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "9070 Elviage Drive",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 34,
@@ -1217,14 +1499,22 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-668-5666",
+      "address": "4412 Manning Drive",
+      "city": "London",
+      "website": "https://murphycontracting.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 35,
     "name": "Ro-Buck Contracting",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Rob Buckland",
+    "contact": "Rob Buckland; Public business phone: 519-455-1108",
     "owner": "Not verified",
     "features": "Heavy construction association member",
     "website": "",
@@ -1234,7 +1524,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0035",
-    "phone": "",
+    "phone": "519-455-1108",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1252,14 +1542,24 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-455-1108",
+      "address": "2326 Fanshawe Park Road East",
+      "city": "London",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2326 Fanshawe Park Road East",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 36,
     "name": "Royal Fence",
     "city": "Dorchester",
     "sector": "Specialty contracting",
-    "contact": "Andrew Nolan; Sean Nolan",
+    "contact": "Andrew Nolan; Sean Nolan; Public business phone: 519-268-0162",
     "owner": "Not verified",
     "features": "Fencing contractor",
     "website": "https://royalfence.ca",
@@ -1269,7 +1569,7 @@
     "value": "Not established",
     "why": "Installation liability, fleet, tools and subcontract bonding.",
     "id": "SOCI-0036",
-    "phone": "",
+    "phone": "519-268-0162",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -1287,7 +1587,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-268-0162",
+      "address": "2309 Westchester Bourne",
+      "city": "Dorchester",
+      "website": "https://royalfence.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2309 Westchester Bourne",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 37,
@@ -1324,7 +1634,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-652-3771",
+      "address": "4605 Woodhull Road",
+      "city": "London",
+      "website": "https://rrussellconstruction.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 38,
@@ -3371,12 +3689,12 @@
   {
     "rank": 96,
     "name": "Sierra Construction",
-    "city": "Woodstock (location to verify)",
+    "city": "Woodstock",
     "sector": "Industrial construction",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-421-7413",
     "owner": "Not verified",
     "features": "Rockwool plant expansion; 2025 industrial award category over $20M. Confirm group relationship with Sierra Infrastructure before outreach.; user-supplied listings identify Woodstock (519-421-7413) and Aylmer (519-773-3420); confirm branch affiliation before counting separately.",
-    "website": "",
+    "website": "https://sierraconstruction.ca",
     "source": "https://www.linkedin.com/posts/grand-valley-construction-association_congratulations-to-the-2025-gvca-building-activity-7309985562612899843-BIHW",
     "additionalSource": "",
     "tier": "A",
@@ -3384,7 +3702,7 @@
     "value": "Not established",
     "why": "Review project-specific builders risk, liability and surety capacity; award category indicates project scale, not annual revenue or exact contract value.",
     "id": "SOCI-0096",
-    "phone": "",
+    "phone": "519-421-7413",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 10,
     "scoreBreakdown": {
@@ -3402,7 +3720,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-421-7413",
+      "address": "1193 Dundas Street East",
+      "city": "Woodstock",
+      "website": "https://sierraconstruction.ca",
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "1193 Dundas Street East",
+    "addressSource": "https://ldhca.com/ldhca-contractors/"
   },
   {
     "rank": 97,
@@ -8758,7 +9086,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-269-3008",
+      "address": "3632 Irwin Road",
+      "city": "Mossley",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-contractors/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 247,
@@ -12671,19 +13007,19 @@
   {
     "rank": 354,
     "name": "Amrize Canada Inc.",
-    "city": "Location unverified",
+    "city": "London",
     "sector": "Aggregate supply",
-    "contact": "Not verified",
+    "contact": "Not verified; Public business phone: 519-871-3023",
     "owner": "Not verified",
     "features": "User-supplied business search listing; regional presence and corporate affiliation require verification.",
-    "website": "",
+    "website": "https://amrize.com",
     "source": "https://www.google.com/maps/search/?api=1&query=Amrize%20Canada%20Inc.%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Potential mobile equipment, property, fleet and environmental exposures.",
     "id": "SOCI-0354",
-    "phone": "",
+    "phone": "519-871-3023",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -12701,7 +13037,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-871-3023",
+      "address": "2538 Sunningdale Road East",
+      "city": "London",
+      "website": "https://amrize.com",
+      "source": "https://ldhca.com/ldhca-associates/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2538 Sunningdale Road East",
+    "addressSource": "https://ldhca.com/ldhca-associates/"
   },
   {
     "rank": 355,
@@ -12778,17 +13124,17 @@
     "name": "Oxford Sand & Gravel Ltd",
     "city": "Location unverified",
     "sector": "Aggregate supply",
-    "contact": "Not verified",
+    "contact": "Not verified; Public business phone: 519-456-2034",
     "owner": "Not verified",
     "features": "User-supplied business search listing; regional presence and corporate affiliation require verification.",
-    "website": "",
+    "website": "https://osgltd.ca",
     "source": "https://www.google.com/maps/search/?api=1&query=Oxford%20Sand%20%26%20Gravel%20Ltd%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Potential mobile equipment, property, fleet and environmental exposures.",
     "id": "SOCI-0357",
-    "phone": "",
+    "phone": "519-456-2034",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -12806,7 +13152,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-456-2034",
+      "address": null,
+      "city": "Woodstock",
+      "website": "https://osgltd.ca",
+      "source": "https://ldhca.com/ldhca-associates/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 358,
@@ -13406,19 +13760,19 @@
   {
     "rank": 375,
     "name": "AAROC Aggregates",
-    "city": "Location unverified",
+    "city": "London",
     "sector": "Aggregate supply",
-    "contact": "Not verified",
+    "contact": "Not verified; Public business phone: 519-659-9100",
     "owner": "Not verified",
     "features": "User-supplied business search listing; regional presence and corporate affiliation require verification.",
-    "website": "",
+    "website": "https://aaroc.com",
     "source": "https://www.google.com/maps/search/?api=1&query=AAROC%20Aggregates%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Potential mobile equipment, property, fleet and environmental exposures.",
     "id": "SOCI-0375",
-    "phone": "",
+    "phone": "519-659-9100",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -13436,7 +13790,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-659-9100",
+      "address": "3003 Page Street",
+      "city": "London",
+      "website": "https://aaroc.com",
+      "source": "https://ldhca.com/ldhca-associates/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "3003 Page Street",
+    "addressSource": "https://ldhca.com/ldhca-associates/"
   },
   {
     "rank": 376,
@@ -18796,19 +19160,19 @@
   {
     "rank": 529,
     "name": "OMNI PRECAST Inc.",
-    "city": "Location unverified",
+    "city": "Ayr",
     "sector": "Concrete cutting and forming",
-    "contact": "Not verified",
+    "contact": "Not verified; Public business phone: 519-632-9112",
     "owner": "Not verified",
     "features": "User-supplied business search listing; regional presence and corporate affiliation require verification.",
-    "website": "",
+    "website": "https://omniprecast.ca",
     "source": "https://www.google.com/maps/search/?api=1&query=OMNI%20PRECAST%20Inc.%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Potential contractor liability, equipment and commercial fleet exposures; verify operations.",
     "id": "SOCI-0529",
-    "phone": "",
+    "phone": "519-632-9112",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -18826,7 +19190,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "519-632-9112",
+      "address": "2691 Greenfield Road",
+      "city": "Ayr",
+      "website": "https://omniprecast.ca",
+      "source": "https://ldhca.com/ldhca-associates/",
+      "status": "Association directory; official website not independently checked"
+    },
+    "address": "2691 Greenfield Road",
+    "addressSource": "https://ldhca.com/ldhca-associates/"
   },
   {
     "rank": 530,
@@ -20198,7 +20572,7 @@
     "name": "Hurricane Hydrovac",
     "city": "Location unverified",
     "sector": "Hydrovac",
-    "contact": "Not verified",
+    "contact": "Not verified; Public business phone: 888-337-6388",
     "owner": "Not verified",
     "features": "User-supplied business search listing; regional presence and corporate affiliation require verification.",
     "website": "",
@@ -20208,7 +20582,7 @@
     "value": "Not established",
     "why": "Potential specialized vacuum truck, underground utility and pollution exposures.",
     "id": "SOCI-0569",
-    "phone": "",
+    "phone": "888-337-6388",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -20226,7 +20600,15 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidence": {
+      "phone": "888-337-6388",
+      "address": null,
+      "city": "Essex",
+      "website": null,
+      "source": "https://ldhca.com/ldhca-associates/",
+      "status": "Association directory; official website not independently checked"
+    }
   },
   {
     "rank": 570,
