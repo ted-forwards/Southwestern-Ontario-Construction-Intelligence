@@ -529,7 +529,8 @@
         {
           "id": "12.1",
           "title": "Generate automated weekly executive report",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Weekly generator, schedule and initial snapshot committed; scheduled execution and publication pending."
         },
         {
           "id": "12.2",
@@ -549,12 +550,14 @@
         {
           "id": "12.5",
           "title": "Report regional and industry research progress",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Initial city and industry counts included; historical progress requires monitoring."
         },
         {
           "id": "12.6",
           "title": "Generate downloadable PDF and CSV reports",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "CSV baseline downloadable; dedicated PDF report not yet generated."
         },
         {
           "id": "12.7",
@@ -576,7 +579,7 @@
           "id": "13.1",
           "title": "Build standardized downloadable company briefs",
           "status": "in progress",
-          "evidence": "Dedicated company.html profile by stable ID with print/save PDF and linked evidence; browser test added, downloadable standalone briefs not yet verified."
+          "evidence": "Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review."
         },
         {
           "id": "13.2",
@@ -601,7 +604,8 @@
         {
           "id": "13.6",
           "title": "Create pre-meeting research checklist",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "USER-GUIDE.md includes practical pre-meeting checklist."
         },
         {
           "id": "13.7",
@@ -701,7 +705,8 @@
         {
           "id": "15.7",
           "title": "Create representative user guide",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "USER-GUIDE.md documents representative workflow and interpretation."
         },
         {
           "id": "15.8",
