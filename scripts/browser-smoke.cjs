@@ -16,6 +16,10 @@ if(file==='research.html'){await page.locator('#gap').selectOption('priority');a
 if(file==='executive.html'){assert.ok(await page.locator('#top tr').count());}
 console.log(width,file,'passed');
 }
+await page.goto('http://127.0.0.1:8000/company.html?id=SOCI-0001');
+await page.waitForLoadState('networkidle');
+assert.match(await page.locator('#status').innerText(),/Loaded company SOCI-0001/);
+assert.match(await page.locator('#profile').innerText(),/Who should I contact/);
 await page.close();
 }
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
