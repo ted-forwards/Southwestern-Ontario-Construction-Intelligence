@@ -1,0 +1,41 @@
+name: Website quality assurance
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/audit_site.py
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          import subprocess, tempfile
+          class Scripts(HTMLParser):
+              active = False
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'script':
+                      self.active = not dict(attrs).get('src') and dict(attrs).get('type','') in ('','text/javascript','application/javascript')
+                      self.parts = []
+              def handle_data(self, data):
+                  if self.active: self.parts.append(data)
+              def handle_endtag(self, tag):
+                  if tag == 'script' and self.active:
+                      self.active = False
+                      with tempfile.NamedTemporaryFile(suffix='.js', mode='w') as f:
+                          f.write(''.join(self.parts)); f.flush()
+                          subprocess.run(['node','--check',f.name],check=True)
+          for p in Path('.').glob('*.html'):
+              print(p, flush=True)
+              Scripts().feed(p.read_text(encoding='utf-8'))
+          for p in Path('.').glob('*.js'):
+              subprocess.run(['node','--check',str(p)],check=True)
+          PY
