@@ -148,7 +148,7 @@
           "id": "3.8",
           "title": "Create decision-maker research queue and track completion",
           "status": "in progress",
-          "evidence": "Priority research queue exists; decision-maker-specific roles and completion tracking outstanding."
+          "evidence": "224-company role-specific JSON queue published and linked from Research; completion tracking and refresh automation outstanding."
         }
       ]
     },
@@ -587,7 +587,8 @@
         {
           "id": "13.2",
           "title": "Develop daily recommended prospect research list",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Priority role research snapshot sorted by screening and completeness; daily refresh not yet implemented."
         },
         {
           "id": "13.3",
@@ -613,12 +614,14 @@
         {
           "id": "13.7",
           "title": "Add shortlisted prospect comparison tool",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "compare.html supports three stable-ID company selections; profile and insurance links added; browser interaction tests pending."
         },
         {
           "id": "13.8",
           "title": "Include CASL guidance and human outreach review",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "Insurance outreach drafts require human review and lawful outreach basis; USER-GUIDE.md and GOVERNANCE.md document CASL and privacy safeguards."
         }
       ]
     },
