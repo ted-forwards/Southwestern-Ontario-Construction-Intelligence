@@ -116,7 +116,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 11. Market monitoring and automation (High)
 
-- [ ] 11.1 Execute and verify first monitoring workflow — in progress: Added push trigger to initiate first monitoring run; validation before snapshot enabled.
+- [ ] 11.1 Execute and verify first monitoring workflow — in progress: Run 46203952633 passed validation and snapshot generation but failed Git publication. Rebase before push added; retry pending.
 - [ ] 11.2 Establish reliable daily snapshot baseline
 - [ ] 11.3 Validate change detection and retention rules — in progress: Regression tests added for baseline, additions, updates, removals and repeat runs; retention boundary test outstanding.
 - [ ] 11.4 Track new contacts and verified research improvements
