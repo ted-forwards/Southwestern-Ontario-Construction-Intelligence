@@ -20,6 +20,11 @@ await page.goto('http://127.0.0.1:8000/company.html?id=SOCI-0001');
 await page.waitForLoadState('networkidle');
 assert.match(await page.locator('#status').innerText(),/Loaded company SOCI-0001/);
 assert.match(await page.locator('#profile').innerText(),/Who should I contact/);
+await page.goto('http://127.0.0.1:8000/compare.html?id=SOCI-0001');
+await page.waitForLoadState('networkidle');
+await page.locator('#b').selectOption('SOCI-0002');
+assert.equal(await page.locator('#comparison thead th').count(),3);
+assert.match(await page.locator('#comparison').innerText(),/Opportunity screening/);
 await page.close();
 }
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
