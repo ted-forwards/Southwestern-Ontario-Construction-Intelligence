@@ -35,7 +35,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 3.5 Research missing official websites and business telephone numbers
 - [ ] 3.6 Record public business contact channels and professional profile links
 - [ ] 3.7 Assign verification status, source and last-reviewed date
-- [ ] 3.8 Create decision-maker research queue and track completion — in progress: Priority research queue exists; decision-maker-specific roles and completion tracking outstanding.
+- [ ] 3.8 Create decision-maker research queue and track completion — in progress: 224-company role-specific JSON queue published and linked from Research; completion tracking and refresh automation outstanding.
 
 ## 4. Geographic intelligence and geocoding (High)
 
@@ -139,13 +139,13 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 ## 13. Sales enablement tools (High)
 
 - [ ] 13.1 Build standardized downloadable company briefs — in progress: Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review.
-- [ ] 13.2 Develop daily recommended prospect research list
+- [ ] 13.2 Develop daily recommended prospect research list — in progress: Priority role research snapshot sorted by screening and completeness; daily refresh not yet implemented.
 - [ ] 13.3 Create tailored introductory call preparation guides
 - [ ] 13.4 Generate company-specific insurance discovery questionnaires
 - [ ] 13.5 Develop industry-specific outreach templates
 - [x] 13.6 Create pre-meeting research checklist — implemented: USER-GUIDE.md includes practical pre-meeting checklist.
-- [ ] 13.7 Add shortlisted prospect comparison tool
-- [ ] 13.8 Include CASL guidance and human outreach review
+- [ ] 13.7 Add shortlisted prospect comparison tool — in progress: compare.html supports three stable-ID company selections; profile and insurance links added; browser interaction tests pending.
+- [x] 13.8 Include CASL guidance and human outreach review — implemented: Insurance outreach drafts require human review and lawful outreach basis; USER-GUIDE.md and GOVERNANCE.md document CASL and privacy safeguards.
 
 ## 14. Private CRM and sales management (Future / secure environment)
 
