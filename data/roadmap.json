@@ -486,7 +486,8 @@
         {
           "id": "11.1",
           "title": "Execute and verify first monitoring workflow",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Added push trigger to initiate first monitoring run; validation before snapshot enabled."
         },
         {
           "id": "11.2",
@@ -496,7 +497,8 @@
         {
           "id": "11.3",
           "title": "Validate change detection and retention rules",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Regression tests added for baseline, additions, updates, removals and repeat runs; retention boundary test outstanding."
         },
         {
           "id": "11.4",
@@ -598,8 +600,8 @@
         {
           "id": "13.4",
           "title": "Generate company-specific insurance discovery questionnaires",
-          "status": "in progress",
-          "evidence": "Company profiles now include sector-specific discovery questions; browser and print verification pending."
+          "status": "implemented",
+          "evidence": "Company profile sector-based discovery questions implemented; latest browser and static QA passed run 46203784260 and 46203784276; question relevance remains subject to human review."
         },
         {
           "id": "13.5",
