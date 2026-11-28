@@ -2770,10 +2770,10 @@
     "name": "Sierra Infrastructure",
     "city": "Woodstock",
     "sector": "Civil infrastructure",
-    "contact": "Shawn Cosley",
+    "contact": "Shawn Cosley; Public business phone: 519-421-7413",
     "owner": "Not verified",
     "features": "Listed on Ingersoll reconstruction prequalification tender; $11.575M submitted bid on Waterloo T2024-152 (2024).",
-    "website": "",
+    "website": "https://www.sierraconstruction.ca/",
     "source": "https://ingersoll.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/532c5405-587b-498b-944b-e55ec2b4af14",
     "tier": "A",
     "revenue": "Not estimated",
@@ -2781,7 +2781,7 @@
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "additionalSource": "https://pub-regionofwaterloo.escribemeetings.com/filestream.ashx?DocumentId=8526",
     "id": "SOCI-0060",
-    "phone": "",
+    "phone": "519-421-7413",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -2799,7 +2799,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://www.sierraconstruction.ca/construction-companies-contact",
+    "address": "1193 Dundas St",
+    "addressSource": "https://www.sierraconstruction.ca/construction-companies-contact",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.sierraconstruction.ca/",
+        "phone": "519-421-7413",
+        "address": "1193 Dundas St",
+        "source": "https://www.sierraconstruction.ca/construction-companies-contact",
+        "status": "Group headquarters, division contact"
+      }
+    ]
   },
   {
     "rank": 61,
@@ -2975,7 +2987,7 @@
     "contact": "Not established",
     "owner": "Not verified",
     "features": "532 London jobs in 2025 city profile",
-    "website": "",
+    "website": "https://sifton.com/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "A",
     "revenue": "Not estimated",
@@ -3000,7 +3012,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://lhba.on.ca/home-buyers-owners/where-we-are-building/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://sifton.com/",
+        "phone": "",
+        "address": "",
+        "source": "https://lhba.on.ca/home-buyers-owners/where-we-are-building/",
+        "status": "Published corporate or association source"
+      }
+    ]
   },
   {
     "rank": 66,
@@ -3010,7 +3032,7 @@
     "contact": "Not established",
     "owner": "Not verified",
     "features": "261 London jobs in 2025 city profile",
-    "website": "",
+    "website": "https://www.drewloholdings.com/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "A",
     "revenue": "Not estimated",
@@ -3035,24 +3057,36 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://lhba.on.ca/members/members-builders/",
+    "address": "680 Waterloo Street",
+    "addressSource": "https://lhba.on.ca/members/members-builders/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.drewloholdings.com/",
+        "phone": "",
+        "address": "680 Waterloo Street",
+        "source": "https://lhba.on.ca/members/members-builders/",
+        "status": "Published corporate or association source"
+      }
+    ]
   },
   {
     "rank": 67,
     "name": "Westdell Development",
     "city": "London",
     "sector": "Development",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-850-0000",
     "owner": "Not verified",
     "features": "119 London jobs in 2025 city profile",
-    "website": "",
+    "website": "https://www.westdellcorp.com/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "A",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Builder's risk, project liability, property coverage and construction financing requirements.",
     "id": "SOCI-0067",
-    "phone": "",
+    "phone": "519-850-0000",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -3070,7 +3104,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://www.westdellcorp.com/",
+    "address": "1701 Richmond St Unit 3",
+    "addressSource": "https://www.westdellcorp.com/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.westdellcorp.com/",
+        "phone": "519-850-0000",
+        "address": "1701 Richmond St Unit 3",
+        "source": "https://www.westdellcorp.com/",
+        "status": "Published corporate or association source"
+      }
+    ]
   },
   {
     "rank": 68,
@@ -3080,7 +3126,7 @@
     "contact": "Not established",
     "owner": "Not verified",
     "features": "200+ London jobs in 2025 city profile",
-    "website": "",
+    "website": "https://southsidegroup.ca/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "A",
     "revenue": "Not estimated",
@@ -3105,7 +3151,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://lhba.on.ca/home-buyers-owners/where-we-are-building/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://southsidegroup.ca/",
+        "phone": "",
+        "address": "",
+        "source": "https://lhba.on.ca/home-buyers-owners/where-we-are-building/",
+        "status": "Published corporate or association source"
+      }
+    ]
   },
   {
     "rank": 69,
@@ -3147,17 +3203,17 @@
     "name": "Auburn Developments",
     "city": "London",
     "sector": "Development",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-434-1808",
     "owner": "Not verified",
     "features": "Notable employer in city construction profile",
-    "website": "",
+    "website": "https://www.auburndev.com/",
     "source": "https://london.ca/sites/default/files/2025-06/Sector%20Profile%20Highlights_Construction_June%20-2025-final.pdf",
     "tier": "B",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Builder's risk, project liability, property coverage and construction financing requirements.",
     "id": "SOCI-0070",
-    "phone": "",
+    "phone": "519-434-1808",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -3175,7 +3231,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://www.auburndev.com/contact-us/",
+    "address": "700 Richmond Street Unit 410",
+    "addressSource": "https://www.auburndev.com/contact-us/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.auburndev.com/",
+        "phone": "519-434-1808",
+        "address": "700 Richmond Street Unit 410",
+        "source": "https://www.auburndev.com/contact-us/",
+        "status": "Published corporate or association source"
+      }
+    ]
   },
   {
     "rank": 71,
