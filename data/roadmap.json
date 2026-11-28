@@ -29,19 +29,19 @@
           "id": "1.5",
           "title": "Confirm consistent scoring methodologies",
           "status": "in progress",
-          "evidence": "Four intelligence pages now share screening helpers; other legacy rankings still need review."
+          "evidence": "Five pages share exposure classification; evidence rankings remain explicitly distinct from provisional opportunity screening. Regression tests added."
         },
         {
           "id": "1.6",
           "title": "Consolidate duplicated JavaScript into shared modules",
-          "status": "in progress",
-          "evidence": "intelligence-core.js centralizes six helpers across insurance, executive, map and research; static QA passed; runtime testing pending."
+          "status": "implemented",
+          "evidence": "Shared intelligence-core.js now used by five pages; static QA passed on earlier four-page refactor; final runtime verification tracked separately."
         },
         {
           "id": "1.7",
           "title": "Add automated browser-based functional tests",
           "status": "in progress",
-          "evidence": "Playwright desktop/mobile smoke tests committed; initial runner failed at Chromium dependency installation; retry configured."
+          "evidence": "Browser installation failed twice; pinned Playwright container configured. Awaiting successful execution."
         },
         {
           "id": "1.8",
@@ -107,7 +107,8 @@
         {
           "id": "3.1",
           "title": "Prioritize the 224 previously identified prospects",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "Recalculated all 597 records using shared functions: 224 priority prospects, all with incomplete research; priority research queue exists."
         },
         {
           "id": "3.2",
@@ -142,7 +143,8 @@
         {
           "id": "3.8",
           "title": "Create decision-maker research queue and track completion",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Priority research queue exists; decision-maker-specific roles and completion tracking outstanding."
         }
       ]
     },
