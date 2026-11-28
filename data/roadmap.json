@@ -28,17 +28,20 @@
         {
           "id": "1.5",
           "title": "Confirm consistent scoring methodologies",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Four intelligence pages now share screening helpers; other legacy rankings still need review."
         },
         {
           "id": "1.6",
           "title": "Consolidate duplicated JavaScript into shared modules",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "intelligence-core.js centralizes six helpers across insurance, executive, map and research; static QA passed; runtime testing pending."
         },
         {
           "id": "1.7",
           "title": "Add automated browser-based functional tests",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Playwright desktop/mobile smoke tests committed; initial runner failed at Chromium dependency installation; retry configured."
         },
         {
           "id": "1.8",
@@ -150,7 +153,8 @@
         {
           "id": "4.1",
           "title": "Standardize and validate 199 previously recorded street addresses",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Address worklist normalizes whitespace; factual address verification outstanding."
         },
         {
           "id": "4.2",
@@ -165,7 +169,8 @@
         {
           "id": "4.4",
           "title": "Build reusable Python geocoding workflow with caching",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Offline CSV export and reviewed GeoJSON import implemented in scripts/geocode_worklist.py; provider selection, caching and execution testing outstanding."
         },
         {
           "id": "4.5",
