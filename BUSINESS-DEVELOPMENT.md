@@ -18,3 +18,6 @@ Answer who to contact, why to contact them, and what insurance topics to discuss
 4. Build independent opportunity scoring with documented weights and missing-data handling.
 5. Implement private authenticated sales workspace outside public static data. Store renewal dates, contact history, assignments and notes only in access-controlled storage. Never commit private CRM data or credentials to public GitHub Pages.
 6. Evaluate scoring against actual outcomes before interpreting as predictive.
+
+## Screening v1
+Opportunity score = min(60, 10 × inferred coverage count) + procurement (25 recorded award, 15 recorded bid, otherwise 0) + 15 if recorded workforce score is positive. Missing indicators score zero, not proof of absence. Weights are provisional and procurement/workforce evidence may be unverified. Research completeness counts phone, website, address, contact text, contact source and last research date (0–6); not accuracy. City filter uses recorded labels, not geocoded territories. Existing evidence score and confidence remain unchanged.
