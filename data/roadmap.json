@@ -148,7 +148,7 @@
           "id": "3.8",
           "title": "Create decision-maker research queue and track completion",
           "status": "in progress",
-          "evidence": "224-company role-specific JSON queue published and linked from Research; completion tracking and refresh automation outstanding."
+          "evidence": "Daily queue generator and schedule added; individual role completion tracking outstanding."
         }
       ]
     },
@@ -588,7 +588,7 @@
           "id": "13.2",
           "title": "Develop daily recommended prospect research list",
           "status": "in progress",
-          "evidence": "Priority role research snapshot sorted by screening and completeness; daily refresh not yet implemented."
+          "evidence": "Daily scheduled generator and top-ten Research Centre list implemented; first scheduled execution and deployment pending."
         },
         {
           "id": "13.3",
@@ -598,7 +598,8 @@
         {
           "id": "13.4",
           "title": "Generate company-specific insurance discovery questionnaires",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Company profiles now include sector-specific discovery questions; browser and print verification pending."
         },
         {
           "id": "13.5",
@@ -614,8 +615,8 @@
         {
           "id": "13.7",
           "title": "Add shortlisted prospect comparison tool",
-          "status": "in progress",
-          "evidence": "compare.html supports three stable-ID company selections; profile and insurance links added; browser interaction tests pending."
+          "status": "implemented",
+          "evidence": "Three-company comparison tool and desktop/mobile selection smoke tests passed run 46203681296."
         },
         {
           "id": "13.8",
