@@ -1,5 +1,17 @@
 import csv, io, json, re, pathlib, urllib.request
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
+def future_notice(value):
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            # Unknown closing timezone: exclude on the closing day.
+            dt = dt.replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=ZoneInfo("America/Toronto"))
+        return dt > datetime.now(timezone.utc)
+    except (ValueError, TypeError):
+        return False
+
 
 URL = "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv"
 with urllib.request.urlopen(URL, timeout=90) as response:
@@ -19,9 +31,10 @@ for row in reader:
     if not re.search(r'\bOntario\b', r["region"], re.I) or not r["id"] or not r["title"]:
         continue
     r["construction"] = "CNST" in (row.get(category) or "") or bool(re.search(r'\b(construction|roofing|paving|excavation|renovation|watermain|rehabilitation|engineering|demolition|electrical|mechanical)\b',r["title"],re.I))
-    records[r["id"]] = r
-if not total or not records:
-    raise ValueError("Empty source or Ontario result; preserving previous snapshot")
+    if future_notice(r["closes"]):
+        records[r["id"]] = r
+if not total:
+    raise ValueError("Empty source; preserving previous snapshot")
 path = pathlib.Path("data/live-tenders.json")
 path.parent.mkdir(exist_ok=True)
 tmp = path.with_suffix(".tmp")
