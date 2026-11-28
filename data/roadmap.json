@@ -12,7 +12,8 @@
         {
           "id": "1.2",
           "title": "Test mobile layouts, navigation and responsive tables",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Desktop and mobile smoke tests passed; visual layout and responsive table review outstanding."
         },
         {
           "id": "1.3",
@@ -40,8 +41,8 @@
         {
           "id": "1.7",
           "title": "Add automated browser-based functional tests",
-          "status": "in progress",
-          "evidence": "Browser installation failed twice; pinned Playwright container configured. Awaiting successful execution."
+          "status": "implemented",
+          "evidence": "Playwright desktop/mobile smoke workflow passed run 46202156525; broader interaction coverage remains task 1.3."
         },
         {
           "id": "1.8",
@@ -64,7 +65,7 @@
           "id": "2.2",
           "title": "Identify duplicates, alternate names and subsidiaries",
           "status": "in progress",
-          "evidence": "No duplicate IDs or exact normalized names; alternate names and subsidiaries still need research."
+          "evidence": "No exact normalized duplicate names or IDs; shared Sierra domain identified for corporate review."
         },
         {
           "id": "2.3",
@@ -79,12 +80,14 @@
         {
           "id": "2.5",
           "title": "Validate websites and business telephone numbers",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "321 populated phone fields passed digit-count checks; 65 websites passed basic HTTP domain syntax checks. Live ownership and reachability unverified."
         },
         {
           "id": "2.6",
           "title": "Introduce field-level sources and verification dates",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "RESEARCH-STANDARDS.md defines field-level provenance and dates; migration and actual verification outstanding."
         },
         {
           "id": "2.7",
@@ -156,7 +159,7 @@
           "id": "4.1",
           "title": "Standardize and validate 199 previously recorded street addresses",
           "status": "in progress",
-          "evidence": "Address worklist normalizes whitespace; factual address verification outstanding."
+          "evidence": "199 recorded addresses exported with whitespace normalization to data/address-review.csv; factual validation outstanding."
         },
         {
           "id": "4.2",
@@ -172,7 +175,7 @@
           "id": "4.4",
           "title": "Build reusable Python geocoding workflow with caching",
           "status": "in progress",
-          "evidence": "Offline CSV export and reviewed GeoJSON import implemented in scripts/geocode_worklist.py; provider selection, caching and execution testing outstanding."
+          "evidence": "Offline export/import tool and 199-row review worklist available; geocoding provider and caching outstanding."
         },
         {
           "id": "4.5",
