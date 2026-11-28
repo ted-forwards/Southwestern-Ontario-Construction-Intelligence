@@ -8,13 +8,13 @@ permissions:
 jobs:
   smoke:
     runs-on: ubuntu-latest
+    container: mcr.microsoft.com/playwright:v1.51.1-noble
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-save playwright@1.51.1
-      - run: npx playwright install chromium
       - run: |
           python3 -m http.server 8000 > /tmp/soci-http.log 2>&1 &
           node scripts/browser-smoke.cjs
