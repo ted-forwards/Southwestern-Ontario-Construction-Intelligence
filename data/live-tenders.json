@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:01:38+00:00",
+  "updated": "2026-11-28T21:51:38+00:00",
   "source": "CanadaBuys",
   "records": [
     {
@@ -51,7 +51,7 @@
       "title": "SA-Printing Services",
       "id": "PW-__CW-001-79905",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Nunavut Territory\n*Quebec (except NCR)\n*New Brunswick\n*Germany\n*Newfoundland and Labrador\n*Northwest Territories\n*Nova Scotia\n*Ontario (except NCR)\n*Manitoba\n*British Columbia\n*Prince Edward Island\n*Alberta\n*Saskatchewan\n*National Capital Region (NCR)\n*Yukon",
+      "region": "*Nunavut Territory\n*Quebec (except NCR)\n*New Brunswick\n*Germany\n*Newfoundland and Labrador\n*Northwest Territories\n*Nova Scotia\n*Ontario (except NCR)\n*Yukon\n*National Capital Region (NCR)\n*Saskatchewan\n*Alberta\n*Prince Edward Island\n*British Columbia\n*Manitoba",
       "closes": "2026-03-31T14:00:00",
       "url": "",
       "construction": false
@@ -60,7 +60,7 @@
       "title": "Supply Arrangement (T3PEA)",
       "id": "PW-_NSS-006-28191",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*National Capital Region (NCR)\n*Ontario (except NCR)\n*Prince Edward Island\n*Saskatchewan\n*Quebec (except NCR)\n*Yukon\n*Manitoba\n*Northwest Territories\n*Nova Scotia\n*Nunavut Territory\n*Newfoundland and Labrador\n*New Brunswick\n*British Columbia\n*Alberta",
+      "region": "*Ontario (except NCR)\n*National Capital Region (NCR)\n*Prince Edward Island\n*Northwest Territories\n*Yukon\n*Quebec (except NCR)\n*Saskatchewan\n*Manitoba\n*British Columbia\n*Nunavut Territory\n*Nova Scotia\n*New Brunswick\n*Newfoundland and Labrador\n*Alberta",
       "closes": "2026-05-19T14:00:00",
       "url": "",
       "construction": false
@@ -69,7 +69,7 @@
       "title": "Media Monitoring Services",
       "id": "PW-__CY-037-80201",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Alberta\n*Nunavut Territory\n*Nova Scotia\n*Manitoba\n*British Columbia\n*Quebec (except NCR)\n*Ontario (except NCR)\n*Prince Edward Island\n*Saskatchewan\n*National Capital Region (NCR)\n*Yukon\n*Newfoundland and Labrador\n*New Brunswick\n*Germany\n*Northwest Territories",
+      "region": "*Alberta\n*Ontario (except NCR)\n*Nova Scotia\n*Quebec (except NCR)\n*British Columbia\n*Manitoba\n*Nunavut Territory\n*National Capital Region (NCR)\n*Yukon\n*Saskatchewan\n*Prince Edward Island\n*New Brunswick\n*Newfoundland and Labrador\n*Germany\n*Northwest Territories",
       "closes": "2026-06-30T14:00:00",
       "url": "",
       "construction": false
@@ -78,26 +78,8 @@
       "title": "Hazardous Waste Disposal Services",
       "id": "PW-_NCS-030-11940",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Northwest Territories\n*Nova Scotia\n*New Brunswick\n*Newfoundland and Labrador\n*Nunavut Territory\n*Yukon\n*British Columbia\n*Quebec (except NCR)\n*Manitoba\n*Saskatchewan\n*Ontario (except NCR)\n*Prince Edward Island\n*National Capital Region (NCR)\n*Alberta",
+      "region": "*Northwest Territories\n*Nova Scotia\n*New Brunswick\n*Newfoundland and Labrador\n*Nunavut Territory\n*Yukon\n*Saskatchewan\n*Quebec (except NCR)\n*British Columbia\n*Manitoba\n*Ontario (except NCR)\n*Prince Edward Island\n*National Capital Region (NCR)\n*Alberta",
       "closes": "2026-09-14T14:00:00",
-      "url": "",
-      "construction": false
-    },
-    {
-      "title": "Uninterruptible Power Supply (UPS) Units",
-      "id": "cb-226-74548204",
-      "buyer": "Department of National Defence (DND)",
-      "region": "*Canada\n*Ontario (except NCR)",
-      "closes": "2026-11-27T14:00:00",
-      "url": "",
-      "construction": false
-    },
-    {
-      "title": "Furniture for Workspaces",
-      "id": "cb-472-24448645",
-      "buyer": "Department of National Defence (DND)",
-      "region": "*Kingston\n*Canada\n*Ontario (except NCR)",
-      "closes": "2026-11-27T17:00:00",
       "url": "",
       "construction": false
     },
@@ -111,19 +93,10 @@
       "construction": false
     },
     {
-      "title": "Primary Care Physician services – Beaver Creek Institution, Medium Security and Beaver Creek Institution, Minimum Security",
-      "id": "cb-40-33815887",
-      "buyer": "Correctional Service of Canada (CSC)",
-      "region": "*Ontario (except NCR)",
-      "closes": "2026-11-30T14:00:00",
-      "url": "",
-      "construction": false
-    },
-    {
       "title": "RFP - Property Management Services – Regional (RP4 Phase 2)",
       "id": "WS5832451279-Doc5832464974",
       "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Quebec (except NCR)\n*Yukon\n*Saskatchewan\n*Alberta\n*New Brunswick\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*British Columbia\n*Prince Edward Island\n*Manitoba\n*Northwest Territories\n*Nova Scotia\n*Nunavut Territory",
+      "region": "*Quebec (except NCR)\n*Alberta\n*Saskatchewan\n*Yukon\n*Newfoundland and Labrador\n*New Brunswick\n*Ontario (except NCR)\n*British Columbia\n*Prince Edward Island\n*Nova Scotia\n*Manitoba\n*Northwest Territories\n*Nunavut Territory",
       "closes": "2026-11-30T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110021998?anId=ANONYMOUS",
       "construction": false
@@ -183,15 +156,6 @@
       "construction": false
     },
     {
-      "title": "EQ754-270295 - Nassau Mills Dam at Lock 22 Replacement",
-      "id": "WS5881296127-Doc5881315907",
-      "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Ontario (except NCR)",
-      "closes": "2026-12-03T14:00:00",
-      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110026282?anId=ANONYMOUS",
-      "construction": true
-    },
-    {
       "title": "RFQ – Acumentrics 1U UPS hardware for DND",
       "id": "SSC-26-00035474:T",
       "buyer": "Shared Services Canada",
@@ -210,21 +174,30 @@
       "construction": false
     },
     {
-      "title": "F2599-260338 – CCG Cove Isle Drydock 2027",
-      "id": "WS5992093770-Doc5992173829",
-      "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Canada\n*Quebec (except NCR)\n*Ontario (except NCR)",
-      "closes": "2026-12-04T14:00:00",
-      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031594?anId=ANONYMOUS",
-      "construction": false
-    },
-    {
       "title": "F5561-260373 CCGS Capt. Jacques Cartier Dry Docking Refit",
       "id": "WS5920005782-Doc5920007026",
       "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Nova Scotia\n*Prince Edward Island\n*Ontario (except NCR)\n*Quebec (except NCR)\n*Newfoundland and Labrador",
+      "region": "*Nova Scotia\n*Prince Edward Island\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Quebec (except NCR)",
       "closes": "2026-12-04T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110027863?anId=ANONYMOUS",
+      "construction": false
+    },
+    {
+      "title": "Primary Care Physician services – Beaver Creek Institution, Medium Security and Beaver Creek Institution, Minimum Security",
+      "id": "cb-40-33815887",
+      "buyer": "Correctional Service of Canada (CSC)",
+      "region": "*Ontario (except NCR)",
+      "closes": "2026-12-04T14:00:00",
+      "url": "",
+      "construction": false
+    },
+    {
+      "title": "F2599-260338 – CCG Cove Isle Drydock 2027",
+      "id": "WS5992093770-Doc5992173829",
+      "buyer": "Department of Public Works and Government Services (PSPC)",
+      "region": "*Ontario (except NCR)\n*Canada\n*Quebec (except NCR)",
+      "closes": "2026-12-04T14:00:00",
+      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031594?anId=ANONYMOUS",
       "construction": false
     },
     {
@@ -249,7 +222,7 @@
       "title": "Industrial Textile Shredder",
       "id": "cb-862-24131246",
       "buyer": "Department of National Defence (DND)",
-      "region": "*Ontario (except NCR)\n*Petawawa\n*Canada",
+      "region": "*Canada\n*Petawawa\n*Ontario (except NCR)",
       "closes": "2026-12-04T16:00:00",
       "url": "",
       "construction": false
@@ -312,7 +285,7 @@
       "title": "Access Control and Intrusion Detection Services",
       "id": "cb-435-94227930",
       "buyer": "Canada Revenue Agency (CRA)",
-      "region": "*British Columbia\n*Canada\n*Ontario (except NCR)\n*Saskatchewan\n*Newfoundland and Labrador\n*Nova Scotia\n*Prince Edward Island\n*National Capital Region (NCR)\n*New Brunswick\n*Alberta\n*Manitoba\n*Quebec (except NCR)",
+      "region": "*British Columbia\n*Canada\n*Ontario (except NCR)\n*Nova Scotia\n*Prince Edward Island\n*National Capital Region (NCR)\n*Newfoundland and Labrador\n*New Brunswick\n*Alberta\n*Saskatchewan\n*Quebec (except NCR)\n*Manitoba",
       "closes": "2026-12-14T14:00:00",
       "url": "",
       "construction": false
@@ -330,7 +303,7 @@
       "title": "High Density Mobile Shelving",
       "id": "PW-__HN-446-81465",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Northwest Territories\n*Yukon\n*Manitoba\n*Alberta\n*Ontario (except NCR)\n*New Brunswick\n*British Columbia\n*Newfoundland and Labrador\n*National Capital Region (NCR)\n*Quebec (except NCR)\n*Saskatchewan\n*Prince Edward Island\n*Nova Scotia",
+      "region": "*Northwest Territories\n*Yukon\n*Alberta\n*New Brunswick\n*Ontario (except NCR)\n*British Columbia\n*Manitoba\n*Newfoundland and Labrador\n*Saskatchewan\n*Quebec (except NCR)\n*National Capital Region (NCR)\n*Prince Edward Island\n*Nova Scotia",
       "closes": "2026-12-15T14:00:00",
       "url": "",
       "construction": false
@@ -339,7 +312,7 @@
       "title": "Refresh #1 – RFSO EN578-221793-B_Digitization Services",
       "id": "WS3991178614-Doc5935815036",
       "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Yukon\n*Manitoba\n*Alberta\n*Nova Scotia\n*National Capital Region (NCR)\n*New Brunswick\n*Northwest Territories\n*Quebec (except NCR)\n*Prince Edward Island\n*British Columbia\n*Ontario (except NCR)\n*Saskatchewan\n*Newfoundland and Labrador",
+      "region": "*Yukon\n*Manitoba\n*Alberta\n*Nova Scotia\n*Ontario (except NCR)\n*Saskatchewan\n*British Columbia\n*Newfoundland and Labrador\n*New Brunswick\n*National Capital Region (NCR)\n*Northwest Territories\n*Quebec (except NCR)\n*Prince Edward Island",
       "closes": "2026-12-15T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110029390?anId=ANONYMOUS",
       "construction": false
@@ -390,11 +363,47 @@
       "construction": false
     },
     {
+      "title": "EQ754-270295 - Nassau Mills Dam at Lock 22 Replacement",
+      "id": "WS5881296127-Doc5881315907",
+      "buyer": "Department of Public Works and Government Services (PSPC)",
+      "region": "*Ontario (except NCR)",
+      "closes": "2026-12-17T14:00:00",
+      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110026282?anId=ANONYMOUS",
+      "construction": true
+    },
+    {
+      "title": "Subscription Agent Services",
+      "id": "cb-406-70394565",
+      "buyer": "Department of National Defence (DND)",
+      "region": "*Canada\n*Ontario (except NCR)\n*Kingston",
+      "closes": "2026-12-18T14:00:00",
+      "url": "",
+      "construction": false
+    },
+    {
+      "title": "EQ754-270345 Jordan Research Farm Building 30 Retrofit",
+      "id": "WS6003769993-Doc6003799161",
+      "buyer": "Department of Public Works and Government Services (PSPC)",
+      "region": "*Ontario (except NCR)",
+      "closes": "2026-12-18T14:00:00",
+      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032659?anId=ANONYMOUS",
+      "construction": true
+    },
+    {
       "title": "Purchase of 15 Low Temperature Growth Chambers",
       "id": "cb-240-83728150",
       "buyer": "Department of Agriculture and Agri-Food (AAFC)",
       "region": "*Ontario (except NCR)\n*Quebec (except NCR)",
       "closes": "2026-12-19T17:00:00",
+      "url": "",
+      "construction": false
+    },
+    {
+      "title": "NPP- W3915-270052/B -First Aid Manikins",
+      "id": "cb-54-97724436",
+      "buyer": "Department of National Defence (DND)",
+      "region": "*Ontario (except NCR)\n*Canada",
+      "closes": "2026-12-21T14:00:00",
       "url": "",
       "construction": false
     },
@@ -411,7 +420,7 @@
       "title": "RFSA - Exhibits: Project management, content development, design, writing, fabrication and installation services - turnkey and à la carte",
       "id": "cb-898-26415771",
       "buyer": "Parks Canada Agency (PC)",
-      "region": "*Ontario (except NCR)\n*Canada\n*Newfoundland and Labrador\n*Saskatchewan\n*Yukon\n*British Columbia\n*Quebec (except NCR)\n*Alberta\n*Prince Edward Island\n*Northwest Territories\n*New Brunswick\n*Manitoba\n*National Capital Region (NCR)\n*Nova Scotia",
+      "region": "*Newfoundland and Labrador\n*Yukon\n*Saskatchewan\n*Canada\n*Ontario (except NCR)\n*British Columbia\n*Quebec (except NCR)\n*Alberta\n*Prince Edward Island\n*Northwest Territories\n*New Brunswick\n*Manitoba\n*National Capital Region (NCR)\n*Nova Scotia",
       "closes": "2026-12-31T14:00:00",
       "url": "",
       "construction": false
@@ -430,7 +439,7 @@
       "id": "WS5776353370-Doc5999043074",
       "buyer": "Department of Public Works and Government Services (PSPC)",
       "region": "*Canada\n*Ontario (except NCR)",
-      "closes": "2027-01-12T14:00:00",
+      "closes": "2027-01-12T14:18:19",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032006?anId=ANONYMOUS",
       "construction": true
     },
@@ -510,7 +519,7 @@
       "title": "Medium/Large Vessel Recycling Services",
       "id": "PW-_MER-005-29423",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*National Capital Region (NCR)\n*Saskatchewan\n*Manitoba\n*Northwest Territories\n*New Brunswick\n*Alberta\n*Prince Edward Island\n*Nunavut Territory\n*Nova Scotia\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*British Columbia\n*Yukon\n*Quebec (except NCR)",
+      "region": "*National Capital Region (NCR)\n*Manitoba\n*Saskatchewan\n*Northwest Territories\n*New Brunswick\n*Alberta\n*Prince Edward Island\n*Nova Scotia\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Nunavut Territory\n*British Columbia\n*Yukon\n*Quebec (except NCR)",
       "closes": "2029-03-30T14:00:00",
       "url": "",
       "construction": false
@@ -528,7 +537,7 @@
       "title": "Furniture for Work Spaces",
       "id": "PW-__PQ-992-74154",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Ontario (except NCR)\n*British Columbia\n*Manitoba\n*Saskatchewan\n*Yukon\n*Nunavut Territory\n*National Capital Region (NCR)\n*Northwest Territories\n*Newfoundland and Labrador\n*Prince Edward Island\n*Alberta\n*Nova Scotia\n*Quebec (except NCR)\n*New Brunswick",
+      "region": "*British Columbia\n*Manitoba\n*Ontario (except NCR)\n*Northwest Territories\n*Saskatchewan\n*National Capital Region (NCR)\n*Yukon\n*Nunavut Territory\n*Newfoundland and Labrador\n*Prince Edward Island\n*Alberta\n*Nova Scotia\n*Quebec (except NCR)\n*New Brunswick",
       "closes": "2029-04-23T14:00:00",
       "url": "",
       "construction": false
@@ -564,7 +573,7 @@
       "title": "National Moving Services - Request for Supply Arrangement (RFSA) - Wave B",
       "id": "cb-1-54052272",
       "buyer": "Employment and Social Development Canada",
-      "region": "*Manitoba\n*Prince Edward Island\n*Ontario (except NCR)\n*Nova Scotia\n*New Brunswick\n*Quebec (except NCR)\n*Northwest Territories\n*Yukon\n*National Capital Region (NCR)\n*Saskatchewan\n*British Columbia\n*Newfoundland and Labrador\n*Alberta",
+      "region": "*Nova Scotia\n*New Brunswick\n*Manitoba\n*Ontario (except NCR)\n*Prince Edward Island\n*Quebec (except NCR)\n*Northwest Territories\n*Yukon\n*National Capital Region (NCR)\n*British Columbia\n*Saskatchewan\n*Newfoundland and Labrador\n*Alberta",
       "closes": "2033-10-11T14:00:00",
       "url": "",
       "construction": false
@@ -573,7 +582,7 @@
       "title": "EREP: Industry Day - Information and Engagement Session",
       "id": "PW-_ERD-005-26943",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Yukon\n*Alberta\n*New Brunswick\n*National Capital Region (NCR)\n*Saskatchewan\n*British Columbia\n*Northwest Territories\n*Prince Edward Island\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Nova Scotia\n*Quebec (except NCR)\n*Nunavut Territory\n*Foreign\n*Manitoba",
+      "region": "*Yukon\n*New Brunswick\n*Newfoundland and Labrador\n*Alberta\n*National Capital Region (NCR)\n*Saskatchewan\n*Prince Edward Island\n*Northwest Territories\n*British Columbia\n*Nova Scotia\n*Ontario (except NCR)\n*Foreign\n*Nunavut Territory\n*Quebec (except NCR)\n*Manitoba",
       "closes": "2040-01-02T14:00:00",
       "url": "",
       "construction": false
@@ -582,7 +591,7 @@
       "title": "Buses, Electric",
       "id": "PW-__HP-539-79947",
       "buyer": "Public Works and Government Services Canada",
-      "region": "*Quebec (except NCR)\n*Nunavut Territory\n*Manitoba\n*Saskatchewan\n*Prince Edward Island\n*Alberta\n*New Brunswick\n*Yukon\n*British Columbia\n*Nova Scotia\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Northwest Territories",
+      "region": "*Quebec (except NCR)\n*Nunavut Territory\n*Saskatchewan\n*Manitoba\n*Alberta\n*Yukon\n*British Columbia\n*New Brunswick\n*Prince Edward Island\n*Northwest Territories\n*Nova Scotia\n*Newfoundland and Labrador\n*Ontario (except NCR)",
       "closes": "2046-04-16T15:00:00",
       "url": "",
       "construction": false
@@ -591,7 +600,7 @@
       "title": "Terrestrial Archaeology Services – Supply Arrangement",
       "id": "cb-6322-42499867",
       "buyer": "Parks Canada",
-      "region": "*Northwest Territories\n*National Capital Region (NCR)\n*Nova Scotia\n*Manitoba\n*Newfoundland and Labrador\n*Alberta\n*Canada\n*New Brunswick\n*Ontario (except NCR)\n*Saskatchewan\n*Yukon\n*British Columbia\n*Indigenous Lands\n*Prince Edward Island\n*Quebec (except NCR)",
+      "region": "*National Capital Region (NCR)\n*Nova Scotia\n*Manitoba\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Alberta\n*Canada\n*New Brunswick\n*Yukon\n*British Columbia\n*Saskatchewan\n*Indigenous Lands\n*Northwest Territories\n*Prince Edward Island\n*Quebec (except NCR)",
       "closes": "2100-12-13T14:00:00",
       "url": "",
       "construction": false
