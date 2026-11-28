@@ -193,9 +193,9 @@
   {
     "rank": 5,
     "name": "VanRooyen Earthmoving",
-    "city": "Southwestern Ontario",
+    "city": "Woodstock",
     "sector": "Earthworks",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-424-2214",
     "owner": "Not verified",
     "features": "$13.62M submitted bid for Innovation Park",
     "website": "",
@@ -205,7 +205,7 @@
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
     "id": "SOCI-0005",
-    "phone": "",
+    "phone": "519-424-2214",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -223,7 +223,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "714389 Middletown Line",
+    "addressSource": "https://www.conestogaheavy.ca/members/members_byname_main.html",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-424-2214",
+        "address": "714389 Middletown Line",
+        "city": "Woodstock",
+        "website": null,
+        "source": "https://www.conestogaheavy.ca/members/members_byname_main.html",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 6,
@@ -1838,8 +1850,18 @@
         "website": "https://currancontractors.com",
         "source": "https://www.shcaon.com/contractors/",
         "status": "Published association listing; website not independently tested"
+      },
+      {
+        "phone": null,
+        "address": "283 Confederation Street",
+        "city": "Sarnia",
+        "website": "https://www.currancontractors.com",
+        "source": "https://ogca.ca/membership/member-directory/",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
       }
-    ]
+    ],
+    "address": "283 Confederation Street",
+    "addressSource": "https://ogca.ca/membership/member-directory/"
   },
   {
     "rank": 41,
@@ -2628,7 +2650,7 @@
   {
     "rank": 58,
     "name": "Navacon Construction",
-    "city": "St. George",
+    "city": "Brantford",
     "sector": "Civil infrastructure",
     "contact": "Johnnie Abel; Public business phone: 519-754-4646",
     "owner": "Not verified",
@@ -2659,17 +2681,29 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "53 Sharp Road Unit 1",
+    "addressSource": "https://canada.constructconnect.com/dcn/certificates-and-notices/C5799C50-7D1F-4C9D-8881-39D6DB8D3440",
+    "contactEvidenceHistory": [
+      {
+        "phone": null,
+        "address": "53 Sharp Road Unit 1",
+        "city": "Brantford",
+        "website": null,
+        "source": "https://canada.constructconnect.com/dcn/certificates-and-notices/C5799C50-7D1F-4C9D-8881-39D6DB8D3440",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 59,
     "name": "Regional Sewer and Watermain",
     "city": "Cambridge",
     "sector": "Civil infrastructure",
-    "contact": "Robert Cherri",
+    "contact": "Robert Cherri; Public business phone: 519-650-5151",
     "owner": "Not verified",
     "features": "Listed on Ingersoll reconstruction prequalification tender; Successful bidder on Waterloo T2024-133 roundabout contract for $9.623M excluding HST (2024); also submitted $12.860M on T2024-152.",
-    "website": "",
+    "website": "https://www.regionalsewer.com/",
     "source": "https://ingersoll.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/532c5405-587b-498b-944b-e55ec2b4af14",
     "tier": "A",
     "revenue": "Not estimated",
@@ -2677,7 +2711,7 @@
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "additionalSource": "https://pub-regionofwaterloo.escribemeetings.com/filestream.ashx?DocumentId=9100",
     "id": "SOCI-0059",
-    "phone": "",
+    "phone": "519-650-5151",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 25,
     "scoreBreakdown": {
@@ -2695,7 +2729,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "1850 Whistle Bare Road",
+    "addressSource": "https://www.regionalsewer.com/contact",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-650-5151",
+        "address": "1850 Whistle Bare Road",
+        "city": "Cambridge",
+        "website": "https://www.regionalsewer.com/",
+        "source": "https://www.regionalsewer.com/contact",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 60,
@@ -3122,18 +3168,18 @@
     "rank": 72,
     "name": "Capital Paving",
     "city": "Guelph",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-822-4511",
     "owner": "Not verified",
     "sector": "Paving",
     "features": "Submitted $12.071M bid on Waterloo T2024-152 road improvements",
     "source": "https://pub-regionofwaterloo.escribemeetings.com/filestream.ashx?DocumentId=8526",
-    "website": "",
+    "website": "https://capitalpaving.net/",
     "tier": "A",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Assess contract surety needs, equipment and fleet exposures, and contractor liability; confirm actual bond requirements.",
     "id": "SOCI-0072",
-    "phone": "",
+    "phone": "519-822-4511",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -3151,24 +3197,36 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "4459 Concession Road 7",
+    "addressSource": "https://capitalpaving.net/contact-us/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-822-4511",
+        "address": "4459 Concession Road 7",
+        "city": "Guelph",
+        "website": "https://capitalpaving.net/",
+        "source": "https://capitalpaving.net/contact-us/",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 73,
     "name": "Steed and Evans",
     "city": "St. Jacobs",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-744-7315",
     "owner": "Not verified",
     "sector": "Civil infrastructure",
     "features": "Submitted $12.666M bid on Waterloo T2024-152",
     "source": "https://pub-regionofwaterloo.escribemeetings.com/filestream.ashx?DocumentId=8526",
-    "website": "",
+    "website": "https://www.steedandevans.ca",
     "tier": "A",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Assess contract surety needs, equipment and fleet exposures, and contractor liability; confirm actual bond requirements.",
     "id": "SOCI-0073",
-    "phone": "",
+    "phone": "519-744-7315",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -3186,7 +3244,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "3000 Ament Line",
+    "addressSource": "https://www.conestogaheavy.ca/members/members_byname_main.html",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-744-7315",
+        "address": "3000 Ament Line",
+        "city": "St. Jacobs",
+        "website": "https://www.steedandevans.ca",
+        "source": "https://www.conestogaheavy.ca/members/members_byname_main.html",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 74,
@@ -3789,12 +3859,12 @@
   {
     "rank": 91,
     "name": "Ball Construction",
-    "city": "Waterloo Region (market)",
+    "city": "Kitchener",
     "sector": "General construction",
     "contact": "Not established",
     "owner": "Not verified",
     "features": "Caledon East recreation centre, 2025 commercial award category over $20M; additional business park recognition",
-    "website": "",
+    "website": "http://www.ballcon.com",
     "source": "https://www.linkedin.com/posts/grand-valley-construction-association_congratulations-to-the-2025-gvca-building-activity-7309985562612899843-BIHW",
     "additionalSource": "",
     "tier": "A",
@@ -3820,17 +3890,29 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "5 Shirley Avenue",
+    "addressSource": "https://ogca.ca/membership/member-directory/",
+    "contactEvidenceHistory": [
+      {
+        "phone": null,
+        "address": "5 Shirley Avenue",
+        "city": "Kitchener",
+        "website": "http://www.ballcon.com",
+        "source": "https://ogca.ca/membership/member-directory/",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 92,
     "name": "Collaborative Structures Limited",
-    "city": "Waterloo Region (market)",
+    "city": "Cambridge",
     "sector": "General construction",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-658-2750",
     "owner": "Not verified",
     "features": "Four 2025 GVCA awards across industrial and educational facilities; largest category $10–20M",
-    "website": "",
+    "website": "http://www.collaborativestructures.com/",
     "source": "https://collaborativestructures.com/company/awards/",
     "additionalSource": "https://www.linkedin.com/posts/grand-valley-construction-association_congratulations-to-the-2025-gvca-building-activity-7309985562612899843-BIHW",
     "tier": "A",
@@ -3838,7 +3920,7 @@
     "value": "Not established",
     "why": "Review project-specific builders risk, liability and surety capacity; award category indicates project scale, not annual revenue or exact contract value.",
     "id": "SOCI-0092",
-    "phone": "",
+    "phone": "519-658-2750",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 10,
     "scoreBreakdown": {
@@ -3856,17 +3938,29 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "6683 Ellis Road",
+    "addressSource": "https://canada.constructconnect.com/dcn/canadian-construction-tenders/E713B955-F58D-4423-922C-3C0A26D555D8",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-658-2750",
+        "address": "6683 Ellis Road",
+        "city": "Cambridge",
+        "website": "http://www.collaborativestructures.com/",
+        "source": "https://canada.constructconnect.com/dcn/canadian-construction-tenders/E713B955-F58D-4423-922C-3C0A26D555D8",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 93,
     "name": "Melloul-Blamey Construction",
-    "city": "Waterloo Region (market)",
+    "city": "Waterloo",
     "sector": "General construction",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-886-8850",
     "owner": "Not verified",
     "features": "2025 industrial award category $10–20M and condominium project category over $20M",
-    "website": "",
+    "website": "https://www.melloul.com/",
     "source": "https://www.linkedin.com/posts/grand-valley-construction-association_congratulations-to-the-2025-gvca-building-activity-7309985562612899843-BIHW",
     "additionalSource": "",
     "tier": "A",
@@ -3874,7 +3968,7 @@
     "value": "Not established",
     "why": "Review project-specific builders risk, liability and surety capacity; award category indicates project scale, not annual revenue or exact contract value.",
     "id": "SOCI-0093",
-    "phone": "",
+    "phone": "519-886-8850",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 10,
     "scoreBreakdown": {
@@ -3892,7 +3986,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "address": "700 Rupert Street Unit A",
+    "addressSource": "https://www.melloul.com/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-886-8850",
+        "address": "700 Rupert Street Unit A",
+        "city": "Waterloo",
+        "website": "https://www.melloul.com/",
+        "source": "https://www.melloul.com/",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 94,
@@ -3935,7 +4041,7 @@
     "name": "Nith Valley Construction",
     "city": "Waterloo Region (market)",
     "sector": "General construction",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-662-1324",
     "owner": "Not verified",
     "features": "Sheltercare facility; 2025 institutional award category $5–10M",
     "website": "",
@@ -3946,7 +4052,7 @@
     "value": "Not established",
     "why": "Review project-specific builders risk, liability and surety capacity; award category indicates project scale, not annual revenue or exact contract value.",
     "id": "SOCI-0095",
-    "phone": "",
+    "phone": "519-662-1324",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 10,
     "scoreBreakdown": {
@@ -3964,7 +4070,17 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-662-1324",
+        "address": null,
+        "city": null,
+        "website": null,
+        "source": "https://www.gvca.org/about-us/board-of-directors/",
+        "status": "Source checked 2026-11-28; directory links not independently tested"
+      }
+    ]
   },
   {
     "rank": 96,
