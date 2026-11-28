@@ -1,0 +1,22 @@
+{
+  "updated": "2026-11-28T23:56:58.455805+00:00",
+  "baseline": "2026-11-28",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "companies": 597,
+      "contactRoutes": 325,
+      "addresses": 199,
+      "researchDates": 0,
+      "recordedAwards": 3
+    }
+  ],
+  "events": [],
+  "weekly": {
+    "from": "2026-11-22",
+    "changedCompanies": 0,
+    "events": 0,
+    "added": 0,
+    "procurementChanges": 0
+  }
+}
