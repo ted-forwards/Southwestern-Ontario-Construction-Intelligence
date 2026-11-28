@@ -9,7 +9,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 1.1 Conduct live desktop browser review of all eight existing pages
 - [ ] 1.2 Test mobile layouts, navigation and responsive tables
 - [ ] 1.3 Test every search, filter, export and company profile link
-- [ ] 1.4 Review GitHub Actions results and resolve errors
+- [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-work CI passed: run 46201615136; continue checking subsequent changes.
 - [ ] 1.5 Confirm consistent scoring methodologies
 - [ ] 1.6 Consolidate duplicated JavaScript into shared modules
 - [ ] 1.7 Add automated browser-based functional tests
@@ -17,14 +17,14 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 2. Company database quality (Critical)
 
-- [ ] 2.1 Audit all 597 records against a standardized schema
-- [ ] 2.2 Identify duplicates, alternate names and subsidiaries
+- [x] 2.1 Audit all 597 records against a standardized schema — implemented: Audited 597 records against required field types, IDs, score sums and coordinate pairing; no issues in initial audit.
+- [ ] 2.2 Identify duplicates, alternate names and subsidiaries — in progress: No duplicate IDs or exact normalized names; alternate names and subsidiaries still need research.
 - [ ] 2.3 Standardize names, industries and municipality labels
 - [ ] 2.4 Distinguish headquarters, branches and operating locations
 - [ ] 2.5 Validate websites and business telephone numbers
 - [ ] 2.6 Introduce field-level sources and verification dates
-- [ ] 2.7 Implement automated database quality checks before updates
-- [ ] 2.8 Create data dictionary and maintenance guide
+- [ ] 2.7 Implement automated database quality checks before updates — in progress: Expanded validator and CI integration committed; pre-update enforcement and execution verification outstanding.
+- [x] 2.8 Create data dictionary and maintenance guide — implemented: DATA-DICTIONARY.md documents observed schema and maintenance procedure.
 
 ## 3. Decision-maker and contact intelligence (Critical)
 
@@ -160,7 +160,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 15. Platform governance and documentation (High)
 
-- [x] 15.1 Create permanent Development Roadmap website tab
+- [x] 15.1 Create permanent Development Roadmap website tab — implemented: Roadmap page and consistent navigation committed; static audit passed.
 - [ ] 15.2 Publish detailed architecture diagram
 - [ ] 15.3 Document automated data collection workflows
 - [ ] 15.4 Maintain procurement and research source registry
