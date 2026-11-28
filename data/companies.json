@@ -1736,6 +1736,14 @@
         "website": "https://clarkecon.ca",
         "source": "https://www.shcaon.com/contractors/",
         "status": "Published association listing; website not independently tested"
+      },
+      {
+        "phone": "519-676-7226",
+        "address": "342 Chatham St. S.",
+        "city": "Blenheim",
+        "website": null,
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
       }
     ],
     "address": "342 Chatham St S",
@@ -2351,7 +2359,7 @@
     "name": "A.E. Belmont",
     "city": "LaSalle",
     "sector": "Civil infrastructure",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-796-1944",
     "owner": "Not verified",
     "features": "Excavation, grading, highway and road maintenance",
     "website": "",
@@ -2361,7 +2369,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0052",
-    "phone": "",
+    "phone": "519-796-1944",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2379,14 +2387,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-796-1944",
+        "address": "635 Smith Cres.",
+        "city": "LaSalle",
+        "website": null,
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
+      }
+    ],
+    "address": "635 Smith Cres.",
+    "addressSource": "https://hcawindsor.ca/members"
   },
   {
     "rank": 53,
     "name": "Amico Infrastructures",
     "city": "Oldcastle",
     "sector": "Civil infrastructure",
-    "contact": "Jamie Dilaudo",
+    "contact": "Jamie Dilaudo; Public business phone: 519-737-1577",
     "owner": "Not verified",
     "features": "Drainage, utilities, grading and road construction; $13.826M submitted bid on Waterloo T2024-152 (2024).",
     "website": "https://amico.build",
@@ -2397,7 +2417,7 @@
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "additionalSource": "https://pub-regionofwaterloo.escribemeetings.com/filestream.ashx?DocumentId=8526",
     "id": "SOCI-0053",
-    "phone": "",
+    "phone": "519-737-1577",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 15,
     "scoreBreakdown": {
@@ -2415,14 +2435,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-737-1577",
+        "address": "2199 Blackacre Drive",
+        "city": "Oldcastle",
+        "website": "https://www.amico.build",
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
+      }
+    ],
+    "address": "2199 Blackacre Drive",
+    "addressSource": "https://hcawindsor.ca/members"
   },
   {
     "rank": 54,
     "name": "Coco Concrete",
     "city": "Windsor",
     "sector": "Concrete",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-948-4186",
     "owner": "Not verified",
     "features": "Curb and gutter, slipform and concrete finishing",
     "website": "https://cococoncrete.com",
@@ -2432,7 +2464,7 @@
     "value": "Not established",
     "why": "Completed operations liability, mixer fleet or equipment, and project bonding where applicable.",
     "id": "SOCI-0054",
-    "phone": "",
+    "phone": "519-948-4186",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2450,14 +2482,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-948-4186",
+        "address": "6950 Cantelon Drive",
+        "city": "Windsor",
+        "website": "https://www.cococoncrete.com",
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
+      }
+    ],
+    "address": "6950 Cantelon Drive",
+    "addressSource": "https://hcawindsor.ca/members"
   },
   {
     "rank": 55,
     "name": "D'Amore Construction (2000)",
     "city": "Windsor",
     "sector": "Civil infrastructure",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-966-0554",
     "owner": "Not verified",
     "features": "Heavy civil and highway sitework",
     "website": "",
@@ -2467,7 +2511,7 @@
     "value": "Not established",
     "why": "Review performance and payment bonding, contractor liability, mobile equipment and fleet.",
     "id": "SOCI-0055",
-    "phone": "",
+    "phone": "519-966-0554",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2485,14 +2529,26 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-966-0554",
+        "address": "3914 North Service Road East",
+        "city": "Windsor",
+        "website": null,
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
+      }
+    ],
+    "address": "3914 North Service Road East",
+    "addressSource": "https://hcawindsor.ca/members"
   },
   {
     "rank": 56,
     "name": "Danruss Contracting",
     "city": "Windsor",
     "sector": "Earthworks",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-969-2248",
     "owner": "Not verified",
     "features": "Ready-mix, grading, equipment rental and site utilities",
     "website": "https://danruss.ca",
@@ -2502,7 +2558,7 @@
     "value": "Not established",
     "why": "Heavy equipment, commercial fleet, underground utility damage and pollution liability.",
     "id": "SOCI-0056",
-    "phone": "",
+    "phone": "519-969-2248",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -2520,7 +2576,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-969-2248",
+        "address": "3914 North Service Road East",
+        "city": "Windsor",
+        "website": "https://www.danruss.ca",
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
+      }
+    ],
+    "address": "3914 North Service Road East",
+    "addressSource": "https://hcawindsor.ca/members"
   },
   {
     "rank": 57,
@@ -13259,7 +13327,17 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "2538 Sunningdale Road East",
-    "addressSource": "https://ldhca.com/ldhca-associates/"
+    "addressSource": "https://ldhca.com/ldhca-associates/",
+    "contactEvidenceHistory": [
+      {
+        "phone": "519-256-4904",
+        "address": "3450 Russell St.",
+        "city": "Windsor",
+        "website": null,
+        "source": "https://hcawindsor.ca/members",
+        "status": "Association listing; branch and website verification pending"
+      }
+    ]
   },
   {
     "rank": 355,
