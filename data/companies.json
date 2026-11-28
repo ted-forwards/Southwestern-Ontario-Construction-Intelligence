@@ -11633,21 +11633,21 @@
   {
     "rank": 306,
     "name": "King Drilling Ltd.",
-    "city": "Location unverified",
+    "city": "London",
     "sector": "Drilling",
-    "contact": "Not established",
+    "contact": "Not established; Public business phone: 519-521-9569",
     "owner": "Not verified",
     "features": "User-supplied business listing; not independently verified",
     "address": "100 Kellogg Ln",
     "addressSource": "User-supplied Maps listing; unverified",
-    "website": "",
+    "website": "http://www.kingdrilling.ca",
     "source": "https://www.google.com/maps/search/?api=1&query=King%20Drilling%20Ltd.%20100%20Kellogg%20Ln%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Potential contractor liability, equipment or fleet exposure; verify operations and location.",
     "id": "SOCI-0306",
-    "phone": "",
+    "phone": "519-521-9569",
     "researchStatus": "Existing evidence not independently reverified",
     "score": 0,
     "scoreBreakdown": {
@@ -11665,7 +11665,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://orcga.com/members/34879/king-drilling-ltd/",
+    "contactEvidenceHistory": [
+      {
+        "website": "http://www.kingdrilling.ca",
+        "source": "https://orcga.com/members/34879/king-drilling-ltd/",
+        "phone": "519-521-9569",
+        "address": "100 Kellogg Lane",
+        "contactSource": "https://www.allbiz.ca/king-drilling-ltd-519-521-9569",
+        "city": "London",
+        "status": "Directory supported; direct site untested"
+      }
+    ]
   },
   {
     "rank": 307,
@@ -11966,14 +11978,14 @@
   {
     "rank": 315,
     "name": "Double D Directional Drilling",
-    "city": "Location unverified",
+    "city": "Chatham",
     "sector": "Drilling",
     "contact": "Public business phone: 519-350-3864",
     "owner": "Not verified",
     "features": "User-supplied business listing; geographic coverage and operations require verification",
     "address": "7975 Grande River Line",
     "addressSource": "User-supplied Maps listing; unverified",
-    "website": "",
+    "website": "https://doubleddirectionaldrilling.ca/",
     "source": "https://www.google.com/maps/search/?api=1&query=Double%20D%20Directional%20Drilling%207975%20Grande%20River%20Line%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
@@ -11998,19 +12010,31 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://doubleddirectionaldrilling.ca/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://doubleddirectionaldrilling.ca/",
+        "source": "https://doubleddirectionaldrilling.ca/",
+        "phone": "519-350-3864",
+        "address": "",
+        "contactSource": "https://doubleddirectionaldrilling.ca/",
+        "city": "Chatham",
+        "status": "Official website inspected"
+      }
+    ]
   },
   {
     "rank": 316,
     "name": "Xact Drilling",
-    "city": "Location unverified",
+    "city": "Burford",
     "sector": "Drilling",
     "contact": "Public business phone: 519-449-1848",
     "owner": "Not verified",
     "features": "User-supplied business listing; geographic coverage and operations require verification",
     "address": "20 Brian Dr",
     "addressSource": "User-supplied Maps listing; unverified",
-    "website": "",
+    "website": "https://xactdrilling.com/",
     "source": "https://www.google.com/maps/search/?api=1&query=Xact%20Drilling%2020%20Brian%20Dr%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
@@ -12035,19 +12059,31 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://xactdrilling.com/contact-us.html",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://xactdrilling.com/",
+        "source": "https://xactdrilling.com/contact-us.html",
+        "phone": "519-449-1848",
+        "address": "20 Brian Drive",
+        "contactSource": "https://xactdrilling.com/contact-us.html",
+        "city": "Burford",
+        "status": "Official website inspected"
+      }
+    ]
   },
   {
     "rank": 317,
     "name": "De Regt Drilling",
-    "city": "Location unverified",
+    "city": "Ilderton",
     "sector": "Drilling",
     "contact": "Public business phone: 226-236-1451",
     "owner": "Not verified",
     "features": "User-supplied business listing; geographic coverage and operations require verification",
     "address": "11697 Hedley Dr",
     "addressSource": "User-supplied Maps listing; unverified",
-    "website": "",
+    "website": "https://www.deregtdrilling.com/",
     "source": "https://www.google.com/maps/search/?api=1&query=De%20Regt%20Drilling%2011697%20Hedley%20Dr%20Ontario",
     "tier": "C",
     "revenue": "Not estimated",
@@ -12072,7 +12108,19 @@
     "employeeEvidence": "",
     "fleetSize": null,
     "latitude": null,
-    "longitude": null
+    "longitude": null,
+    "websiteSource": "https://www.deregtdrilling.com/",
+    "contactEvidenceHistory": [
+      {
+        "website": "https://www.deregtdrilling.com/",
+        "source": "https://www.deregtdrilling.com/",
+        "phone": "",
+        "address": "",
+        "contactSource": "https://www.deregtdrilling.com/",
+        "city": "Ilderton",
+        "status": "Official website inspected"
+      }
+    ]
   },
   {
     "rank": 318,
