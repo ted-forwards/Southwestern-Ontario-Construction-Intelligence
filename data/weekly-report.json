@@ -1,0 +1,566 @@
+{
+  "generated": "2026-11-28",
+  "metrics": {
+    "Companies": 597,
+    "Recorded contact routes": 325,
+    "Recorded addresses": 199,
+    "Recorded research dates": 0,
+    "Linked procurement records": 23,
+    "Marked verified procurement records": 0
+  },
+  "cities": [
+    [
+      "Location unverified",
+      326
+    ],
+    [
+      "London",
+      51
+    ],
+    [
+      "Aylmer",
+      18
+    ],
+    [
+      "St. Thomas",
+      15
+    ],
+    [
+      "Woodstock",
+      8
+    ],
+    [
+      "Sarnia",
+      8
+    ],
+    [
+      "Dorchester",
+      7
+    ],
+    [
+      "Windsor",
+      6
+    ],
+    [
+      "Waterloo Region (market)",
+      5
+    ],
+    [
+      "Tillsonburg",
+      5
+    ],
+    [
+      "Strathroy",
+      4
+    ],
+    [
+      "Mount Brydges",
+      4
+    ],
+    [
+      "Waterloo",
+      4
+    ],
+    [
+      "Ingersoll",
+      4
+    ],
+    [
+      "Norwich",
+      4
+    ],
+    [
+      "Norfolk",
+      4
+    ],
+    [
+      "Thamesville",
+      3
+    ],
+    [
+      "Brantford",
+      3
+    ],
+    [
+      "Cambridge",
+      3
+    ],
+    [
+      "Kitchener",
+      3
+    ],
+    [
+      "Zurich",
+      3
+    ],
+    [
+      "Clinton",
+      3
+    ],
+    [
+      "Markdale",
+      3
+    ],
+    [
+      "Thames Centre",
+      3
+    ],
+    [
+      "Warwick",
+      2
+    ],
+    [
+      "Arkona",
+      2
+    ],
+    [
+      "Watford",
+      2
+    ],
+    [
+      "Blenheim",
+      2
+    ],
+    [
+      "Chatham",
+      2
+    ],
+    [
+      "Wyoming",
+      2
+    ],
+    [
+      "Guelph",
+      2
+    ],
+    [
+      "Brigden",
+      2
+    ],
+    [
+      "Port Stanley",
+      2
+    ],
+    [
+      "Springfield",
+      2
+    ],
+    [
+      "Bayfield",
+      2
+    ],
+    [
+      "Bluewater",
+      2
+    ],
+    [
+      "Mitchell",
+      2
+    ],
+    [
+      "Southgate",
+      2
+    ],
+    [
+      "Grey Highlands",
+      2
+    ],
+    [
+      "Chatsworth",
+      2
+    ],
+    [
+      "Tara",
+      2
+    ],
+    [
+      "Point Edward",
+      2
+    ],
+    [
+      "Corunna",
+      2
+    ],
+    [
+      "Alvinston",
+      2
+    ],
+    [
+      "Burgessville",
+      2
+    ],
+    [
+      "Belmont",
+      2
+    ],
+    [
+      "Simcoe",
+      2
+    ],
+    [
+      "Thamesford",
+      2
+    ],
+    [
+      "Ayr",
+      2
+    ],
+    [
+      "St. Marys",
+      1
+    ],
+    [
+      "Dashwood",
+      1
+    ],
+    [
+      "Sombra",
+      1
+    ],
+    [
+      "Forest",
+      1
+    ],
+    [
+      "Inwood",
+      1
+    ],
+    [
+      "LaSalle",
+      1
+    ],
+    [
+      "Oldcastle",
+      1
+    ],
+    [
+      "St. Jacobs",
+      1
+    ],
+    [
+      "St. Clements",
+      1
+    ],
+    [
+      "Waterloo Region (project area)",
+      1
+    ],
+    [
+      "London (listed branch)",
+      1
+    ],
+    [
+      "Cambridge (project location)",
+      1
+    ],
+    [
+      "Guelph (project location)",
+      1
+    ],
+    [
+      "Central Elgin",
+      1
+    ],
+    [
+      "Auburn",
+      1
+    ],
+    [
+      "Seaforth",
+      1
+    ],
+    [
+      "Hay",
+      1
+    ],
+    [
+      "Goderich",
+      1
+    ],
+    [
+      "Milverton",
+      1
+    ],
+    [
+      "Wingham",
+      1
+    ],
+    [
+      "Paisley",
+      1
+    ],
+    [
+      "Elmvale",
+      1
+    ],
+    [
+      "Brockton",
+      1
+    ],
+    [
+      "West Grey",
+      1
+    ],
+    [
+      "Mildmay",
+      1
+    ],
+    [
+      "Orangeville",
+      1
+    ],
+    [
+      "Hanover",
+      1
+    ],
+    [
+      "Owen Sound",
+      1
+    ],
+    [
+      "St. Clair",
+      1
+    ],
+    [
+      "Chatham-Kent",
+      1
+    ],
+    [
+      "Strathroy-Caradoc",
+      1
+    ],
+    [
+      "Vienna",
+      1
+    ],
+    [
+      "Dutton/Dunwich",
+      1
+    ],
+    [
+      "Burgessville / Norwich",
+      1
+    ],
+    [
+      "Shedden",
+      1
+    ],
+    [
+      "Delhi",
+      1
+    ],
+    [
+      "Innerkip",
+      1
+    ],
+    [
+      "Scotland",
+      1
+    ],
+    [
+      "Glencoe",
+      1
+    ],
+    [
+      "Ontario",
+      1
+    ],
+    [
+      "Middlesex Centre",
+      1
+    ],
+    [
+      "Lucan Biddulph",
+      1
+    ],
+    [
+      "Wilmot",
+      1
+    ],
+    [
+      "Wellesley",
+      1
+    ],
+    [
+      "Oakland",
+      1
+    ],
+    [
+      "Port Rowan",
+      1
+    ],
+    [
+      "Branchton",
+      1
+    ],
+    [
+      "Elmira",
+      1
+    ],
+    [
+      "Burford",
+      1
+    ],
+    [
+      "Ilderton",
+      1
+    ]
+  ],
+  "industries": [
+    [
+      "Earthworks",
+      152
+    ],
+    [
+      "General construction",
+      78
+    ],
+    [
+      "Heavy haulage and trucking",
+      52
+    ],
+    [
+      "Civil infrastructure",
+      46
+    ],
+    [
+      "Aggregate supply",
+      44
+    ],
+    [
+      "Concrete cutting and forming",
+      31
+    ],
+    [
+      "Environmental services",
+      30
+    ],
+    [
+      "Crushing and demolition",
+      24
+    ],
+    [
+      "Drainage",
+      21
+    ],
+    [
+      "Drilling",
+      16
+    ],
+    [
+      "Concrete",
+      14
+    ],
+    [
+      "Hydrovac",
+      12
+    ],
+    [
+      "Foundations and shoring",
+      9
+    ],
+    [
+      "Paving",
+      7
+    ],
+    [
+      "Landscaping",
+      6
+    ],
+    [
+      "Utility services",
+      6
+    ],
+    [
+      "Mechanical / electrical",
+      5
+    ],
+    [
+      "Demolition / recycling",
+      5
+    ],
+    [
+      "Specialty contracting",
+      5
+    ],
+    [
+      "Development",
+      5
+    ],
+    [
+      "Well drilling",
+      5
+    ],
+    [
+      "Industrial construction",
+      3
+    ],
+    [
+      "Residential construction",
+      3
+    ],
+    [
+      "Renovation",
+      3
+    ],
+    [
+      "Restoration",
+      2
+    ],
+    [
+      "Commercial construction",
+      1
+    ],
+    [
+      "Engineering consulting",
+      1
+    ],
+    [
+      "Roofing",
+      1
+    ],
+    [
+      "Contracting (unverified)",
+      1
+    ],
+    [
+      "Masonry",
+      1
+    ],
+    [
+      "Deck construction",
+      1
+    ],
+    [
+      "Trucking",
+      1
+    ],
+    [
+      "Waterproofing",
+      1
+    ],
+    [
+      "Environmental drilling",
+      1
+    ],
+    [
+      "Shoring",
+      1
+    ],
+    [
+      "Telecommunications construction",
+      1
+    ],
+    [
+      "Concrete cutting",
+      1
+    ],
+    [
+      "Demolition",
+      1
+    ]
+  ],
+  "weeklyChanges": null,
+  "monitorUpdated": null,
+  "note": "Initial snapshot generated from master data; missing monitoring history is not zero activity."
+}
