@@ -1,0 +1,220 @@
+# SOCI – BFL development roadmap
+
+Who should I contact? Why should I contact them? What insurance opportunities should I discuss?
+
+Historical baseline counts are not a fresh audit. Pending review does not mean absent. Implemented roadmap page awaits browser verification. Release durations are indicative, not commitments. Private CRM must use authenticated infrastructure.
+
+## 1. Website stabilization and quality assurance (Critical)
+
+- [ ] 1.1 Conduct live desktop browser review of all eight existing pages
+- [ ] 1.2 Test mobile layouts, navigation and responsive tables
+- [ ] 1.3 Test every search, filter, export and company profile link
+- [ ] 1.4 Review GitHub Actions results and resolve errors
+- [ ] 1.5 Confirm consistent scoring methodologies
+- [ ] 1.6 Consolidate duplicated JavaScript into shared modules
+- [ ] 1.7 Add automated browser-based functional tests
+- [ ] 1.8 Review performance, accessibility and error handling
+
+## 2. Company database quality (Critical)
+
+- [ ] 2.1 Audit all 597 records against a standardized schema
+- [ ] 2.2 Identify duplicates, alternate names and subsidiaries
+- [ ] 2.3 Standardize names, industries and municipality labels
+- [ ] 2.4 Distinguish headquarters, branches and operating locations
+- [ ] 2.5 Validate websites and business telephone numbers
+- [ ] 2.6 Introduce field-level sources and verification dates
+- [ ] 2.7 Implement automated database quality checks before updates
+- [ ] 2.8 Create data dictionary and maintenance guide
+
+## 3. Decision-maker and contact intelligence (Critical)
+
+- [ ] 3.1 Prioritize the 224 previously identified prospects
+- [ ] 3.2 Identify publicly listed owners, presidents and CEOs
+- [ ] 3.3 Identify publicly listed CFOs, controllers and financial decision-makers
+- [ ] 3.4 Identify fleet, operations and risk management contacts
+- [ ] 3.5 Research missing official websites and business telephone numbers
+- [ ] 3.6 Record public business contact channels and professional profile links
+- [ ] 3.7 Assign verification status, source and last-reviewed date
+- [ ] 3.8 Create decision-maker research queue and track completion
+
+## 4. Geographic intelligence and geocoding (High)
+
+- [ ] 4.1 Standardize and validate 199 previously recorded street addresses
+- [ ] 4.2 Research 326 previously identified broad or unverified locations
+- [ ] 4.3 Select geocoding service with appropriate usage rights
+- [ ] 4.4 Build reusable Python geocoding workflow with caching
+- [ ] 4.5 Record match accuracy, source and verification status
+- [ ] 4.6 Generate verified business location GeoJSON
+- [ ] 4.7 Implement marker clustering and synchronized filters
+- [ ] 4.8 Add downloadable GIS datasets for ArcGIS Pro and other tools
+
+## 5. Sales territory analysis (High)
+
+- [ ] 5.1 Create proposed southwestern Ontario sales territory boundaries
+- [ ] 5.2 Assign verified companies to territories spatially
+- [ ] 5.3 Calculate total and priority prospects per territory
+- [ ] 5.4 Identify underserved markets and research gaps
+- [ ] 5.5 Build industry-specific concentration maps
+- [ ] 5.6 Create insurance opportunity heatmaps with appropriate aggregation
+- [ ] 5.7 Develop territory prospect lists and management reports
+- [ ] 5.8 Add territory filters to Executive and Insurance dashboards
+
+## 6. Procurement intelligence expansion (High)
+
+- [ ] 6.1 Assess feasibility of 30–50 Ontario procurement sources
+- [ ] 6.2 Evaluate ProcureData API access, licensing and coverage
+- [ ] 6.3 Verify CanadaBuys automated collection
+- [ ] 6.4 Integrate accessible municipal and regional feeds
+- [ ] 6.5 Standardize tender IDs, buyers, categories, locations and closing dates
+- [ ] 6.6 Separate open tenders, submitted bids, awards and cancellations
+- [ ] 6.7 Implement deduplication, expiry checks and source validation
+- [ ] 6.8 Add source health and freshness indicators
+
+## 7. Contract award intelligence (High)
+
+- [ ] 7.1 Reverify existing linked procurement records
+- [ ] 7.2 Research additional municipal construction awards
+- [ ] 7.3 Capture successful contractors and public contract values
+- [ ] 7.4 Record project locations, award dates and expected duration where available
+- [ ] 7.5 Match contractors to master IDs with reviewed rules
+- [ ] 7.6 Identify new contractors for database expansion
+- [ ] 7.7 Flag potential project insurance and surety discussions
+- [ ] 7.8 Create recent award dashboard and change feed
+
+## 8. Insurance opportunity intelligence (High)
+
+- [ ] 8.1 Develop detailed industry insurance exposure profiles
+- [ ] 8.2 Separate inferred exposures from documented company evidence
+- [ ] 8.3 Identify documented fleet, equipment and machinery indicators
+- [ ] 8.4 Identify potential bonding requirements from public tender documents
+- [ ] 8.5 Develop environmental and pollution exposure indicators
+- [ ] 8.6 Identify potential builder’s risk and installation discussions
+- [ ] 8.7 Create company-specific cross-selling matrices
+- [ ] 8.8 Develop practical insurance discovery questions
+
+## 9. Advanced prospect scoring (High)
+
+- [ ] 9.1 Review provisional 100-point screening methodology
+- [ ] 9.2 Separate opportunity, confidence and contact readiness
+- [ ] 9.3 Introduce defensible size and workforce indicators
+- [ ] 9.4 Incorporate verified awards and procurement activity
+- [ ] 9.5 Separate missing evidence from confirmed negative indicators
+- [ ] 9.6 Reduce bias toward industries with more inferred categories
+- [ ] 9.7 Rebuild Top 100 rankings with revised methodology
+- [ ] 9.8 Document score changes and outcome-based calibration
+
+## 10. Market expansion and competitive intelligence (Medium)
+
+- [ ] 10.1 Identify additional companies through permitted public sources
+- [ ] 10.2 Expand toward 1,000 researched companies
+- [ ] 10.3 Research associations and contractor directories
+- [ ] 10.4 Identify parents, acquisitions and corporate relationships
+- [ ] 10.5 Analyze regional industry concentrations
+- [ ] 10.6 Research major infrastructure and development projects
+- [ ] 10.7 Identify documented expansion and investment activity
+- [ ] 10.8 Develop sector-level market summaries
+
+## 11. Market monitoring and automation (High)
+
+- [ ] 11.1 Execute and verify first monitoring workflow
+- [ ] 11.2 Establish reliable daily snapshot baseline
+- [ ] 11.3 Validate change detection and retention rules
+- [ ] 11.4 Track new contacts and verified research improvements
+- [ ] 11.5 Track new awards and procurement changes
+- [ ] 11.6 Add opportunity ranking change detection
+- [ ] 11.7 Implement failure notifications and freshness warnings
+- [ ] 11.8 Build historical research productivity and growth dashboard
+
+## 12. Executive reporting (High)
+
+- [ ] 12.1 Generate automated weekly executive report
+- [ ] 12.2 Include new companies and researched contacts
+- [ ] 12.3 Include significant procurement and award developments
+- [ ] 12.4 Summarize priority ranking changes
+- [ ] 12.5 Report regional and industry research progress
+- [ ] 12.6 Generate downloadable PDF and CSV reports
+- [ ] 12.7 Add monthly and quarterly trends
+- [ ] 12.8 Establish authorized delivery and distribution controls
+
+## 13. Sales enablement tools (High)
+
+- [ ] 13.1 Build standardized downloadable company briefs
+- [ ] 13.2 Develop daily recommended prospect research list
+- [ ] 13.3 Create tailored introductory call preparation guides
+- [ ] 13.4 Generate company-specific insurance discovery questionnaires
+- [ ] 13.5 Develop industry-specific outreach templates
+- [ ] 13.6 Create pre-meeting research checklist
+- [ ] 13.7 Add shortlisted prospect comparison tool
+- [ ] 13.8 Include CASL guidance and human outreach review
+
+## 14. Private CRM and sales management (Future / secure environment)
+
+- [ ] 14.1 Select authenticated application and secure database architecture
+- [ ] 14.2 Define roles, permissions and territory access
+- [ ] 14.3 Implement authorized prospect assignment
+- [ ] 14.4 Build private contact and communication history
+- [ ] 14.5 Implement follow-up scheduling and renewal tracking
+- [ ] 14.6 Create sales pipeline and opportunity management
+- [ ] 14.7 Build secure CRM imports and exports
+- [ ] 14.8 Implement audit logs, backups and privacy controls
+
+## 15. Platform governance and documentation (High)
+
+- [x] 15.1 Create permanent Development Roadmap website tab
+- [ ] 15.2 Publish detailed architecture diagram
+- [ ] 15.3 Document automated data collection workflows
+- [ ] 15.4 Maintain procurement and research source registry
+- [ ] 15.5 Establish licensing, privacy and retention policies
+- [ ] 15.6 Secure API credentials and review repository exposure
+- [ ] 15.7 Create representative user guide
+- [ ] 15.8 Establish maintenance, testing and release process
+
+## Implementation releases
+
+1. Stabilization and governance — 1–2 weeks
+2. High-value prospect research — 2–4 weeks
+3. Geographic intelligence — 2–4 weeks
+4. Procurement intelligence — 3–6 weeks
+5. Automated business intelligence — 2–4 weeks
+6. Private sales platform — 4–8 weeks
+
+## Immediate work package
+
+1. Audit latest GitHub Actions results
+2. Resolve outstanding website functionality issues
+3. Publish 120-task roadmap
+4. Consolidate shared scoring and research functions
+5. Build standardized company intelligence profiles
+6. Build automated address geocoding workflow
+7. Establish first market monitoring baseline
+8. Focus automated research on priority decision-makers
+9. Expand municipal procurement integration
+10. Generate first weekly executive report
+
+## Performance targets
+
+| Metric | Historical baseline | Target |
+|---|---:|---:|
+| Company database | 597 | 1000 |
+| Recorded contact routes | 325 | 900 |
+| Recorded street addresses | 199 | 850 |
+| Verified geocoded locations | 0 | 800 |
+| Linked procurement records | 23 | 500 |
+| Researched decision-makers | Not audited | 500 |
+| Procurement sources assessed | Not audited | 50 |
+| Reliable automated procurement sources | Not audited | 15 |
+| Industry insurance profiles | Not audited | 25 |
+| Fully researched priority prospects | Not audited | 100 |
+
+Additional targets: daily database updates; weekly executive reports; zero duplicate IDs; 100% automated test pass rate.
+
+## Future architecture
+
+- Market Intelligence: executive, analytics, directory, map, major projects.
+- Business Development: command centre, priority prospects, insurance, company profiles, territories.
+- Research & Monitoring: research centre, tenders, awards, monitoring, data quality.
+- Private Sales Workspace: assigned prospects, contact history, follow-ups, renewals, pipeline. Never store confidential client data in public GitHub Pages.
+
+## Company profile requirements
+
+Separate opportunity, confidence and contact readiness; documented decision-makers, ownership, locations, awards, workforce and equipment evidence; source and verification history; tailored insurance discovery questions. Inferred exposures are hypotheses, not confirmed policies or underwriting advice.
