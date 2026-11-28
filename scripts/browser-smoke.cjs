@@ -1,0 +1,21 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{const browser=await chromium.launch({headless:true});try{
+for(const width of [1280,390]){
+const page=await browser.newPage({viewport:{width,height:900}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.route('https://**/*',r=>r.abort());
+for(const file of ['index.html','dashboard.html','top100.html','tenders.html','map.html','insurance.html','research.html','executive.html','roadmap.html']){
+errors.length=0;
+await page.goto('http://127.0.0.1:8000/'+file);
+await page.waitForLoadState('networkidle');
+assert.equal(await page.locator('nav a').count(),9,file+' navigation');
+assert.equal(errors.length,0,file+': '+errors.join('; '));
+if(file==='roadmap.html'){await page.locator('#q').fill('geocoding');assert.ok(await page.locator('#phases details').count());}
+if(file==='research.html'){await page.locator('#gap').selectOption('priority');assert.ok(await page.locator('#count').innerText());}
+if(file==='executive.html'){assert.ok(await page.locator('#top tr').count());}
+console.log(width,file,'passed');
+}
+await page.close();
+}
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
