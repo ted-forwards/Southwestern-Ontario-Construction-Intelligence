@@ -1,0 +1,117 @@
+{
+  "note": "Proposed sales groupings based on exact recorded locality labels, not spatial boundaries or verified headquarters. Ambiguous and project-only locations remain unassigned.",
+  "groups": {
+    "London–Middlesex": [
+      "London",
+      "Dorchester",
+      "Strathroy",
+      "Mount Brydges",
+      "Thames Centre",
+      "Glencoe",
+      "Strathroy-Caradoc",
+      "Middlesex Centre",
+      "Lucan Biddulph",
+      "Ilderton"
+    ],
+    "Elgin": [
+      "Aylmer",
+      "St. Thomas",
+      "Port Stanley",
+      "Springfield",
+      "Belmont",
+      "Central Elgin",
+      "Vienna",
+      "Dutton/Dunwich",
+      "Shedden"
+    ],
+    "Oxford": [
+      "Woodstock",
+      "Tillsonburg",
+      "Ingersoll",
+      "Norwich",
+      "Burgessville",
+      "Thamesford",
+      "Innerkip",
+      "Burgessville / Norwich"
+    ],
+    "Sarnia–Lambton": [
+      "Sarnia",
+      "Warwick",
+      "Arkona",
+      "Watford",
+      "Wyoming",
+      "Brigden",
+      "Point Edward",
+      "Corunna",
+      "Alvinston",
+      "Sombra",
+      "Forest",
+      "Inwood",
+      "St. Clair"
+    ],
+    "Windsor–Essex": [
+      "Windsor",
+      "LaSalle",
+      "Oldcastle"
+    ],
+    "Chatham-Kent": [
+      "Chatham",
+      "Chatham-Kent",
+      "Thamesville",
+      "Blenheim"
+    ],
+    "Waterloo": [
+      "Waterloo",
+      "Cambridge",
+      "Kitchener",
+      "Ayr",
+      "St. Jacobs",
+      "St. Clements",
+      "Wilmot",
+      "Wellesley",
+      "Branchton",
+      "Elmira"
+    ],
+    "Brant–Norfolk": [
+      "Brantford",
+      "Norfolk",
+      "Simcoe",
+      "Delhi",
+      "Scotland",
+      "Oakland",
+      "Port Rowan",
+      "Burford"
+    ],
+    "Huron–Perth": [
+      "Zurich",
+      "Clinton",
+      "Bayfield",
+      "Bluewater",
+      "Mitchell",
+      "St. Marys",
+      "Dashwood",
+      "Auburn",
+      "Seaforth",
+      "Hay",
+      "Goderich",
+      "Milverton",
+      "Wingham"
+    ],
+    "Grey–Bruce": [
+      "Markdale",
+      "Southgate",
+      "Grey Highlands",
+      "Chatsworth",
+      "Tara",
+      "Paisley",
+      "Brockton",
+      "West Grey",
+      "Mildmay",
+      "Hanover",
+      "Owen Sound"
+    ],
+    "Guelph–Wellington": [
+      "Guelph"
+    ]
+  }
+}
