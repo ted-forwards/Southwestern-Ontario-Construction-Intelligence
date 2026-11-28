@@ -1,0 +1,26 @@
+name: Weekly executive report
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 15 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: weekly-report
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate_database.py
+      - run: python scripts/weekly_report.py
+      - run: |
+          git config user.name "SOCI reporting bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/weekly-report.json data/weekly-report.csv
+          git diff --cached --quiet || git commit -m "Refresh weekly executive report"
+          git push
