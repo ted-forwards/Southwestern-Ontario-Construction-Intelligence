@@ -7,22 +7,22 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 ## 1. Website stabilization and quality assurance (Critical)
 
 - [ ] 1.1 Conduct live desktop browser review of all eight existing pages
-- [ ] 1.2 Test mobile layouts, navigation and responsive tables
+- [ ] 1.2 Test mobile layouts, navigation and responsive tables — in progress: Desktop and mobile smoke tests passed; visual layout and responsive table review outstanding.
 - [ ] 1.3 Test every search, filter, export and company profile link
 - [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-work CI passed: run 46201615136; continue checking subsequent changes.
 - [ ] 1.5 Confirm consistent scoring methodologies — in progress: Five pages share exposure classification; evidence rankings remain explicitly distinct from provisional opportunity screening. Regression tests added.
 - [x] 1.6 Consolidate duplicated JavaScript into shared modules — implemented: Shared intelligence-core.js now used by five pages; static QA passed on earlier four-page refactor; final runtime verification tracked separately.
-- [ ] 1.7 Add automated browser-based functional tests — in progress: Browser installation failed twice; pinned Playwright container configured. Awaiting successful execution.
+- [x] 1.7 Add automated browser-based functional tests — implemented: Playwright desktop/mobile smoke workflow passed run 46202156525; broader interaction coverage remains task 1.3.
 - [ ] 1.8 Review performance, accessibility and error handling
 
 ## 2. Company database quality (Critical)
 
 - [x] 2.1 Audit all 597 records against a standardized schema — implemented: Audited 597 records against required field types, IDs, score sums and coordinate pairing; no issues in initial audit.
-- [ ] 2.2 Identify duplicates, alternate names and subsidiaries — in progress: No duplicate IDs or exact normalized names; alternate names and subsidiaries still need research.
+- [ ] 2.2 Identify duplicates, alternate names and subsidiaries — in progress: No exact normalized duplicate names or IDs; shared Sierra domain identified for corporate review.
 - [ ] 2.3 Standardize names, industries and municipality labels
 - [ ] 2.4 Distinguish headquarters, branches and operating locations
-- [ ] 2.5 Validate websites and business telephone numbers
-- [ ] 2.6 Introduce field-level sources and verification dates
+- [ ] 2.5 Validate websites and business telephone numbers — in progress: 321 populated phone fields passed digit-count checks; 65 websites passed basic HTTP domain syntax checks. Live ownership and reachability unverified.
+- [ ] 2.6 Introduce field-level sources and verification dates — in progress: RESEARCH-STANDARDS.md defines field-level provenance and dates; migration and actual verification outstanding.
 - [ ] 2.7 Implement automated database quality checks before updates — in progress: Expanded validator and CI integration committed; pre-update enforcement and execution verification outstanding.
 - [x] 2.8 Create data dictionary and maintenance guide — implemented: DATA-DICTIONARY.md documents observed schema and maintenance procedure.
 
@@ -39,10 +39,10 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 4. Geographic intelligence and geocoding (High)
 
-- [ ] 4.1 Standardize and validate 199 previously recorded street addresses — in progress: Address worklist normalizes whitespace; factual address verification outstanding.
+- [ ] 4.1 Standardize and validate 199 previously recorded street addresses — in progress: 199 recorded addresses exported with whitespace normalization to data/address-review.csv; factual validation outstanding.
 - [ ] 4.2 Research 326 previously identified broad or unverified locations
 - [ ] 4.3 Select geocoding service with appropriate usage rights
-- [ ] 4.4 Build reusable Python geocoding workflow with caching — in progress: Offline CSV export and reviewed GeoJSON import implemented in scripts/geocode_worklist.py; provider selection, caching and execution testing outstanding.
+- [ ] 4.4 Build reusable Python geocoding workflow with caching — in progress: Offline export/import tool and 199-row review worklist available; geocoding provider and caching outstanding.
 - [ ] 4.5 Record match accuracy, source and verification status
 - [ ] 4.6 Generate verified business location GeoJSON
 - [ ] 4.7 Implement marker clustering and synchronized filters
