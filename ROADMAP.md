@@ -116,9 +116,9 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 11. Market monitoring and automation (High)
 
-- [ ] 11.1 Execute and verify first monitoring workflow
+- [ ] 11.1 Execute and verify first monitoring workflow — in progress: Added push trigger to initiate first monitoring run; validation before snapshot enabled.
 - [ ] 11.2 Establish reliable daily snapshot baseline
-- [ ] 11.3 Validate change detection and retention rules
+- [ ] 11.3 Validate change detection and retention rules — in progress: Regression tests added for baseline, additions, updates, removals and repeat runs; retention boundary test outstanding.
 - [ ] 11.4 Track new contacts and verified research improvements
 - [ ] 11.5 Track new awards and procurement changes
 - [ ] 11.6 Add opportunity ranking change detection
@@ -141,7 +141,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 13.1 Build standardized downloadable company briefs — in progress: Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review.
 - [ ] 13.2 Develop daily recommended prospect research list — in progress: Daily scheduled generator and top-ten Research Centre list implemented; first scheduled execution and deployment pending.
 - [ ] 13.3 Create tailored introductory call preparation guides
-- [ ] 13.4 Generate company-specific insurance discovery questionnaires — in progress: Company profiles now include sector-specific discovery questions; browser and print verification pending.
+- [x] 13.4 Generate company-specific insurance discovery questionnaires — implemented: Company profile sector-based discovery questions implemented; latest browser and static QA passed run 46203784260 and 46203784276; question relevance remains subject to human review.
 - [ ] 13.5 Develop industry-specific outreach templates
 - [x] 13.6 Create pre-meeting research checklist — implemented: USER-GUIDE.md includes practical pre-meeting checklist.
 - [x] 13.7 Add shortlisted prospect comparison tool — implemented: Three-company comparison tool and desktop/mobile selection smoke tests passed run 46203681296.
