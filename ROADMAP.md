@@ -61,7 +61,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 6. Procurement intelligence expansion (High)
 
-- [ ] 6.1 Assess feasibility of 30–50 Ontario procurement sources
+- [ ] 6.1 Assess feasibility of 30–50 Ontario procurement sources — in progress: 41 candidate sources inventoried; endpoint, licence and accessibility tests pending.
 - [ ] 6.2 Evaluate ProcureData API access, licensing and coverage
 - [ ] 6.3 Verify CanadaBuys automated collection
 - [ ] 6.4 Integrate accessible municipal and regional feeds
@@ -83,14 +83,14 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 8. Insurance opportunity intelligence (High)
 
-- [ ] 8.1 Develop detailed industry insurance exposure profiles
+- [ ] 8.1 Develop detailed industry insurance exposure profiles — in progress: Eight industry discovery profiles documented; detailed expansion and validation outstanding.
 - [ ] 8.2 Separate inferred exposures from documented company evidence
 - [ ] 8.3 Identify documented fleet, equipment and machinery indicators
 - [ ] 8.4 Identify potential bonding requirements from public tender documents
 - [ ] 8.5 Develop environmental and pollution exposure indicators
 - [ ] 8.6 Identify potential builder’s risk and installation discussions
 - [ ] 8.7 Create company-specific cross-selling matrices
-- [ ] 8.8 Develop practical insurance discovery questions
+- [x] 8.8 Develop practical insurance discovery questions — implemented: INSURANCE-DISCOVERY.md provides practical industry-specific questions and evidence rules.
 
 ## 9. Advanced prospect scoring (High)
 
@@ -163,11 +163,11 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [x] 15.1 Create permanent Development Roadmap website tab — implemented: Roadmap page and consistent navigation committed; static audit passed.
 - [x] 15.2 Publish detailed architecture diagram — implemented: ARCHITECTURE.md includes Mermaid system diagram and data boundaries.
 - [x] 15.3 Document automated data collection workflows — implemented: ARCHITECTURE.md documents current automated workflows and known limitations.
-- [ ] 15.4 Maintain procurement and research source registry
-- [ ] 15.5 Establish licensing, privacy and retention policies
+- [x] 15.4 Maintain procurement and research source registry — implemented: SOURCE-REGISTRY.md and data/procurement-sources.json establish maintained registry structure; individual source assessment tracked separately.
+- [ ] 15.5 Establish licensing, privacy and retention policies — in progress: GOVERNANCE.md proposes privacy, licence and retention policy; organizational approval pending.
 - [ ] 15.6 Secure API credentials and review repository exposure
 - [x] 15.7 Create representative user guide — implemented: USER-GUIDE.md documents representative workflow and interpretation.
-- [ ] 15.8 Establish maintenance, testing and release process
+- [x] 15.8 Establish maintenance, testing and release process — implemented: GOVERNANCE.md documents maintenance, testing, release and rollback procedure.
 
 ## Implementation releases
 
