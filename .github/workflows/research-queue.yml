@@ -1,0 +1,26 @@
+name: Daily research queue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 15 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: research-queue
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/validate_database.py
+      - run: node scripts/research-queue.cjs
+      - run: |
+          git config user.name "SOCI research queue bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/decision-maker-queue.json
+          git diff --cached --quiet || git commit -m "Refresh daily research queue"
+          git push
