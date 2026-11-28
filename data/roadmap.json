@@ -18,7 +18,8 @@
         {
           "id": "1.3",
           "title": "Test every search, filter, export and company profile link",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Company profile smoke test added; broader filters and exports still need testing."
         },
         {
           "id": "1.4",
@@ -574,7 +575,8 @@
         {
           "id": "13.1",
           "title": "Build standardized downloadable company briefs",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Dedicated company.html profile by stable ID with print/save PDF and linked evidence; browser test added, downloadable standalone briefs not yet verified."
         },
         {
           "id": "13.2",
@@ -672,12 +674,14 @@
         {
           "id": "15.2",
           "title": "Publish detailed architecture diagram",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "ARCHITECTURE.md includes Mermaid system diagram and data boundaries."
         },
         {
           "id": "15.3",
           "title": "Document automated data collection workflows",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "ARCHITECTURE.md documents current automated workflows and known limitations."
         },
         {
           "id": "15.4",
