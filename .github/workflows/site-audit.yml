@@ -15,6 +15,7 @@ jobs:
           python-version: '3.12'
       - run: python scripts/validate_database.py
       - run: python scripts/audit_site.py
+      - run: node scripts/test-intelligence.cjs
       - run: |
           python - <<'PY'
           from pathlib import Path
