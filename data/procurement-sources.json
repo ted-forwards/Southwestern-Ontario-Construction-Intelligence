@@ -1,0 +1,289 @@
+[
+  {
+    "id": "canadabuys",
+    "name": "CanadaBuys",
+    "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+    "type": "Federal open data",
+    "status": "implemented; execution and licence review pending"
+  },
+  {
+    "id": "procuredata",
+    "name": "ProcureData",
+    "url": "https://api.procuredata.ca/tender",
+    "type": "Commercial API",
+    "status": "access and licence review pending"
+  },
+  {
+    "id": "municipal-1",
+    "name": "London",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-2",
+    "name": "St. Thomas",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-3",
+    "name": "Elgin County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-4",
+    "name": "Aylmer",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-5",
+    "name": "Malahide",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-6",
+    "name": "Bayham",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-7",
+    "name": "Central Elgin",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-8",
+    "name": "Southwold",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-9",
+    "name": "Dutton Dunwich",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-10",
+    "name": "West Elgin",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-11",
+    "name": "Middlesex County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-12",
+    "name": "Strathroy-Caradoc",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-13",
+    "name": "Thames Centre",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-14",
+    "name": "Oxford County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-15",
+    "name": "Woodstock",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-16",
+    "name": "Ingersoll",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-17",
+    "name": "Tillsonburg",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-18",
+    "name": "Norfolk County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-19",
+    "name": "Haldimand County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-20",
+    "name": "Brant County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-21",
+    "name": "Brantford",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-22",
+    "name": "Chatham-Kent",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-23",
+    "name": "Windsor",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-24",
+    "name": "Essex County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-25",
+    "name": "Sarnia",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-26",
+    "name": "Lambton County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-27",
+    "name": "Huron County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-28",
+    "name": "Goderich",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-29",
+    "name": "Perth County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-30",
+    "name": "Stratford",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-31",
+    "name": "Waterloo Region",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-32",
+    "name": "Kitchener",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-33",
+    "name": "Waterloo",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-34",
+    "name": "Cambridge",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-35",
+    "name": "Guelph",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-36",
+    "name": "Wellington County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-37",
+    "name": "Grey County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-38",
+    "name": "Bruce County",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  },
+  {
+    "id": "municipal-39",
+    "name": "Owen Sound",
+    "type": "Municipal procurement authority",
+    "url": null,
+    "status": "discovery pending"
+  }
+]
