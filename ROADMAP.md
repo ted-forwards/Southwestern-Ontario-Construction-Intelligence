@@ -9,7 +9,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 1.1 Conduct live desktop browser review of all eight existing pages
 - [ ] 1.2 Test mobile layouts, navigation and responsive tables — in progress: Desktop and mobile smoke tests passed; visual layout and responsive table review outstanding.
 - [ ] 1.3 Test every search, filter, export and company profile link — in progress: Company profile smoke test added; broader filters and exports still need testing.
-- [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-work CI passed: run 46201615136; continue checking subsequent changes.
+- [ ] 1.4 Review GitHub Actions results and resolve errors — in progress: Three browser failures followed database growth to 625; hardcoded 597 assertion replaced with actual master length in fded411. New browser result pending.
 - [ ] 1.5 Confirm consistent scoring methodologies — in progress: Five pages share exposure classification; evidence rankings remain explicitly distinct from provisional opportunity screening. Regression tests added.
 - [x] 1.6 Consolidate duplicated JavaScript into shared modules — implemented: Shared intelligence-core.js now used by five pages; static QA passed on earlier four-page refactor; final runtime verification tracked separately.
 - [x] 1.7 Add automated browser-based functional tests — implemented: Playwright desktop/mobile smoke workflow passed run 46202156525; broader interaction coverage remains task 1.3.
@@ -63,12 +63,12 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [ ] 6.1 Assess feasibility of 30–50 Ontario procurement sources — in progress: 41 candidates inventoried; official procurement landing pages confirmed for London, Elgin, Middlesex and Oxford. Automated access and licensing pending.
 - [ ] 6.2 Evaluate ProcureData API access, licensing and coverage
-- [ ] 6.3 Verify CanadaBuys automated collection — in progress: Collector workflow now triggers on changes and rebases before publication; new run verification pending.
+- [x] 6.3 Verify CanadaBuys automated collection — implemented: Published CanadaBuys snapshot 2026-11-29T00:17:47Z contains 58 notices from 925 source rows and new collector health metrics. Licence review remains separate.
 - [ ] 6.4 Integrate accessible municipal and regional feeds
 - [ ] 6.5 Standardize tender IDs, buyers, categories, locations and closing dates — in progress: Federal collector emits standardized IDs, buyer, category, region, closing date, source and status; multi-source schema pending.
 - [ ] 6.6 Separate open tenders, submitted bids, awards and cancellations — in progress: Open notices separated from historical bids and awards; cancellations not yet collected.
-- [ ] 6.7 Implement deduplication, expiry checks and source validation — in progress: Collector rejects conflicting duplicate IDs, sanitizes URLs and excludes expired notices; execution pending.
-- [ ] 6.8 Add source health and freshness indicators — in progress: Registry dashboard passed general QA/browser runs 46205441104 and 46205441089; collection health metrics added, new execution pending.
+- [ ] 6.7 Implement deduplication, expiry checks and source validation — in progress: Successful snapshot contains 58 notices, zero duplicates and zero invalid URLs; conflict and malformed input regression fixtures still needed.
+- [x] 6.8 Add source health and freshness indicators — implemented: Published snapshot contains sourceRows, published, duplicates and invalidUrls; dashboard displays health and 48-hour freshness warning. Prior browser QA passed 46205727638.
 
 ## 7. Contract award intelligence (High)
 
@@ -118,7 +118,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [x] 11.1 Execute and verify first monitoring workflow — implemented: Monitoring run 46204007944 succeeded; data/monitoring.json confirmed published.
 - [x] 11.2 Establish reliable daily snapshot baseline — implemented: Initial baseline dated 2026-11-28 published with 597 companies, 325 routes and 199 addresses; ongoing cadence still requires observation.
-- [ ] 11.3 Validate change detection and retention rules — in progress: Regression tests added for baseline, additions, updates, removals and repeat runs; retention boundary test outstanding.
+- [ ] 11.3 Validate change detection and retention rules — in progress: 90-day retention boundary regression test committed 71f6ebb; execution pending.
 - [ ] 11.4 Track new contacts and verified research improvements
 - [ ] 11.5 Track new awards and procurement changes
 - [ ] 11.6 Add opportunity ranking change detection
@@ -140,7 +140,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [ ] 13.1 Build standardized downloadable company briefs — in progress: Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review.
 - [ ] 13.2 Develop daily recommended prospect research list — in progress: Daily scheduled generator and top-ten Research Centre list implemented; first scheduled execution and deployment pending.
-- [ ] 13.3 Create tailored introductory call preparation guides
+- [ ] 13.3 Create tailored introductory call preparation guides — in progress: Company profiles now provide suggested decision-maker roles and introductory call preparation; browser verification pending.
 - [x] 13.4 Generate company-specific insurance discovery questionnaires — implemented: Company profile sector-based discovery questions implemented; latest browser and static QA passed run 46203784260 and 46203784276; question relevance remains subject to human review.
 - [ ] 13.5 Develop industry-specific outreach templates
 - [x] 13.6 Create pre-meeting research checklist — implemented: USER-GUIDE.md includes practical pre-meeting checklist.
