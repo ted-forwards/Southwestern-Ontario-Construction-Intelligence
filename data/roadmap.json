@@ -207,7 +207,8 @@
         {
           "id": "5.1",
           "title": "Create proposed southwestern Ontario sales territory boundaries",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Eleven proposed locality groups defined; spatial boundary polygons not yet created."
         },
         {
           "id": "5.2",
@@ -217,12 +218,14 @@
         {
           "id": "5.3",
           "title": "Calculate total and priority prospects per territory",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Territory dashboard calculates total and priority counts; browser verification pending."
         },
         {
           "id": "5.4",
           "title": "Identify underserved markets and research gaps",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Missing contact routes and unassigned records shown; market coverage cannot be inferred from database counts alone."
         },
         {
           "id": "5.5",
@@ -237,7 +240,8 @@
         {
           "id": "5.7",
           "title": "Develop territory prospect lists and management reports",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Territory prospect lists and CSV export implemented; browser verification pending."
         },
         {
           "id": "5.8",
@@ -486,13 +490,14 @@
         {
           "id": "11.1",
           "title": "Execute and verify first monitoring workflow",
-          "status": "in progress",
-          "evidence": "Run 46203952633 passed validation and snapshot generation but failed Git publication. Rebase before push added; retry pending."
+          "status": "implemented",
+          "evidence": "Monitoring run 46204007944 succeeded; data/monitoring.json confirmed published."
         },
         {
           "id": "11.2",
           "title": "Establish reliable daily snapshot baseline",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "Initial baseline dated 2026-11-28 published with 597 companies, 325 routes and 199 addresses; ongoing cadence still requires observation."
         },
         {
           "id": "11.3",
