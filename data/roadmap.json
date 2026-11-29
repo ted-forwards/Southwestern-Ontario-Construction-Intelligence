@@ -399,7 +399,8 @@
         {
           "id": "9.1",
           "title": "Review provisional 100-point screening methodology",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "SCORING-REVIEW.md audits existing heuristic and distribution across all 597 records."
         },
         {
           "id": "9.2",
@@ -419,12 +420,14 @@
         {
           "id": "9.5",
           "title": "Separate missing evidence from confirmed negative indicators",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Scoring review distinguishes missing evidence from confirmed negative indicators; candidate implementation pending."
         },
         {
           "id": "9.6",
           "title": "Reduce bias toward industries with more inferred categories",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Coverage breadth bias quantified; parallel candidate scoring and calibration pending."
         },
         {
           "id": "9.7",
@@ -434,7 +437,8 @@
         {
           "id": "9.8",
           "title": "Document score changes and outcome-based calibration",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Scoring review documents proposed revision and calibration process; observed outcomes unavailable."
         }
       ]
     },
