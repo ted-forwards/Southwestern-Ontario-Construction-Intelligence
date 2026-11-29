@@ -269,7 +269,8 @@
         {
           "id": "6.3",
           "title": "Verify CanadaBuys automated collection",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Collector workflow now triggers on changes and rebases before publication; new run verification pending."
         },
         {
           "id": "6.4",
@@ -279,23 +280,26 @@
         {
           "id": "6.5",
           "title": "Standardize tender IDs, buyers, categories, locations and closing dates",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Federal collector emits standardized IDs, buyer, category, region, closing date, source and status; multi-source schema pending."
         },
         {
           "id": "6.6",
           "title": "Separate open tenders, submitted bids, awards and cancellations",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Open notices separated from historical bids and awards; cancellations not yet collected."
         },
         {
           "id": "6.7",
           "title": "Implement deduplication, expiry checks and source validation",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Collector rejects conflicting duplicate IDs, sanitizes URLs and excludes expired notices; execution pending."
         },
         {
           "id": "6.8",
           "title": "Add source health and freshness indicators",
           "status": "in progress",
-          "evidence": "Procurement dashboard now displays source registry and access status alongside existing feed freshness warning; browser verification pending."
+          "evidence": "Registry dashboard passed general QA/browser runs 46205441104 and 46205441089; collection health metrics added, new execution pending."
         }
       ]
     },
