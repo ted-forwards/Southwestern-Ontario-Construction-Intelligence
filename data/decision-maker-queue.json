@@ -1,6 +1,6 @@
 {
-  "snapshot": "2026-11-28",
-  "note": "Research targets, not verified people or consent. Refresh against master before use.",
+  "snapshot": "2026-11-29",
+  "note": "Research targets, not verified people or consent. Role completion is not tracked in this generated snapshot.",
   "companies": [
     {
       "id": "SOCI-0001",
