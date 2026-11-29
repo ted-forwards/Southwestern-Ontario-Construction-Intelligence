@@ -1,5 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
+const master=JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'../data/companies.json'),'utf8'));
+assert.ok(master.length>0,'Master database must not be empty');
 (async()=>{const browser=await chromium.launch({headless:true});try{
 for(const width of [1280,390]){
 const page=await browser.newPage({viewport:{width,height:900}});
@@ -34,7 +36,7 @@ for(const file of ['insurance.html','executive.html']){
 await page.goto('http://127.0.0.1:8000/'+file);
 await page.waitForLoadState('networkidle');
 await page.locator('#salesRegion').selectOption('Elgin');
-if(file==='executive.html')assert.match(await page.locator('#status').innerText(),/^\d+ of 597 master records/);
+if(file==='executive.html')assert.match(await page.locator('#status').innerText(),new RegExp('^\\d+ of '+master.length+' master records'));
 else assert.ok(await page.locator('#list article').count());
 }
 await page.close();
