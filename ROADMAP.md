@@ -42,7 +42,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 4.1 Standardize and validate 199 previously recorded street addresses — in progress: 199 recorded addresses exported with whitespace normalization to data/address-review.csv; factual validation outstanding.
 - [ ] 4.2 Research 326 previously identified broad or unverified locations
 - [ ] 4.3 Select geocoding service with appropriate usage rights
-- [ ] 4.4 Build reusable Python geocoding workflow with caching — in progress: Offline export/import tool and 199-row review worklist available; geocoding provider and caching outstanding.
+- [ ] 4.4 Build reusable Python geocoding workflow with caching — in progress: Reviewed coordinate import now merges existing features and atomically replaces output; provider and cache still outstanding.
 - [ ] 4.5 Record match accuracy, source and verification status
 - [ ] 4.6 Generate verified business location GeoJSON
 - [ ] 4.7 Implement marker clustering and synchronized filters
@@ -57,7 +57,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 5.5 Build industry-specific concentration maps
 - [ ] 5.6 Create insurance opportunity heatmaps with appropriate aggregation
 - [ ] 5.7 Develop territory prospect lists and management reports — in progress: Territory list browser test passed; CSV download contents still need verification.
-- [ ] 5.8 Add territory filters to Executive and Insurance dashboards — in progress: Insurance and Executive sales territory filters implemented; browser tests added, execution pending.
+- [x] 5.8 Add territory filters to Executive and Insurance dashboards — implemented: Insurance and Executive territory filter browser tests passed run 46204485254.
 
 ## 6. Procurement intelligence expansion (High)
 
