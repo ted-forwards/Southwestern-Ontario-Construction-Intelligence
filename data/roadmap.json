@@ -351,8 +351,8 @@
         {
           "id": "8.1",
           "title": "Develop detailed industry insurance exposure profiles",
-          "status": "in progress",
-          "evidence": "Eight industry discovery profiles documented; detailed expansion and validation outstanding."
+          "status": "implemented",
+          "evidence": "Insurance discovery guide expanded to 25 industry profiles; 17 supplemental profiles structured as JSON. All are hypotheses, not verified exposures."
         },
         {
           "id": "8.2",
@@ -382,8 +382,8 @@
         {
           "id": "8.7",
           "title": "Create company-specific cross-selling matrices",
-          "status": "in progress",
-          "evidence": "Company profiles include four conditional cross-selling combinations; relevance and browser tests pending."
+          "status": "implemented",
+          "evidence": "Four conditional cross-selling combinations implemented in company profiles; browser and static QA passed 46204943114 and 46204943178. Human relevance review remains necessary."
         },
         {
           "id": "8.8",
