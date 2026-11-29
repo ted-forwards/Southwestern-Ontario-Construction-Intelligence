@@ -61,14 +61,14 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 6. Procurement intelligence expansion (High)
 
-- [ ] 6.1 Assess feasibility of 30–50 Ontario procurement sources — in progress: 41 candidate sources inventoried; endpoint, licence and accessibility tests pending.
+- [ ] 6.1 Assess feasibility of 30–50 Ontario procurement sources — in progress: 41 candidates inventoried; official procurement landing pages confirmed for London, Elgin, Middlesex and Oxford. Automated access and licensing pending.
 - [ ] 6.2 Evaluate ProcureData API access, licensing and coverage
 - [ ] 6.3 Verify CanadaBuys automated collection
 - [ ] 6.4 Integrate accessible municipal and regional feeds
 - [ ] 6.5 Standardize tender IDs, buyers, categories, locations and closing dates
 - [ ] 6.6 Separate open tenders, submitted bids, awards and cancellations
 - [ ] 6.7 Implement deduplication, expiry checks and source validation
-- [ ] 6.8 Add source health and freshness indicators
+- [ ] 6.8 Add source health and freshness indicators — in progress: Procurement dashboard now displays source registry and access status alongside existing feed freshness warning; browser verification pending.
 
 ## 7. Contract award intelligence (High)
 
