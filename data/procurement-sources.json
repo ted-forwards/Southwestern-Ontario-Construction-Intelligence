@@ -17,8 +17,11 @@
     "id": "municipal-1",
     "name": "London",
     "type": "Municipal procurement authority",
-    "url": null,
-    "status": "discovery pending"
+    "url": "https://london.ca/business-development/procurement-supply",
+    "status": "official public procurement landing page located; automated ingestion permission and endpoint pending",
+    "reviewDate": "2026-11-28",
+    "accessClass": "C",
+    "automationApproved": false
   },
   {
     "id": "municipal-2",
@@ -31,8 +34,11 @@
     "id": "municipal-3",
     "name": "Elgin County",
     "type": "Municipal procurement authority",
-    "url": null,
-    "status": "discovery pending"
+    "url": "https://www.elgincounty.ca/doing-business/purchasing/",
+    "status": "official public procurement landing page located; automated ingestion permission and endpoint pending",
+    "reviewDate": "2026-11-28",
+    "accessClass": "C",
+    "automationApproved": false
   },
   {
     "id": "municipal-4",
@@ -87,8 +93,11 @@
     "id": "municipal-11",
     "name": "Middlesex County",
     "type": "Municipal procurement authority",
-    "url": null,
-    "status": "discovery pending"
+    "url": "https://www.middlesex.ca/departments/treasury/procurement-middlesex-county",
+    "status": "official public procurement landing page located; automated ingestion permission and endpoint pending",
+    "reviewDate": "2026-11-28",
+    "accessClass": "C",
+    "automationApproved": false
   },
   {
     "id": "municipal-12",
@@ -108,8 +117,11 @@
     "id": "municipal-14",
     "name": "Oxford County",
     "type": "Municipal procurement authority",
-    "url": null,
-    "status": "discovery pending"
+    "url": "https://www.oxfordcounty.ca/business-in-oxford/bids-and-tenders/",
+    "status": "official public procurement landing page located; automated ingestion permission and endpoint pending",
+    "reviewDate": "2026-11-28",
+    "accessClass": "C",
+    "automationApproved": false
   },
   {
     "id": "municipal-15",
