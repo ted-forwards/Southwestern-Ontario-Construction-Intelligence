@@ -218,8 +218,8 @@
         {
           "id": "5.3",
           "title": "Calculate total and priority prospects per territory",
-          "status": "in progress",
-          "evidence": "Territory dashboard calculates total and priority counts; browser verification pending."
+          "status": "implemented",
+          "evidence": "Territory dashboard computes total and priority counts; desktop/mobile territory smoke test passed run 46204260722."
         },
         {
           "id": "5.4",
@@ -241,12 +241,13 @@
           "id": "5.7",
           "title": "Develop territory prospect lists and management reports",
           "status": "in progress",
-          "evidence": "Territory prospect lists and CSV export implemented; browser verification pending."
+          "evidence": "Territory list browser test passed; CSV download contents still need verification."
         },
         {
           "id": "5.8",
           "title": "Add territory filters to Executive and Insurance dashboards",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Insurance and Executive sales territory filters implemented; browser tests added, execution pending."
         }
       ]
     },
