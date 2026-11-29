@@ -83,13 +83,13 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 8. Insurance opportunity intelligence (High)
 
-- [ ] 8.1 Develop detailed industry insurance exposure profiles — in progress: Eight industry discovery profiles documented; detailed expansion and validation outstanding.
+- [x] 8.1 Develop detailed industry insurance exposure profiles — implemented: Insurance discovery guide expanded to 25 industry profiles; 17 supplemental profiles structured as JSON. All are hypotheses, not verified exposures.
 - [ ] 8.2 Separate inferred exposures from documented company evidence
 - [ ] 8.3 Identify documented fleet, equipment and machinery indicators
 - [ ] 8.4 Identify potential bonding requirements from public tender documents
 - [ ] 8.5 Develop environmental and pollution exposure indicators
 - [ ] 8.6 Identify potential builder’s risk and installation discussions
-- [ ] 8.7 Create company-specific cross-selling matrices — in progress: Company profiles include four conditional cross-selling combinations; relevance and browser tests pending.
+- [x] 8.7 Create company-specific cross-selling matrices — implemented: Four conditional cross-selling combinations implemented in company profiles; browser and static QA passed 46204943114 and 46204943178. Human relevance review remains necessary.
 - [x] 8.8 Develop practical insurance discovery questions — implemented: INSURANCE-DISCOVERY.md provides practical industry-specific questions and evidence rules.
 
 ## 9. Advanced prospect scoring (High)
