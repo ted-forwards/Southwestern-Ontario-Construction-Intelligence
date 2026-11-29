@@ -89,7 +89,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 8.4 Identify potential bonding requirements from public tender documents
 - [ ] 8.5 Develop environmental and pollution exposure indicators
 - [ ] 8.6 Identify potential builder’s risk and installation discussions
-- [ ] 8.7 Create company-specific cross-selling matrices
+- [ ] 8.7 Create company-specific cross-selling matrices — in progress: Company profiles include four conditional cross-selling combinations; relevance and browser tests pending.
 - [x] 8.8 Develop practical insurance discovery questions — implemented: INSURANCE-DISCOVERY.md provides practical industry-specific questions and evidence rules.
 
 ## 9. Advanced prospect scoring (High)
@@ -98,7 +98,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 9.2 Separate opportunity, confidence and contact readiness — in progress: Parallel candidate model separates opportunity signals, evidence completeness and contact route; confidence calibration pending.
 - [ ] 9.3 Introduce defensible size and workforce indicators
 - [ ] 9.4 Incorporate verified awards and procurement activity — in progress: Candidate model distinguishes verified awards from recorded procurement; no verified awards currently available.
-- [ ] 9.5 Separate missing evidence from confirmed negative indicators — in progress: Candidate model explicitly flags missing project evidence and unknown workforce/contact route; tests pending.
+- [x] 9.5 Separate missing evidence from confirmed negative indicators — implemented: Candidate scoring explicitly distinguishes missing project evidence; regression tests passed QA 46204829512. Production ranking unchanged.
 - [ ] 9.6 Reduce bias toward industries with more inferred categories — in progress: Candidate sector inference capped equally at 20; 573 records score 20, 23 score 30, one scores zero. Calibration pending.
 - [ ] 9.7 Rebuild Top 100 rankings with revised methodology
 - [ ] 9.8 Document score changes and outcome-based calibration — in progress: Full experimental snapshot published; outcome calibration remains outstanding.
