@@ -1,0 +1,175 @@
+{
+  "note": "Supplemental industry hypotheses; not verified company exposures.",
+  "profiles": [
+    {
+      "industry": "Excavation and earthmoving",
+      "operations": "Excavation, grading, site preparation",
+      "topics": [
+        "Equipment",
+        "pollution",
+        "liability"
+      ],
+      "question": "How are buried utilities located and excavation risks controlled?"
+    },
+    {
+      "industry": "Paving",
+      "operations": "Asphalt placement and road resurfacing",
+      "topics": [
+        "Fleet",
+        "equipment",
+        "liability"
+      ],
+      "question": "Who controls traffic and hot asphalt handling?"
+    },
+    {
+      "industry": "Demolition",
+      "operations": "Structural removal and debris handling",
+      "topics": [
+        "Pollution",
+        "liability",
+        "equipment"
+      ],
+      "question": "What hazardous material surveys and demolition plans are required?"
+    },
+    {
+      "industry": "Hydrovac",
+      "operations": "Vacuum excavation",
+      "topics": [
+        "Fleet",
+        "pollution",
+        "equipment"
+      ],
+      "question": "Where is excavated slurry disposed of?"
+    },
+    {
+      "industry": "Directional drilling",
+      "operations": "Trenchless utility installation",
+      "topics": [
+        "Equipment",
+        "pollution",
+        "liability"
+      ],
+      "question": "How are bore paths and inadvertent returns managed?"
+    },
+    {
+      "industry": "Foundations and shoring",
+      "operations": "Piling, underpinning and temporary support",
+      "topics": [
+        "Equipment",
+        "liability",
+        "professional liability"
+      ],
+      "question": "Who designs temporary works and monitors movement?"
+    },
+    {
+      "industry": "Steel fabrication",
+      "operations": "Shop fabrication and erection",
+      "topics": [
+        "Property",
+        "equipment breakdown",
+        "liability"
+      ],
+      "question": "What welding controls and erection responsibilities apply?"
+    },
+    {
+      "industry": "Masonry",
+      "operations": "Brick and block installation",
+      "topics": [
+        "Liability",
+        "installation",
+        "equipment"
+      ],
+      "question": "Who provides scaffolding and temporary protection?"
+    },
+    {
+      "industry": "Glazing",
+      "operations": "Glass installation and fabrication",
+      "topics": [
+        "Installation",
+        "cargo",
+        "liability"
+      ],
+      "question": "Who bears breakage risk in transit and installation?"
+    },
+    {
+      "industry": "Fire protection",
+      "operations": "Sprinkler and suppression installation",
+      "topics": [
+        "Installation",
+        "liability",
+        "professional liability"
+      ],
+      "question": "Who designs and tests systems?"
+    },
+    {
+      "industry": "Plumbing",
+      "operations": "Water and drainage installation",
+      "topics": [
+        "Liability",
+        "installation",
+        "fleet"
+      ],
+      "question": "What testing and water damage controls apply?"
+    },
+    {
+      "industry": "HVAC",
+      "operations": "Heating and cooling installation",
+      "topics": [
+        "Installation",
+        "equipment",
+        "liability"
+      ],
+      "question": "Who handles refrigerants and commissioning?"
+    },
+    {
+      "industry": "Electrical utilities",
+      "operations": "Power distribution construction",
+      "topics": [
+        "Equipment",
+        "liability",
+        "bonding"
+      ],
+      "question": "What energized work and outage controls apply?"
+    },
+    {
+      "industry": "Waste management",
+      "operations": "Collection and processing",
+      "topics": [
+        "Pollution",
+        "fleet",
+        "property"
+      ],
+      "question": "What waste streams and disposal facilities are used?"
+    },
+    {
+      "industry": "Snow removal",
+      "operations": "Winter maintenance",
+      "topics": [
+        "Fleet",
+        "liability",
+        "equipment"
+      ],
+      "question": "How are service logs and contractual trigger depths recorded?"
+    },
+    {
+      "industry": "Traffic control",
+      "operations": "Work zone traffic management",
+      "topics": [
+        "Liability",
+        "fleet",
+        "equipment"
+      ],
+      "question": "Who approves traffic plans and documents inspections?"
+    },
+    {
+      "industry": "Equipment rental",
+      "operations": "Rental and servicing of machinery",
+      "topics": [
+        "Equipment",
+        "liability",
+        "property"
+      ],
+      "question": "Who insures rented equipment and verifies operator competence?"
+    }
+  ]
+}
