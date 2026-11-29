@@ -24,8 +24,8 @@
         {
           "id": "1.4",
           "title": "Review GitHub Actions results and resolve errors",
-          "status": "implemented",
-          "evidence": "Latest pre-work CI passed: run 46201615136; continue checking subsequent changes."
+          "status": "in progress",
+          "evidence": "Three browser failures followed database growth to 625; hardcoded 597 assertion replaced with actual master length in fded411. New browser result pending."
         },
         {
           "id": "1.5",
@@ -269,8 +269,8 @@
         {
           "id": "6.3",
           "title": "Verify CanadaBuys automated collection",
-          "status": "in progress",
-          "evidence": "Collector workflow now triggers on changes and rebases before publication; new run verification pending."
+          "status": "implemented",
+          "evidence": "Published CanadaBuys snapshot 2026-11-29T00:17:47Z contains 58 notices from 925 source rows and new collector health metrics. Licence review remains separate."
         },
         {
           "id": "6.4",
@@ -293,13 +293,13 @@
           "id": "6.7",
           "title": "Implement deduplication, expiry checks and source validation",
           "status": "in progress",
-          "evidence": "Collector rejects conflicting duplicate IDs, sanitizes URLs and excludes expired notices; execution pending."
+          "evidence": "Successful snapshot contains 58 notices, zero duplicates and zero invalid URLs; conflict and malformed input regression fixtures still needed."
         },
         {
           "id": "6.8",
           "title": "Add source health and freshness indicators",
-          "status": "in progress",
-          "evidence": "Registry dashboard passed general QA/browser runs 46205441104 and 46205441089; collection health metrics added, new execution pending."
+          "status": "implemented",
+          "evidence": "Published snapshot contains sourceRows, published, duplicates and invalidUrls; dashboard displays health and 48-hour freshness warning. Prior browser QA passed 46205727638."
         }
       ]
     },
@@ -516,7 +516,7 @@
           "id": "11.3",
           "title": "Validate change detection and retention rules",
           "status": "in progress",
-          "evidence": "Regression tests added for baseline, additions, updates, removals and repeat runs; retention boundary test outstanding."
+          "evidence": "90-day retention boundary regression test committed 71f6ebb; execution pending."
         },
         {
           "id": "11.4",
@@ -613,7 +613,8 @@
         {
           "id": "13.3",
           "title": "Create tailored introductory call preparation guides",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Company profiles now provide suggested decision-maker roles and introductory call preparation; browser verification pending."
         },
         {
           "id": "13.4",
