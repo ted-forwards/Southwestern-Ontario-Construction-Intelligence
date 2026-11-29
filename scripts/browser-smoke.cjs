@@ -25,6 +25,11 @@ await page.waitForLoadState('networkidle');
 await page.locator('#b').selectOption('SOCI-0002');
 assert.equal(await page.locator('#comparison thead th').count(),3);
 assert.match(await page.locator('#comparison').innerText(),/Opportunity screening/);
+await page.goto('http://127.0.0.1:8000/territories.html');
+await page.waitForLoadState('networkidle');
+assert.match(await page.locator('#status').innerText(),/Loaded .* records/);
+await page.locator('#territory').selectOption('Elgin');
+assert.ok(await page.locator('#prospects a').count());
 await page.close();
 }
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
