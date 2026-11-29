@@ -94,14 +94,14 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 9. Advanced prospect scoring (High)
 
-- [ ] 9.1 Review provisional 100-point screening methodology
+- [x] 9.1 Review provisional 100-point screening methodology — implemented: SCORING-REVIEW.md audits existing heuristic and distribution across all 597 records.
 - [ ] 9.2 Separate opportunity, confidence and contact readiness
 - [ ] 9.3 Introduce defensible size and workforce indicators
 - [ ] 9.4 Incorporate verified awards and procurement activity
-- [ ] 9.5 Separate missing evidence from confirmed negative indicators
-- [ ] 9.6 Reduce bias toward industries with more inferred categories
+- [ ] 9.5 Separate missing evidence from confirmed negative indicators — in progress: Scoring review distinguishes missing evidence from confirmed negative indicators; candidate implementation pending.
+- [ ] 9.6 Reduce bias toward industries with more inferred categories — in progress: Coverage breadth bias quantified; parallel candidate scoring and calibration pending.
 - [ ] 9.7 Rebuild Top 100 rankings with revised methodology
-- [ ] 9.8 Document score changes and outcome-based calibration
+- [ ] 9.8 Document score changes and outcome-based calibration — in progress: Scoring review documents proposed revision and calibration process; observed outcomes unavailable.
 
 ## 10. Market expansion and competitive intelligence (Medium)
 
