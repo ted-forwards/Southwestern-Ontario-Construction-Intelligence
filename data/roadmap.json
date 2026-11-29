@@ -176,7 +176,7 @@
           "id": "4.4",
           "title": "Build reusable Python geocoding workflow with caching",
           "status": "in progress",
-          "evidence": "Offline export/import tool and 199-row review worklist available; geocoding provider and caching outstanding."
+          "evidence": "Reviewed coordinate import now merges existing features and atomically replaces output; provider and cache still outstanding."
         },
         {
           "id": "4.5",
@@ -246,8 +246,8 @@
         {
           "id": "5.8",
           "title": "Add territory filters to Executive and Insurance dashboards",
-          "status": "in progress",
-          "evidence": "Insurance and Executive sales territory filters implemented; browser tests added, execution pending."
+          "status": "implemented",
+          "evidence": "Insurance and Executive territory filter browser tests passed run 46204485254."
         }
       ]
     },
