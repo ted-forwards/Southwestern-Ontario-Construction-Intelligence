@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-28T23:00:22+00:00",
+  "updated": "2026-11-29T00:17:47+00:00",
   "source": "CanadaBuys",
+  "health": {
+    "sourceRows": 925,
+    "published": 58,
+    "duplicates": 0,
+    "invalidUrls": 0
+  },
   "records": [
     {
       "title": "0620-2027-RFP3 Rolling pedestals",
@@ -9,7 +15,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-11-30T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "RFP - Property Management Services – Regional (RP4 Phase 2)",
@@ -18,7 +27,10 @@
       "region": "*Quebec (except NCR)\n*Alberta\n*Saskatchewan\n*Yukon\n*Newfoundland and Labrador\n*New Brunswick\n*Ontario (except NCR)\n*British Columbia\n*Prince Edward Island\n*Nova Scotia\n*Manitoba\n*Northwest Territories\n*Nunavut Territory",
       "closes": "2026-11-30T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110021998?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "W6854-270416 EV Enclosure",
@@ -27,7 +39,10 @@
       "region": "*Canada\n*Ontario (except NCR)",
       "closes": "2026-11-30T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110030593?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "EQ754-270849 New Furniture for Workspaces",
@@ -36,7 +51,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-11-30T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110030353?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "2BH6216607/A NVIDIA DGX SPARK AI MINI PC GB10 AI workstation or equivalent for ISED",
@@ -45,7 +63,10 @@
       "region": "*Ontario (except NCR)\n*National Capital Region (NCR)",
       "closes": "2026-12-01T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "RFSO - Civil/Marine Engineering Consulting Services - Ontario, Prairie & Northwest Territories Regions",
@@ -54,7 +75,10 @@
       "region": "*Ontario (except NCR)\n*Northwest Territories\n*Canada\n*National Capital Region (NCR)",
       "closes": "2026-12-01T14:00:00",
       "url": "",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "High-Voltage Protective Flooring System",
@@ -63,7 +87,10 @@
       "region": "*Ontario (except NCR)\n*Canada",
       "closes": "2026-12-02T12:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "16” & 24” Touch Screen Monitors",
@@ -72,7 +99,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-03T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "RFQ – Acumentrics 1U UPS hardware for DND",
@@ -81,7 +111,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-04T14:00:00",
       "url": "",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "Phone Booth - Furniture",
@@ -90,7 +123,10 @@
       "region": "*Quebec (except NCR)\n*Ontario (except NCR)",
       "closes": "2026-12-04T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "F5561-260373 CCGS Capt. Jacques Cartier Dry Docking Refit",
@@ -99,7 +135,10 @@
       "region": "*Nova Scotia\n*Prince Edward Island\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Quebec (except NCR)",
       "closes": "2026-12-04T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110027863?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Primary Care Physician services – Beaver Creek Institution, Medium Security and Beaver Creek Institution, Minimum Security",
@@ -108,7 +147,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-04T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "F2599-260338 – CCG Cove Isle Drydock 2027",
@@ -117,7 +159,10 @@
       "region": "*Ontario (except NCR)\n*Canada\n*Quebec (except NCR)",
       "closes": "2026-12-04T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031594?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Parking Lot and Paved Areas Recapitalization",
@@ -126,7 +171,10 @@
       "region": "*Canada\n*Ontario (except NCR)",
       "closes": "2026-12-04T15:00:00",
       "url": "",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "Develop Wayfinding Strategy for Mississippi Lake National Wildlife Area (MLNWA), St Clair National Wildlife Area (SCNWA) and Big Creek National Wildlife Area (BCNWA)",
@@ -135,7 +183,10 @@
       "region": "*Ontario (except NCR)\n*Canada",
       "closes": "2026-12-04T15:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "Industrial Textile Shredder",
@@ -144,7 +195,10 @@
       "region": "*Canada\n*Petawawa\n*Ontario (except NCR)",
       "closes": "2026-12-04T16:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "UP Xtreme ARL.Intel Core Ultra 7 for DND",
@@ -153,7 +207,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-07T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Water Testing Laboratory Program, Rouge National Urban Park",
@@ -162,7 +219,10 @@
       "region": "*Ontario (except NCR)\n*Canada",
       "closes": "2026-12-08T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "Navy Hall National Historic Site Washroom Renovation Project",
@@ -171,7 +231,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-08T14:00:00",
       "url": "",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "Notice of Proposed Procurement  Articulating Boom Lift",
@@ -180,7 +243,10 @@
       "region": "*Canada\n*Ontario (except NCR)",
       "closes": "2026-12-10T10:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Household Hazardous Waste (E-Waste) Collection and Disposal",
@@ -189,7 +255,10 @@
       "region": "*Ontario (except NCR)\n*National Capital Region (NCR)",
       "closes": "2026-12-10T14:30:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "EQ754-270562 Office Fit-up - Phase II",
@@ -198,7 +267,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-11T14:00:00",
       "url": "",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "Access Control and Intrusion Detection Services",
@@ -207,7 +279,10 @@
       "region": "*British Columbia\n*Canada\n*Ontario (except NCR)\n*Nova Scotia\n*Prince Edward Island\n*National Capital Region (NCR)\n*Newfoundland and Labrador\n*New Brunswick\n*Alberta\n*Saskatchewan\n*Quebec (except NCR)\n*Manitoba",
       "closes": "2026-12-14T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRVTGD"
     },
     {
       "title": "23240-270312 Hot Extractive Gas Analyzer System RFP",
@@ -216,7 +291,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-14T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031454?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "High Density Mobile Shelving",
@@ -225,7 +303,10 @@
       "region": "*Northwest Territories\n*Yukon\n*Alberta\n*New Brunswick\n*Ontario (except NCR)\n*British Columbia\n*Manitoba\n*Newfoundland and Labrador\n*Saskatchewan\n*Quebec (except NCR)\n*National Capital Region (NCR)\n*Prince Edward Island\n*Nova Scotia",
       "closes": "2026-12-15T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Refresh #1 – RFSO EN578-221793-B_Digitization Services",
@@ -234,7 +315,10 @@
       "region": "*Yukon\n*Manitoba\n*Alberta\n*Nova Scotia\n*Ontario (except NCR)\n*Saskatchewan\n*British Columbia\n*Newfoundland and Labrador\n*New Brunswick\n*National Capital Region (NCR)\n*Northwest Territories\n*Quebec (except NCR)\n*Prince Edward Island",
       "closes": "2026-12-15T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110029390?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "Mobility Medical Devices & Supplies",
@@ -243,7 +327,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-16T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032333?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "W0125-27WR13 Underground Tank Waste Removal",
@@ -252,7 +339,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-16T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032458?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "CNC Lathe",
@@ -261,7 +351,10 @@
       "region": "*Ontario (except NCR)\n*National Capital Region (NCR)",
       "closes": "2026-12-17T12:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "EQ754-270900 - Westlake Hall Sanitary and Stormwater Drains Replacement - Kingston Ontario",
@@ -270,7 +363,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-17T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032579?anId=ANONYMOUS",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "21C11-265297B Flatbed Trailer",
@@ -279,7 +375,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-17T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032581?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "EQ754-270295 - Nassau Mills Dam at Lock 22 Replacement",
@@ -288,7 +387,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-17T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110026282?anId=ANONYMOUS",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "Subscription Agent Services",
@@ -297,7 +399,10 @@
       "region": "*Canada\n*Ontario (except NCR)\n*Kingston",
       "closes": "2026-12-18T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRVTGD"
     },
     {
       "title": "EQ754-270345 Jordan Research Farm Building 30 Retrofit",
@@ -306,7 +411,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-18T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032659?anId=ANONYMOUS",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "Purchase of 15 Low Temperature Growth Chambers",
@@ -315,7 +423,10 @@
       "region": "*Ontario (except NCR)\n*Quebec (except NCR)",
       "closes": "2026-12-19T17:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "NPP- W3915-270052/B -First Aid Manikins",
@@ -324,7 +435,10 @@
       "region": "*Ontario (except NCR)\n*Canada",
       "closes": "2026-12-21T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Commercial Bus 44 Pax",
@@ -333,7 +447,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2026-12-29T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032189?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "RFSA - Exhibits: Project management, content development, design, writing, fabrication and installation services - turnkey and à la carte",
@@ -342,7 +459,10 @@
       "region": "*Newfoundland and Labrador\n*Yukon\n*Saskatchewan\n*Canada\n*Ontario (except NCR)\n*British Columbia\n*Quebec (except NCR)\n*Alberta\n*Prince Edward Island\n*Northwest Territories\n*New Brunswick\n*Manitoba\n*National Capital Region (NCR)\n*Nova Scotia",
       "closes": "2026-12-31T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "EQ754-251541_A - RFSO - ELECTRICAL AND MECHANICAL ENGINEERING SERVICES - ONTARIO REGION",
@@ -351,7 +471,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2027-01-12T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110027558?anId=ANONYMOUS",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "EQ754-270159 - CSC Millhaven Door Control System Upgrades Phase 2",
@@ -360,7 +483,10 @@
       "region": "*Canada\n*Ontario (except NCR)",
       "closes": "2027-01-12T14:18:19",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032006?anId=ANONYMOUS",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*CNST"
     },
     {
       "title": "W6399-22CA50C Miscellaneous Communication Equipment",
@@ -369,7 +495,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2027-03-31T14:09:49",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/16918963?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Pesticide application services for Joyceville and Collins Bay Institution (21C40-239061B)",
@@ -378,7 +507,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2027-08-31T10:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/17438782?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "TacC2IS Mod RFI",
@@ -387,7 +519,10 @@
       "region": "*Ontario (except NCR)\n*Quebec (except NCR)",
       "closes": "2027-09-30T11:15:00",
       "url": "https://discovery.ariba.com/rfx/20943981",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "Tactical Communications Modernization Project (TCM) RFI",
@@ -396,7 +531,10 @@
       "region": "*Ontario (except NCR)\n*Quebec (except NCR)",
       "closes": "2027-09-30T14:00:00",
       "url": "https://discovery.ariba.com/rfx/20066928?extsite=MjAwNjY5MjhfQU4wMTQ4NDA1MDk5Mg==",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "Uncrewed Ground Vehicles-RFSA-B",
@@ -405,7 +543,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2027-09-30T14:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110002993?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "JDHQSRM",
@@ -414,7 +555,10 @@
       "region": "*Ontario (except NCR)\n*Quebec (except NCR)",
       "closes": "2027-09-30T14:00:00",
       "url": "https://discovery.ariba.com/rfx/21076547",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "W6399-23DB10C Explosive Ordinance Disposal, Improvised Explosive Devices, Training Services and Tools",
@@ -423,7 +567,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2028-03-31T10:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/16625649?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "E6TOR-23RM04 Light Construction Equipment Rental",
@@ -432,7 +579,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2028-06-29T20:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/16583696?anId=ANONYMOUS",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "Medium/Large Vessel Recycling Services",
@@ -441,7 +591,10 @@
       "region": "*National Capital Region (NCR)\n*Manitoba\n*Saskatchewan\n*Northwest Territories\n*New Brunswick\n*Alberta\n*Prince Edward Island\n*Nova Scotia\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Nunavut Territory\n*British Columbia\n*Yukon\n*Quebec (except NCR)",
       "closes": "2029-03-30T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "5P315-240331 Douglas Fir Timber",
@@ -450,7 +603,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2029-03-31T10:00:00",
       "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/18848603?anId=ANONYMOUS",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Furniture for Work Spaces",
@@ -459,7 +615,10 @@
       "region": "*British Columbia\n*Manitoba\n*Ontario (except NCR)\n*Northwest Territories\n*Saskatchewan\n*National Capital Region (NCR)\n*Yukon\n*Nunavut Territory\n*Newfoundland and Labrador\n*Prince Edward Island\n*Alberta\n*Nova Scotia\n*Quebec (except NCR)\n*New Brunswick",
       "closes": "2029-04-23T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "E6TOR-23RM10 Bus Charter and Bus Rental Services-Ontario Region",
@@ -468,7 +627,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2029-06-30T14:00:00",
       "url": "https://discovery.ariba.com/rfx/19970266?extsite=MTk5NzAyNjZfQU4wMTQ4NDA1MDk5Mg==",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "E6TOR-23RM03 Heavy Construction Equipment Rental",
@@ -477,7 +639,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2029-06-30T14:00:00",
       "url": "https://discovery.ariba.com/rfx/19982550?extsite=MTk5ODI1NTBfQU4wMTQ4NDA1MDk5Mg==",
-      "construction": true
+      "construction": true,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "E6TOR-25RM01 Compressed Gas and Welding Supplies",
@@ -486,7 +651,10 @@
       "region": "*Ontario (except NCR)",
       "closes": "2029-10-31T14:00:00",
       "url": "https://discovery.ariba.com/rfx/23492460?extsite=MjM0OTI0NjBfQU4wMTQ4NDA1MDk5Mg==",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "National Moving Services - Request for Supply Arrangement (RFSA) - Wave B",
@@ -495,7 +663,10 @@
       "region": "*Nova Scotia\n*New Brunswick\n*Manitoba\n*Ontario (except NCR)\n*Prince Edward Island\n*Quebec (except NCR)\n*Northwest Territories\n*Yukon\n*National Capital Region (NCR)\n*British Columbia\n*Saskatchewan\n*Newfoundland and Labrador\n*Alberta",
       "closes": "2033-10-11T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     },
     {
       "title": "EREP: Industry Day - Information and Engagement Session",
@@ -504,7 +675,10 @@
       "region": "*Yukon\n*New Brunswick\n*Newfoundland and Labrador\n*Alberta\n*National Capital Region (NCR)\n*Saskatchewan\n*Prince Edward Island\n*Northwest Territories\n*British Columbia\n*Nova Scotia\n*Ontario (except NCR)\n*Foreign\n*Nunavut Territory\n*Quebec (except NCR)\n*Manitoba",
       "closes": "2040-01-02T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Buses, Electric",
@@ -513,7 +687,10 @@
       "region": "*Quebec (except NCR)\n*Nunavut Territory\n*Saskatchewan\n*Manitoba\n*Alberta\n*Yukon\n*British Columbia\n*New Brunswick\n*Prince Edward Island\n*Northwest Territories\n*Nova Scotia\n*Newfoundland and Labrador\n*Ontario (except NCR)",
       "closes": "2046-04-16T15:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*GD"
     },
     {
       "title": "Terrestrial Archaeology Services – Supply Arrangement",
@@ -522,7 +699,10 @@
       "region": "*National Capital Region (NCR)\n*Nova Scotia\n*Manitoba\n*Ontario (except NCR)\n*Newfoundland and Labrador\n*Alberta\n*Canada\n*New Brunswick\n*Yukon\n*British Columbia\n*Saskatchewan\n*Indigenous Lands\n*Northwest Territories\n*Prince Edward Island\n*Quebec (except NCR)",
       "closes": "2100-12-13T14:00:00",
       "url": "",
-      "construction": false
+      "construction": false,
+      "source": "CanadaBuys",
+      "status": "open notice",
+      "category": "*SRV"
     }
   ]
 }
