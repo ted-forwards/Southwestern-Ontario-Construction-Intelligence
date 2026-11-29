@@ -15,3 +15,10 @@ for(const x of rows){
 }
 `,ctx);
 console.log('Shared scoring checks passed for '+rows.length+' records');
+
+const candidateContext=require('node:vm').createContext({});require('node:vm').runInContext(require('node:fs').readFileSync('intelligence-core.js','utf8')+`
+if(candidateScreen({id:'A',sector:'Civil infrastructure'}).opportunity!==20)throw Error('Sector cap failed');
+if(candidateScreen({id:'A',sector:'Engineering'}).opportunity!==20)throw Error('Sector parity failed');
+if(candidateScreen({id:'A',sector:'Engineering'},[{id:'A',status:'Recorded award',verified:true}]).opportunity!==60)throw Error('Verified award failed');
+if(!candidateScreen({id:'A'}).missingProjectEvidence)throw Error('Missing evidence distinction failed');
+`,candidateContext);
