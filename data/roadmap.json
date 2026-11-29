@@ -382,7 +382,8 @@
         {
           "id": "8.7",
           "title": "Create company-specific cross-selling matrices",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Company profiles include four conditional cross-selling combinations; relevance and browser tests pending."
         },
         {
           "id": "8.8",
@@ -422,8 +423,8 @@
         {
           "id": "9.5",
           "title": "Separate missing evidence from confirmed negative indicators",
-          "status": "in progress",
-          "evidence": "Candidate model explicitly flags missing project evidence and unknown workforce/contact route; tests pending."
+          "status": "implemented",
+          "evidence": "Candidate scoring explicitly distinguishes missing project evidence; regression tests passed QA 46204829512. Production ranking unchanged."
         },
         {
           "id": "9.6",
