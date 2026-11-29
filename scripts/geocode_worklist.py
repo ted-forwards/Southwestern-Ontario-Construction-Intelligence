@@ -31,5 +31,15 @@ else:
             seen.add(i)
             features.append({'type':'Feature','geometry':{'type':'Point','coordinates':[lon,lat]},'properties':{'id':i,'name':byid[i]['name'],'city':x['city'],'source':x['geocodeSource'],'accuracy':x['matchAccuracy'],'verifiedDate':x['verifiedDate']}})
     assert features,'No verified features; refusing to overwrite'
-    a.output.write_text(json.dumps({'type':'FeatureCollection','features':features},indent=2)+'\n',encoding='utf-8')
+    existing=json.loads(a.output.read_text(encoding='utf-8')) if a.output.exists() else {'type':'FeatureCollection','features':[]}
+    assert existing['type']=='FeatureCollection'
+    merged={}
+    for feature in existing['features']:
+        i=feature['properties']['id']
+        assert i in byid and i not in merged, f'Invalid existing feature {i}; review before import'
+        merged[i]=feature
+    for feature in features: merged[feature['properties']['id']]=feature
+    tmp=a.output.with_suffix(a.output.suffix+'.tmp')
+    tmp.write_text(json.dumps({'type':'FeatureCollection','features':list(merged.values())},indent=2)+'\n',encoding='utf-8')
+    tmp.replace(a.output)
     print(f'Exported {len(features)} reviewed points; master coordinates unchanged')
