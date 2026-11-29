@@ -405,7 +405,8 @@
         {
           "id": "9.2",
           "title": "Separate opportunity, confidence and contact readiness",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Parallel candidate model separates opportunity signals, evidence completeness and contact route; confidence calibration pending."
         },
         {
           "id": "9.3",
@@ -415,19 +416,20 @@
         {
           "id": "9.4",
           "title": "Incorporate verified awards and procurement activity",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Candidate model distinguishes verified awards from recorded procurement; no verified awards currently available."
         },
         {
           "id": "9.5",
           "title": "Separate missing evidence from confirmed negative indicators",
           "status": "in progress",
-          "evidence": "Scoring review distinguishes missing evidence from confirmed negative indicators; candidate implementation pending."
+          "evidence": "Candidate model explicitly flags missing project evidence and unknown workforce/contact route; tests pending."
         },
         {
           "id": "9.6",
           "title": "Reduce bias toward industries with more inferred categories",
           "status": "in progress",
-          "evidence": "Coverage breadth bias quantified; parallel candidate scoring and calibration pending."
+          "evidence": "Candidate sector inference capped equally at 20; 573 records score 20, 23 score 30, one scores zero. Calibration pending."
         },
         {
           "id": "9.7",
@@ -438,7 +440,7 @@
           "id": "9.8",
           "title": "Document score changes and outcome-based calibration",
           "status": "in progress",
-          "evidence": "Scoring review documents proposed revision and calibration process; observed outcomes unavailable."
+          "evidence": "Full experimental snapshot published; outcome calibration remains outstanding."
         }
       ]
     },
