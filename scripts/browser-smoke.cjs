@@ -30,6 +30,13 @@ await page.waitForLoadState('networkidle');
 assert.match(await page.locator('#status').innerText(),/Loaded .* records/);
 await page.locator('#territory').selectOption('Elgin');
 assert.ok(await page.locator('#prospects a').count());
+for(const file of ['insurance.html','executive.html']){
+await page.goto('http://127.0.0.1:8000/'+file);
+await page.waitForLoadState('networkidle');
+await page.locator('#salesRegion').selectOption('Elgin');
+if(file==='executive.html')assert.match(await page.locator('#status').innerText(),/^\d+ of 597 master records/);
+else assert.ok(await page.locator('#list article').count());
+}
 await page.close();
 }
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
