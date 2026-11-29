@@ -1,6 +1,10 @@
 name: Refresh live tenders
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/update_tenders.py'
+      - '.github/workflows/live-tenders.yml'
   schedule:
     - cron: '37 14 * * *'
 permissions:
@@ -22,4 +26,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/live-tenders.json
           git diff --cached --quiet || git commit -m "Refresh Ontario tender snapshot"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
