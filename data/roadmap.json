@@ -259,7 +259,7 @@
           "id": "6.1",
           "title": "Assess feasibility of 30–50 Ontario procurement sources",
           "status": "in progress",
-          "evidence": "41 candidate sources inventoried; endpoint, licence and accessibility tests pending."
+          "evidence": "41 candidates inventoried; official procurement landing pages confirmed for London, Elgin, Middlesex and Oxford. Automated access and licensing pending."
         },
         {
           "id": "6.2",
@@ -294,7 +294,8 @@
         {
           "id": "6.8",
           "title": "Add source health and freshness indicators",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Procurement dashboard now displays source registry and access status alongside existing feed freshness warning; browser verification pending."
         }
       ]
     },
