@@ -50,13 +50,13 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 5. Sales territory analysis (High)
 
-- [ ] 5.1 Create proposed southwestern Ontario sales territory boundaries
+- [ ] 5.1 Create proposed southwestern Ontario sales territory boundaries — in progress: Eleven proposed locality groups defined; spatial boundary polygons not yet created.
 - [ ] 5.2 Assign verified companies to territories spatially
-- [ ] 5.3 Calculate total and priority prospects per territory
-- [ ] 5.4 Identify underserved markets and research gaps
+- [ ] 5.3 Calculate total and priority prospects per territory — in progress: Territory dashboard calculates total and priority counts; browser verification pending.
+- [ ] 5.4 Identify underserved markets and research gaps — in progress: Missing contact routes and unassigned records shown; market coverage cannot be inferred from database counts alone.
 - [ ] 5.5 Build industry-specific concentration maps
 - [ ] 5.6 Create insurance opportunity heatmaps with appropriate aggregation
-- [ ] 5.7 Develop territory prospect lists and management reports
+- [ ] 5.7 Develop territory prospect lists and management reports — in progress: Territory prospect lists and CSV export implemented; browser verification pending.
 - [ ] 5.8 Add territory filters to Executive and Insurance dashboards
 
 ## 6. Procurement intelligence expansion (High)
@@ -116,8 +116,8 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 11. Market monitoring and automation (High)
 
-- [ ] 11.1 Execute and verify first monitoring workflow — in progress: Run 46203952633 passed validation and snapshot generation but failed Git publication. Rebase before push added; retry pending.
-- [ ] 11.2 Establish reliable daily snapshot baseline
+- [x] 11.1 Execute and verify first monitoring workflow — implemented: Monitoring run 46204007944 succeeded; data/monitoring.json confirmed published.
+- [x] 11.2 Establish reliable daily snapshot baseline — implemented: Initial baseline dated 2026-11-28 published with 597 companies, 325 routes and 199 addresses; ongoing cadence still requires observation.
 - [ ] 11.3 Validate change detection and retention rules — in progress: Regression tests added for baseline, additions, updates, removals and repeat runs; retention boundary test outstanding.
 - [ ] 11.4 Track new contacts and verified research improvements
 - [ ] 11.5 Track new awards and procurement changes
