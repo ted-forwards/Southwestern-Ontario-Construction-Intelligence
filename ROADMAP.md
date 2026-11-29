@@ -52,12 +52,12 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [ ] 5.1 Create proposed southwestern Ontario sales territory boundaries — in progress: Eleven proposed locality groups defined; spatial boundary polygons not yet created.
 - [ ] 5.2 Assign verified companies to territories spatially
-- [ ] 5.3 Calculate total and priority prospects per territory — in progress: Territory dashboard calculates total and priority counts; browser verification pending.
+- [x] 5.3 Calculate total and priority prospects per territory — implemented: Territory dashboard computes total and priority counts; desktop/mobile territory smoke test passed run 46204260722.
 - [ ] 5.4 Identify underserved markets and research gaps — in progress: Missing contact routes and unassigned records shown; market coverage cannot be inferred from database counts alone.
 - [ ] 5.5 Build industry-specific concentration maps
 - [ ] 5.6 Create insurance opportunity heatmaps with appropriate aggregation
-- [ ] 5.7 Develop territory prospect lists and management reports — in progress: Territory prospect lists and CSV export implemented; browser verification pending.
-- [ ] 5.8 Add territory filters to Executive and Insurance dashboards
+- [ ] 5.7 Develop territory prospect lists and management reports — in progress: Territory list browser test passed; CSV download contents still need verification.
+- [ ] 5.8 Add territory filters to Executive and Insurance dashboards — in progress: Insurance and Executive sales territory filters implemented; browser tests added, execution pending.
 
 ## 6. Procurement intelligence expansion (High)
 
