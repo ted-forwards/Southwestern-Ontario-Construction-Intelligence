@@ -19,13 +19,13 @@
           "id": "1.3",
           "title": "Test every search, filter, export and company profile link",
           "status": "in progress",
-          "evidence": "Company profile smoke test added; broader filters and exports still need testing."
+          "evidence": "Added browser checks for territory CSV download and company print action in 95bbeed; broader interaction coverage remains."
         },
         {
           "id": "1.4",
           "title": "Review GitHub Actions results and resolve errors",
-          "status": "in progress",
-          "evidence": "Three browser failures followed database growth to 625; hardcoded 597 assertion replaced with actual master length in fded411. New browser result pending."
+          "status": "implemented",
+          "evidence": "Latest pre-change main 86c881c passed browser 46448127236, static QA 46448127284 and Pages 46448126962; previous hardcoded count failure resolved."
         },
         {
           "id": "1.5",
@@ -241,7 +241,7 @@
           "id": "5.7",
           "title": "Develop territory prospect lists and management reports",
           "status": "in progress",
-          "evidence": "Territory list browser test passed; CSV download contents still need verification."
+          "evidence": "Territory CSV filename, header, row count and selected territory assertions added in 95bbeed; execution pending."
         },
         {
           "id": "5.8",
@@ -463,7 +463,7 @@
           "id": "10.2",
           "title": "Expand toward 1,000 researched companies",
           "status": "in progress",
-          "evidence": "Published November 29 monitoring snapshot records 625 companies toward 1,000; research completeness remains outstanding."
+          "evidence": "Main master database contains 628 companies on November 30; research completeness remains outstanding."
         },
         {
           "id": "10.3",
@@ -516,8 +516,8 @@
         {
           "id": "11.3",
           "title": "Validate change detection and retention rules",
-          "status": "in progress",
-          "evidence": "Published monitoring snapshot 2026-11-29T22:40:35Z contains two daily baselines and added-company events; retention regression execution not verified."
+          "status": "implemented",
+          "evidence": "QA run 46448127284 passed site-audit workflow including test_monitor.py baseline, changes and 90-day retention regression; published November 29 snapshot confirms two daily baselines."
         },
         {
           "id": "11.4",
@@ -604,19 +604,19 @@
           "id": "13.1",
           "title": "Build standardized downloadable company briefs",
           "status": "in progress",
-          "evidence": "Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review."
+          "evidence": "Print button invocation regression added in 95bbeed; actual PDF layout review remains outstanding."
         },
         {
           "id": "13.2",
           "title": "Develop daily recommended prospect research list",
-          "status": "in progress",
-          "evidence": "Daily scheduled generator and top-ten Research Centre list implemented; first scheduled execution and deployment pending."
+          "status": "implemented",
+          "evidence": "November 29 decision-maker queue snapshot published with 224 companies; latest browser smoke run 46448127236 passed Research Centre. Individual role completion remains task 3.8."
         },
         {
           "id": "13.3",
           "title": "Create tailored introductory call preparation guides",
           "status": "in progress",
-          "evidence": "Company profiles now provide suggested decision-maker roles and introductory call preparation; browser verification pending."
+          "evidence": "Introductory call guidance exists; explicit browser assertions for guidance and suggested-role disclaimer added in 95bbeed; execution pending."
         },
         {
           "id": "13.4",
