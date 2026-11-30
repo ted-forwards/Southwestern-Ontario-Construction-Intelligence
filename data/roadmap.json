@@ -462,7 +462,8 @@
         {
           "id": "10.2",
           "title": "Expand toward 1,000 researched companies",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Published November 29 monitoring snapshot records 625 companies toward 1,000; research completeness remains outstanding."
         },
         {
           "id": "10.3",
@@ -516,12 +517,13 @@
           "id": "11.3",
           "title": "Validate change detection and retention rules",
           "status": "in progress",
-          "evidence": "90-day retention boundary regression test committed 71f6ebb; execution pending."
+          "evidence": "Published monitoring snapshot 2026-11-29T22:40:35Z contains two daily baselines and added-company events; retention regression execution not verified."
         },
         {
           "id": "11.4",
           "title": "Track new contacts and verified research improvements",
-          "status": "pending review"
+          "status": "in progress",
+          "evidence": "Monitoring snapshot tracks contact-route totals and research dates (337 routes, zero research dates on November 29); field-level verified contact changes still need validation."
         },
         {
           "id": "11.5",
@@ -625,7 +627,8 @@
         {
           "id": "13.5",
           "title": "Develop industry-specific outreach templates",
-          "status": "pending review"
+          "status": "implemented",
+          "evidence": "USER-GUIDE.md includes eight sector-specific role, reason and discovery templates plus call and written introductions; human review and lawful outreach required. Commit 76b47f2."
         },
         {
           "id": "13.6",
