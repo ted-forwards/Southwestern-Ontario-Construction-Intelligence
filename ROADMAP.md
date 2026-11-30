@@ -106,7 +106,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 ## 10. Market expansion and competitive intelligence (Medium)
 
 - [ ] 10.1 Identify additional companies through permitted public sources
-- [ ] 10.2 Expand toward 1,000 researched companies
+- [ ] 10.2 Expand toward 1,000 researched companies — in progress: Published November 29 monitoring snapshot records 625 companies toward 1,000; research completeness remains outstanding.
 - [ ] 10.3 Research associations and contractor directories
 - [ ] 10.4 Identify parents, acquisitions and corporate relationships
 - [ ] 10.5 Analyze regional industry concentrations
@@ -118,8 +118,8 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [x] 11.1 Execute and verify first monitoring workflow — implemented: Monitoring run 46204007944 succeeded; data/monitoring.json confirmed published.
 - [x] 11.2 Establish reliable daily snapshot baseline — implemented: Initial baseline dated 2026-11-28 published with 597 companies, 325 routes and 199 addresses; ongoing cadence still requires observation.
-- [ ] 11.3 Validate change detection and retention rules — in progress: 90-day retention boundary regression test committed 71f6ebb; execution pending.
-- [ ] 11.4 Track new contacts and verified research improvements
+- [ ] 11.3 Validate change detection and retention rules — in progress: Published monitoring snapshot 2026-11-29T22:40:35Z contains two daily baselines and added-company events; retention regression execution not verified.
+- [ ] 11.4 Track new contacts and verified research improvements — in progress: Monitoring snapshot tracks contact-route totals and research dates (337 routes, zero research dates on November 29); field-level verified contact changes still need validation.
 - [ ] 11.5 Track new awards and procurement changes
 - [ ] 11.6 Add opportunity ranking change detection
 - [ ] 11.7 Implement failure notifications and freshness warnings
@@ -142,7 +142,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 13.2 Develop daily recommended prospect research list — in progress: Daily scheduled generator and top-ten Research Centre list implemented; first scheduled execution and deployment pending.
 - [ ] 13.3 Create tailored introductory call preparation guides — in progress: Company profiles now provide suggested decision-maker roles and introductory call preparation; browser verification pending.
 - [x] 13.4 Generate company-specific insurance discovery questionnaires — implemented: Company profile sector-based discovery questions implemented; latest browser and static QA passed run 46203784260 and 46203784276; question relevance remains subject to human review.
-- [ ] 13.5 Develop industry-specific outreach templates
+- [x] 13.5 Develop industry-specific outreach templates — implemented: USER-GUIDE.md includes eight sector-specific role, reason and discovery templates plus call and written introductions; human review and lawful outreach required. Commit 76b47f2.
 - [x] 13.6 Create pre-meeting research checklist — implemented: USER-GUIDE.md includes practical pre-meeting checklist.
 - [x] 13.7 Add shortlisted prospect comparison tool — implemented: Three-company comparison tool and desktop/mobile selection smoke tests passed run 46203681296.
 - [x] 13.8 Include CASL guidance and human outreach review — implemented: Insurance outreach drafts require human review and lawful outreach basis; USER-GUIDE.md and GOVERNANCE.md document CASL and privacy safeguards.
