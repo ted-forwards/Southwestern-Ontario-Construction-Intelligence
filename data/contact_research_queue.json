@@ -1,13 +1,5 @@
 [
   {
-    "id": "SOCI-0005",
-    "name": "VanRooyen Earthmoving",
-    "city": "Woodstock",
-    "missing": [
-      "website"
-    ]
-  },
-  {
     "id": "SOCI-0008",
     "name": "291 Construction",
     "city": "Dorchester",
@@ -60,16 +52,6 @@
     "name": "J. Franze Concrete",
     "city": "London",
     "missing": [
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0025",
-    "name": "Pro Electric",
-    "city": "London",
-    "missing": [
-      "phone",
-      "address",
       "website"
     ]
   },
@@ -150,9 +132,9 @@
     "name": "Lee Kieswetter Heavy Civil",
     "city": "Waterloo",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -164,22 +146,12 @@
     ]
   },
   {
-    "id": "SOCI-0060",
-    "name": "Sierra Infrastructure",
-    "city": "Woodstock",
-    "missing": [
-      "phone",
-      "address",
-      "website"
-    ]
-  },
-  {
     "id": "SOCI-0061",
     "name": "Viewcon Construction",
     "city": "Woodstock",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -187,29 +159,9 @@
     "name": "Con-Wall Concrete",
     "city": "London",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0063",
-    "name": "Dielco Industrial Contractors",
-    "city": "London",
-    "missing": [
-      "phone",
-      "address",
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0064",
-    "name": "Arcon Electric",
-    "city": "London",
-    "missing": [
-      "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -218,8 +170,7 @@
     "city": "London",
     "missing": [
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -227,19 +178,7 @@
     "name": "Drewlo Holdings",
     "city": "London",
     "missing": [
-      "phone",
-      "address",
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0067",
-    "name": "Westdell Development",
-    "city": "London",
-    "missing": [
-      "phone",
-      "address",
-      "website"
+      "phone"
     ]
   },
   {
@@ -248,8 +187,7 @@
     "city": "London",
     "missing": [
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -257,19 +195,9 @@
     "name": "McKenzie Homes",
     "city": "London",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0070",
-    "name": "Auburn Developments",
-    "city": "London",
-    "missing": [
-      "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -277,9 +205,9 @@
     "name": "WINMAR Canada International",
     "city": "London",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -287,9 +215,9 @@
     "name": "Network Sewer and Watermain",
     "city": "Cambridge",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -297,8 +225,8 @@
     "name": "Kieswetter Excavating",
     "city": "St. Clements",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -306,9 +234,9 @@
     "name": "E. & E. Seegmiller",
     "city": "Kitchener",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -316,9 +244,9 @@
     "name": "T. Musselman Excavating",
     "city": "Waterloo Region (project area)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -326,9 +254,9 @@
     "name": "Baseline Constructors",
     "city": "Waterloo",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -336,9 +264,9 @@
     "name": "Beaudoin Canada",
     "city": "Guelph",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -346,9 +274,9 @@
     "name": "BGL Contractors",
     "city": "Waterloo",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -356,9 +284,9 @@
     "name": "Brantford Engineering and Construction",
     "city": "Brantford",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -366,9 +294,9 @@
     "name": "Clearway Construction",
     "city": "London (listed branch)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -376,9 +304,9 @@
     "name": "GHN Group",
     "city": "Mount Brydges",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -386,9 +314,9 @@
     "name": "Industrial Trades Group",
     "city": "Brigden",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -396,9 +324,9 @@
     "name": "KWS Electrical Services",
     "city": "London",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -406,9 +334,9 @@
     "name": "Sherway Contracting (Windsor)",
     "city": "Windsor",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -416,9 +344,9 @@
     "name": "St. Clair Mechanical",
     "city": "Brigden",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -426,9 +354,9 @@
     "name": "Academy Construction (1996)",
     "city": "Waterloo Region (market)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -436,9 +364,9 @@
     "name": "Woodhouse Group",
     "city": "Kitchener",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -446,9 +374,9 @@
     "name": "Schiedel Construction Incorporated",
     "city": "Cambridge (project location)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -464,9 +392,9 @@
     "name": "Zehr Construction",
     "city": "Waterloo Region (market)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -474,8 +402,8 @@
     "name": "Nith Valley Construction",
     "city": "Waterloo Region (market)",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -483,9 +411,9 @@
     "name": "Cooper Construction",
     "city": "Guelph (project location)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -493,9 +421,9 @@
     "name": "Nelco Mechanical",
     "city": "Waterloo Region (market)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -503,9 +431,9 @@
     "name": "Just Working Construction",
     "city": "Waterloo Region (market)",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -513,8 +441,8 @@
     "name": "Strik Baldinelli Moniz",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -522,8 +450,8 @@
     "name": "Akko Ltd Cement Finishers",
     "city": "Strathroy",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -531,8 +459,8 @@
     "name": "Courtney Roofing Inc.",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -548,8 +476,8 @@
     "name": "MD Construction & Contracting",
     "city": "Port Stanley",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -557,8 +485,8 @@
     "name": "Cornerstone Construction Group",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -566,8 +494,8 @@
     "name": "Riverside Construction",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -575,8 +503,8 @@
     "name": "Keith Hunt Construction Ltd.",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -584,8 +512,8 @@
     "name": "Portside Contracting",
     "city": "Central Elgin",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -593,8 +521,8 @@
     "name": "Cedar Ridge Construction",
     "city": "St. Thomas",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -602,8 +530,8 @@
     "name": "TRI-DYS Construction Inc.",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -611,8 +539,8 @@
     "name": "PeaK Construction Company Ltd",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -620,8 +548,8 @@
     "name": "LandSync Construction",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -629,8 +557,8 @@
     "name": "LMZ Contracting",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -638,8 +566,8 @@
     "name": "TS1 Contracting",
     "city": "Springfield",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -655,9 +583,9 @@
     "name": "L/D construction",
     "city": "Aylmer",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -665,8 +593,8 @@
     "name": "HDR Construction & Contracting",
     "city": "Tillsonburg",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -674,8 +602,8 @@
     "name": "JFK Home Improvements",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -683,8 +611,8 @@
     "name": "Laconic Construction Inc",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -692,8 +620,8 @@
     "name": "Power House Construction",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -701,8 +629,8 @@
     "name": "Finlay Construction",
     "city": "Zurich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -710,8 +638,8 @@
     "name": "Countryside Custom Building",
     "city": "Auburn",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -719,8 +647,8 @@
     "name": "Wayne & Harold Smith Construction",
     "city": "Seaforth",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -728,8 +656,8 @@
     "name": "Terry Heard Construction",
     "city": "Bayfield",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -737,8 +665,8 @@
     "name": "Joe Durand Construction",
     "city": "Bayfield",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -746,8 +674,8 @@
     "name": "Holman Construction Inc.",
     "city": "Hay",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -755,8 +683,8 @@
     "name": "Huron Contractors Ltd",
     "city": "Bluewater",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -764,8 +692,8 @@
     "name": "Lavis Contracting Co Ltd",
     "city": "Clinton",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -773,8 +701,8 @@
     "name": "Lakeshore Construction",
     "city": "Zurich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -782,8 +710,8 @@
     "name": "Huron District Contracting Limited",
     "city": "Goderich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -791,8 +719,8 @@
     "name": "Postma Custom Building LTD.",
     "city": "Clinton",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -800,8 +728,8 @@
     "name": "JD Construction",
     "city": "Milverton",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -809,8 +737,8 @@
     "name": "VanPelt Aron Construction",
     "city": "Mitchell",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -818,8 +746,8 @@
     "name": "J. Musselman Contracting INC.",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -827,8 +755,8 @@
     "name": "W. G. Kelly Construction",
     "city": "Mitchell",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -836,8 +764,8 @@
     "name": "Reeves Construction Ltd",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -845,8 +773,8 @@
     "name": "Schroeder Design Build",
     "city": "Bluewater",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -854,8 +782,8 @@
     "name": "Merner Contracting Ltd",
     "city": "Clinton",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -863,8 +791,8 @@
     "name": "Doug Geoffrey Construction",
     "city": "Zurich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -872,8 +800,8 @@
     "name": "H Kerr Construction Ltd",
     "city": "Wingham",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -881,8 +809,8 @@
     "name": "B&M Construction",
     "city": "Southgate",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -890,8 +818,8 @@
     "name": "ANB Construction",
     "city": "Markdale",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -899,8 +827,8 @@
     "name": "BMF Construction Inc",
     "city": "Paisley",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -908,8 +836,8 @@
     "name": "C & A Construction Ltd",
     "city": "Markdale",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -917,8 +845,8 @@
     "name": "SMRS Construction",
     "city": "Grey Highlands",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -926,8 +854,8 @@
     "name": "M.T. Construction Inc.",
     "city": "Chatsworth",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -935,8 +863,8 @@
     "name": "Double M Construction",
     "city": "Elmvale",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -944,8 +872,8 @@
     "name": "HutchCrete Construction LTD",
     "city": "Markdale",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -953,8 +881,8 @@
     "name": "Elevated Custom Contracting",
     "city": "Southgate",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -962,8 +890,8 @@
     "name": "Mar-kon construction",
     "city": "Chatsworth",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -971,8 +899,8 @@
     "name": "TJM Construction",
     "city": "Brockton",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -980,8 +908,8 @@
     "name": "I.D. Construction",
     "city": "West Grey",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -989,8 +917,8 @@
     "name": "Taraway Contracting Inc",
     "city": "Tara",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -998,8 +926,8 @@
     "name": "C Weir Contracting",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1007,8 +935,8 @@
     "name": "Calhoun Super Structure",
     "city": "Tara",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1016,8 +944,8 @@
     "name": "Grey Bruce Const Ltd",
     "city": "Mildmay",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1025,8 +953,8 @@
     "name": "P.T Custom Carpentry",
     "city": "Grey Highlands",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1034,8 +962,8 @@
     "name": "Keogh Construction",
     "city": "Orangeville",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1043,8 +971,8 @@
     "name": "Shewfelt Construction Co.",
     "city": "Hanover",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1052,8 +980,8 @@
     "name": "Steve Davis Construction Ltd",
     "city": "Owen Sound",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1061,8 +989,8 @@
     "name": "OSP Contracting",
     "city": "Sarnia",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1070,8 +998,8 @@
     "name": "Daniel Construction Inc",
     "city": "Wyoming",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1079,9 +1007,9 @@
     "name": "Feddes Construction",
     "city": "St. Clair",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -1089,8 +1017,8 @@
     "name": "Wicks Construction & General Contracting",
     "city": "Point Edward",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1098,8 +1026,8 @@
     "name": "Goodfellow Construction Ltd",
     "city": "Corunna",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1107,8 +1035,8 @@
     "name": "Canada Construction Inc.",
     "city": "Windsor",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1116,8 +1044,8 @@
     "name": "Thompson Construction Ltd",
     "city": "Warwick",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1125,8 +1053,8 @@
     "name": "D M Construction Inc",
     "city": "Alvinston",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1134,8 +1062,8 @@
     "name": "Dixin Construction Limited",
     "city": "Sarnia",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1143,8 +1071,8 @@
     "name": "Innovative Construction Services Inc",
     "city": "Corunna",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1152,8 +1080,8 @@
     "name": "Aaron Construction",
     "city": "Sarnia",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1161,8 +1089,8 @@
     "name": "Paras Construction",
     "city": "Chatham-Kent",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1170,8 +1098,8 @@
     "name": "Abe's construction",
     "city": "Thamesville",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1179,8 +1107,8 @@
     "name": "Pineview Construction Sarnia Inc",
     "city": "Point Edward",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1188,8 +1116,8 @@
     "name": "Vollmer Inc",
     "city": "Windsor",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1197,8 +1125,8 @@
     "name": "HE CONSTRUCTION INC",
     "city": "Thamesville",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1214,8 +1142,8 @@
     "name": "Benjamin Civil Contracting LTD",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1279,8 +1207,8 @@
     "name": "Hendrick's Construction Ltd",
     "city": "Burgessville",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1320,8 +1248,8 @@
     "name": "d5 Excavating",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1329,8 +1257,8 @@
     "name": "Countryside Landscape & Pools",
     "city": "Aylmer",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1354,8 +1282,8 @@
     "name": "H Thiessen Trucking",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1363,8 +1291,8 @@
     "name": "JR Custom Earthwork",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1380,8 +1308,8 @@
     "name": "Helmers Foundation repair, drainage, underground infrastructure",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1389,8 +1317,8 @@
     "name": "JL Excavating Strathroy Inc",
     "city": "Strathroy",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1398,8 +1326,8 @@
     "name": "Perry's Excavating LTD",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1423,8 +1351,8 @@
     "name": "Erie Earthworks inc.",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1464,8 +1392,8 @@
     "name": "Dietrich Construction & Excavating",
     "city": "Belmont",
     "missing": [
-      "phone",
-      "website"
+      "website",
+      "phone"
     ]
   },
   {
@@ -1505,8 +1433,8 @@
     "name": "Grand Royal Construction",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1586,8 +1514,8 @@
     "name": "London Excavation",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1603,8 +1531,8 @@
     "name": "BKon Excavating",
     "city": "Norwich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1636,8 +1564,8 @@
     "name": "Ronson Paving & Construction",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1645,8 +1573,8 @@
     "name": "RVM Trucking",
     "city": "Norwich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1654,8 +1582,8 @@
     "name": "Ground Solutions Excavation",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1663,9 +1591,9 @@
     "name": "JRF Construction",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -1681,8 +1609,8 @@
     "name": "L.E.C. Services Paysagers",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1714,8 +1642,8 @@
     "name": "W.D. Crushing & Demolition Ltd.",
     "city": "Norwich",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1731,8 +1659,8 @@
     "name": "Ficht Construction & Excavation",
     "city": "Innerkip",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1756,8 +1684,8 @@
     "name": "Ultimate Option Contracting Concrete and finishing",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1789,8 +1717,8 @@
     "name": "Van Excavating Inc.",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1798,8 +1726,8 @@
     "name": "Am Excavating",
     "city": "Norfolk",
     "missing": [
-      "phone",
-      "website"
+      "website",
+      "phone"
     ]
   },
   {
@@ -1855,8 +1783,8 @@
     "name": "Fine Line Lawn Care & Landscaping",
     "city": "Norfolk",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1872,8 +1800,8 @@
     "name": "SB Excavation",
     "city": "Ontario",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1905,8 +1833,8 @@
     "name": "Sandbox Demolition & Excavation inc",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1914,8 +1842,8 @@
     "name": "Kupi Excavating Ltd",
     "city": "Simcoe",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1939,8 +1867,8 @@
     "name": "Rockway Custom Concrete",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1948,8 +1876,8 @@
     "name": "LPS Excavating Inc.",
     "city": "Middlesex Centre",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1965,8 +1893,8 @@
     "name": "Hydrovac London",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1974,8 +1902,8 @@
     "name": "Mark's Excavating And Float Service",
     "city": "London",
     "missing": [
-      "phone",
-      "website"
+      "website",
+      "phone"
     ]
   },
   {
@@ -1983,8 +1911,8 @@
     "name": "Ontario Excavation & Underpinning",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -1992,8 +1920,8 @@
     "name": "KT Excavating (Ontario) Inc",
     "city": "Alvinston",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2017,8 +1945,8 @@
     "name": "North Group Building and Excavation Company LTD",
     "city": "Wilmot",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2034,8 +1962,8 @@
     "name": "Rhino Excavation",
     "city": "Wellesley",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2043,8 +1971,8 @@
     "name": "Deep Reach Excavating Inc.",
     "city": "Ayr",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2052,8 +1980,8 @@
     "name": "JC Excavating Pro",
     "city": "Brantford",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2069,8 +1997,8 @@
     "name": "South Brant Excavating Inc",
     "city": "Oakland",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2078,8 +2006,8 @@
     "name": "LMP Excavation",
     "city": "Port Rowan",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2087,8 +2015,8 @@
     "name": "CM Excavating Inc.",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2096,8 +2024,8 @@
     "name": "Cutting Edge Excavation & Services Inc.",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2105,8 +2033,8 @@
     "name": "Westdel Construction Ltd.",
     "city": "London",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2114,8 +2042,8 @@
     "name": "OCM Excavation & Construction",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2123,8 +2051,8 @@
     "name": "Dreyco Construction",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2132,8 +2060,8 @@
     "name": "ICG Construction",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2141,8 +2069,8 @@
     "name": "Total Excavation Inc",
     "city": "Branchton",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2282,15 +2210,6 @@
     ]
   },
   {
-    "id": "SOCI-0306",
-    "name": "King Drilling Ltd.",
-    "city": "Location unverified",
-    "missing": [
-      "phone",
-      "website"
-    ]
-  },
-  {
     "id": "SOCI-0307",
     "name": "I-DIG INC.",
     "city": "Location unverified",
@@ -2349,30 +2268,6 @@
   {
     "id": "SOCI-0314",
     "name": "Melo Directional Drilling Inc.",
-    "city": "Location unverified",
-    "missing": [
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0315",
-    "name": "Double D Directional Drilling",
-    "city": "Location unverified",
-    "missing": [
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0316",
-    "name": "Xact Drilling",
-    "city": "Location unverified",
-    "missing": [
-      "website"
-    ]
-  },
-  {
-    "id": "SOCI-0317",
-    "name": "De Regt Drilling",
     "city": "Location unverified",
     "missing": [
       "website"
@@ -2439,8 +2334,8 @@
     "name": "Contract Drilling Pro Inc",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2504,8 +2399,8 @@
     "name": "S D Smith Drilling Co Ltd",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2577,8 +2472,8 @@
     "name": "JUST DRILL IT",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2602,8 +2497,8 @@
     "name": "Mitchell Underground Services",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -2651,9 +2546,9 @@
     "name": "Bruce Peninsula Stone Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2661,9 +2556,9 @@
     "name": "Port Colborne Quarries Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2671,9 +2566,9 @@
     "name": "Nelson Aggregate",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2681,9 +2576,9 @@
     "name": "Hilltop Stone & Supply",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2691,9 +2586,9 @@
     "name": "Waterford Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2709,9 +2604,9 @@
     "name": "Ruby Farms Topsoil, Mulch & Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2719,9 +2614,9 @@
     "name": "Erb Sand & Gravel Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2729,9 +2624,9 @@
     "name": "Willson Sand and Gravel Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2739,9 +2634,9 @@
     "name": "Thornton Sand & Gravel Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2749,9 +2644,9 @@
     "name": "Blythe Dale Sand & Gravel",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2759,9 +2654,9 @@
     "name": "VB Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2769,9 +2664,9 @@
     "name": "Esbaugh Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2779,9 +2674,9 @@
     "name": "Erie Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2789,9 +2684,9 @@
     "name": "Nicli Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2799,9 +2694,9 @@
     "name": "Talbot Sand and Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2809,9 +2704,9 @@
     "name": "Thames Valley Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2819,9 +2714,9 @@
     "name": "Greenfield Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2829,9 +2724,9 @@
     "name": "CBM Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2839,9 +2734,9 @@
     "name": "Southwestern Sales Corporation Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2849,9 +2744,9 @@
     "name": "Alder Creek Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2859,9 +2754,9 @@
     "name": "Tri City Materials Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2869,9 +2764,9 @@
     "name": "Cambridge Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2879,9 +2774,9 @@
     "name": "K & E Sand and Gravel",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2889,9 +2784,9 @@
     "name": "Ontario Custom Aggregates Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2899,9 +2794,9 @@
     "name": "Johnston Bros (Bothwell) Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2909,9 +2804,9 @@
     "name": "Orford Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2919,9 +2814,9 @@
     "name": "Hart Sand & Gravel",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2929,9 +2824,9 @@
     "name": "Whitechurch Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2939,9 +2834,9 @@
     "name": "Pebbles Gravel And Topsoil Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2949,9 +2844,9 @@
     "name": "Sykes Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2959,9 +2854,9 @@
     "name": "Leslie Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2969,9 +2864,9 @@
     "name": "Lipsit Sand & Gravel",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2979,9 +2874,9 @@
     "name": "Kieswetter Aggregates Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2989,9 +2884,9 @@
     "name": "Gurney Sand & Gravel",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -2999,9 +2894,9 @@
     "name": "Highland Aggregates Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3009,9 +2904,9 @@
     "name": "Gowland's Sand And Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3019,9 +2914,9 @@
     "name": "Universal Sand & Gravel",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3029,9 +2924,9 @@
     "name": "Robinson D & L Quality Sand & Gravel Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3039,9 +2934,9 @@
     "name": "D'Arcey Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3049,9 +2944,9 @@
     "name": "Forbes Tony Sand & Gravel Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3059,9 +2954,9 @@
     "name": "Walker Aggregates",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3069,9 +2964,9 @@
     "name": "Arro Crushing Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3079,9 +2974,9 @@
     "name": "Ontario Custom Crushing",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3089,9 +2984,9 @@
     "name": "Sanders Demolition & Crushing",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3099,9 +2994,9 @@
     "name": "Crushers Demolition Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3109,9 +3004,9 @@
     "name": "Ace Wrecking Co",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3119,9 +3014,9 @@
     "name": "Romeo Demolition & Excavation Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3129,9 +3024,9 @@
     "name": "JoBi Construction Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3139,9 +3034,9 @@
     "name": "OnSite Demolition",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3149,9 +3044,9 @@
     "name": "MK Contracting & Demolition Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3159,9 +3054,9 @@
     "name": "Dedrick Bros Excavating Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3169,9 +3064,9 @@
     "name": "New Rise Demolition Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3179,9 +3074,9 @@
     "name": "OneHaul - Demolition",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3189,9 +3084,9 @@
     "name": "Dismantle Masters",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3199,9 +3094,9 @@
     "name": "Thomas Demolition Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3209,9 +3104,9 @@
     "name": "Kieswetter Demolition Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3219,9 +3114,9 @@
     "name": "Waterloo Demolition Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3229,9 +3124,9 @@
     "name": "Joe Leyser Demolition",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3239,9 +3134,9 @@
     "name": "Roy-Mar Demolition & Excavation",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3249,9 +3144,9 @@
     "name": "Weber Demolition Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3259,9 +3154,9 @@
     "name": "Iron Bull Demolition",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3269,9 +3164,9 @@
     "name": "Gagnon Demolition Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3279,9 +3174,9 @@
     "name": "Safety Robotic Demolition Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3289,9 +3184,9 @@
     "name": "CleanDemolition Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3299,9 +3194,9 @@
     "name": "Sureline Demolition",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3309,9 +3204,9 @@
     "name": "Equipment Express Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3319,9 +3214,9 @@
     "name": "EHT - Earl Hardy Trucking Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3329,9 +3224,9 @@
     "name": "JNB Heavy Haul",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3339,9 +3234,9 @@
     "name": "Canadian Heavy Haulers",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3349,9 +3244,9 @@
     "name": "Earl Macdonald & Son Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3359,9 +3254,9 @@
     "name": "GFS Services Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3369,9 +3264,9 @@
     "name": "Hutchinson Towing and Heavy Haul",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3379,9 +3274,9 @@
     "name": "Bre-Haul Trucking Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3389,9 +3284,9 @@
     "name": "Guenther Trucking Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3399,9 +3294,9 @@
     "name": "JR Roadlines LTD",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3409,9 +3304,9 @@
     "name": "Courtland Logistics",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3419,9 +3314,9 @@
     "name": "Crossroads Express",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3429,9 +3324,9 @@
     "name": "New Hope Transport Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3439,9 +3334,9 @@
     "name": "Kyle Nesbitt Trucking LTD",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3449,9 +3344,9 @@
     "name": "Wiebe Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3459,9 +3354,9 @@
     "name": "Doug Coleman Trucking Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3469,9 +3364,9 @@
     "name": "BMR Roadtrek Logistics Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3479,9 +3374,9 @@
     "name": "Fennell Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3489,9 +3384,9 @@
     "name": "J.L. Hayward Logistics",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3499,9 +3394,9 @@
     "name": "Heritage Truck Lines Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3509,9 +3404,9 @@
     "name": "Fairview Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3519,9 +3414,9 @@
     "name": "Congil Truck Lines Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3529,9 +3424,9 @@
     "name": "Van L Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3539,9 +3434,9 @@
     "name": "Killins Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3549,9 +3444,9 @@
     "name": "Kleen Transport Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3559,9 +3454,9 @@
     "name": "Countryside Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3569,9 +3464,9 @@
     "name": "ROWCLIFFE TRUCKING",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3579,9 +3474,9 @@
     "name": "Task Force Transport & Logistics",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3589,9 +3484,9 @@
     "name": "JF Hauling",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3599,9 +3494,9 @@
     "name": "J. Verbruggen Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3609,9 +3504,9 @@
     "name": "Braniff Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3619,9 +3514,9 @@
     "name": "Thur Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3629,9 +3524,9 @@
     "name": "Apexx Dump Services",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3639,9 +3534,9 @@
     "name": "Sandham Transport",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3649,9 +3544,9 @@
     "name": "Dino Trucking Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3659,9 +3554,9 @@
     "name": "Sauder Transport Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3669,9 +3564,9 @@
     "name": "Aarts Trucking Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3679,9 +3574,9 @@
     "name": "PK Clark Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3689,9 +3584,9 @@
     "name": "DLH TRANSPORTATION INC.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3699,9 +3594,9 @@
     "name": "Warner Transport Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3709,9 +3604,9 @@
     "name": "Jacobs Transportation",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3719,9 +3614,9 @@
     "name": "Paradigm Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3729,9 +3624,9 @@
     "name": "Jim Brown & Sons Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3739,9 +3634,9 @@
     "name": "Dallas Haul Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3749,9 +3644,9 @@
     "name": "TS Trucking Services Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3759,9 +3654,9 @@
     "name": "Floyd Gibbons Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3769,9 +3664,9 @@
     "name": "DRiFT TRUCKLINE",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3779,9 +3674,9 @@
     "name": "Rekare Excavating & Trucking Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3789,9 +3684,9 @@
     "name": "Huron Hauling & Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3799,9 +3694,9 @@
     "name": "Moir-Ferriss Machinery Moving Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3809,9 +3704,9 @@
     "name": "Rene Blain Trucking Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3819,9 +3714,9 @@
     "name": "Sykes Trucking Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3829,9 +3724,9 @@
     "name": "BGO ENVIRO",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3839,9 +3734,9 @@
     "name": "All Clear Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3849,9 +3744,9 @@
     "name": "JFM Environmental Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3859,9 +3754,9 @@
     "name": "Ontario Spill Response Environmental Services",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3869,9 +3764,9 @@
     "name": "Restoranation Environmental Services Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3879,9 +3774,9 @@
     "name": "Reitzel Bros by AGS Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3889,9 +3784,9 @@
     "name": "Schouten Environmental Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3899,9 +3794,9 @@
     "name": "ZERO ENVIRONMENTAL INC",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3909,9 +3804,9 @@
     "name": "FPR ENVIRONMENTAL",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3919,9 +3814,9 @@
     "name": "A & A Environmental Consultants Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3929,9 +3824,9 @@
     "name": "MSN Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3939,9 +3834,9 @@
     "name": "Pure Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3949,9 +3844,9 @@
     "name": "CFC Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3959,9 +3854,9 @@
     "name": "Environmentall Contracting Svc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3969,9 +3864,9 @@
     "name": "Access Environmental Solutions",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3979,9 +3874,9 @@
     "name": "Enspec Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3989,9 +3884,9 @@
     "name": "Enviro-Stewards Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -3999,9 +3894,9 @@
     "name": "BF Environmental Consultants Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4009,9 +3904,9 @@
     "name": "Barker Environmental Consulting Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4019,9 +3914,9 @@
     "name": "Peritus Environmental Consultants Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4029,9 +3924,9 @@
     "name": "EcoTec Environmental Consultants Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4039,9 +3934,9 @@
     "name": "AEG Aisling Environmental Group Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4049,9 +3944,9 @@
     "name": "T Harris Environmental Management Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4059,9 +3954,9 @@
     "name": "Sendex Environmental Corporation",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4069,9 +3964,9 @@
     "name": "C3 Environmental Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4079,9 +3974,9 @@
     "name": "CJ Environmental Corp.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4089,9 +3984,9 @@
     "name": "C T Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4099,9 +3994,9 @@
     "name": "Rubicon Environmental",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4109,9 +4004,9 @@
     "name": "MONARCH Environmental Consulting Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4119,9 +4014,9 @@
     "name": "CXK Environmental Consulting",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4129,9 +4024,9 @@
     "name": "Complete Cutting & Coring Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4139,9 +4034,9 @@
     "name": "VANBRENK CONCRETE CUTTING & CORING",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4149,9 +4044,9 @@
     "name": "Adams Concrete Cutting & Coring Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4159,9 +4054,9 @@
     "name": "Hanlon Concrete Cutting & Coring",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4169,9 +4064,9 @@
     "name": "Lions Concrete Cutting & Coring Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4179,9 +4074,9 @@
     "name": "RDK Concrete Cutting & Coring",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4189,9 +4084,9 @@
     "name": "London & District Concrete Services Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4199,9 +4094,9 @@
     "name": "DGM Cutting Coring Scanning",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4209,9 +4104,9 @@
     "name": "CleanCrete Cutting Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4219,9 +4114,9 @@
     "name": "Concretus Specialties Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4229,9 +4124,9 @@
     "name": "Milligans Concrete Cutting & Coring",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4239,9 +4134,9 @@
     "name": "East Elgin Concrete Forming Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4249,9 +4144,9 @@
     "name": "Concurb concrete",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4259,9 +4154,9 @@
     "name": "Rangar Concrete Forming",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4269,9 +4164,9 @@
     "name": "Q Concrete Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4279,9 +4174,9 @@
     "name": "Onsite Cutting & Drilling",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4289,9 +4184,9 @@
     "name": "Concrete Works Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4299,9 +4194,9 @@
     "name": "Platinum Concrete Forming",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4309,9 +4204,9 @@
     "name": "C J Pink Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4319,9 +4214,9 @@
     "name": "Papak Concrete, Sawcutting & Drilling Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4329,9 +4224,9 @@
     "name": "AJR Concrete",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4339,9 +4234,9 @@
     "name": "CDN Concrete",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4349,9 +4244,9 @@
     "name": "Sturdy Formed Concrete Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4359,9 +4254,9 @@
     "name": "Country Rock Concrete",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4369,9 +4264,9 @@
     "name": "Precision Curb Cutting Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4379,9 +4274,9 @@
     "name": "Concrete Systems",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4389,9 +4284,9 @@
     "name": "Countryside Concrete Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4399,9 +4294,9 @@
     "name": "Carden Concrete",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4409,9 +4304,9 @@
     "name": "JJM Concrete Grooving",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4419,9 +4314,9 @@
     "name": "Cronin Poured Concrete Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4429,9 +4324,9 @@
     "name": "Power Foundation Systems Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4439,9 +4334,9 @@
     "name": "James Donn Piling",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4449,9 +4344,9 @@
     "name": "Weatherall Dock & Dredge Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4459,9 +4354,9 @@
     "name": "Pro Post Foundations LK",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4469,9 +4364,9 @@
     "name": "KB Shoring",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4479,9 +4374,9 @@
     "name": "Postech Screw Piles Grey-Bruce & Dufferin",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4489,9 +4384,9 @@
     "name": "South West Piling Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4499,9 +4394,9 @@
     "name": "PilePro",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4509,9 +4404,9 @@
     "name": "Gordon's Shoreline Marine",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4519,9 +4414,9 @@
     "name": "Williams Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4529,9 +4424,9 @@
     "name": "Marquardt Farm Drainage Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4539,9 +4434,9 @@
     "name": "Cook Mark Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4549,9 +4444,9 @@
     "name": "Stevens Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4559,9 +4454,9 @@
     "name": "Pro-Drainage Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4569,9 +4464,9 @@
     "name": "Roth Drainage Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4579,9 +4474,9 @@
     "name": "KMM Farm Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4589,9 +4484,9 @@
     "name": "A W F Contractors Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4599,9 +4494,9 @@
     "name": "McCutcheon Farm Drainage Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4609,9 +4504,9 @@
     "name": "Brickman Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4619,9 +4514,9 @@
     "name": "Dan McGee and Son Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4629,9 +4524,9 @@
     "name": "Martin Drainage Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4639,9 +4534,9 @@
     "name": "Kuepfer Farm Drainage Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4649,9 +4544,9 @@
     "name": "Dryden Drainage Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4659,9 +4554,9 @@
     "name": "TDS Turf Drainage Systems",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4669,9 +4564,9 @@
     "name": "Weigel Drainage Ltd",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4679,9 +4574,9 @@
     "name": "A & E Farm Drainage Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4689,9 +4584,9 @@
     "name": "R J Vance Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4699,9 +4594,9 @@
     "name": "Mahon Drainage Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4709,9 +4604,9 @@
     "name": "Edgewater Sewer Services Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4719,9 +4614,9 @@
     "name": "Windsor Drainage",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4729,9 +4624,9 @@
     "name": "Guelph Hydrovac",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4739,9 +4634,9 @@
     "name": "Ferrari Hydro Vac Services Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4749,9 +4644,9 @@
     "name": "Super Sucker Hydro Vac Service Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4759,9 +4654,9 @@
     "name": "Cyclone Hydrovac Services Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4769,9 +4664,9 @@
     "name": "VacTruck Ontario",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4779,9 +4674,9 @@
     "name": "Badger Daylighting",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4789,9 +4684,9 @@
     "name": "A-1 Hydrovac Contracting Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4799,8 +4694,8 @@
     "name": "Hurricane Hydrovac",
     "city": "Location unverified",
     "missing": [
-      "address",
-      "website"
+      "website",
+      "address"
     ]
   },
   {
@@ -4808,9 +4703,9 @@
     "name": "DOYLE SERVICES INC.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4818,9 +4713,9 @@
     "name": "BAT Hydrovac Solutions Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4828,9 +4723,9 @@
     "name": "Landshark Drilling",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4838,9 +4733,9 @@
     "name": "Sturrock Construction",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4848,9 +4743,9 @@
     "name": "LC Excavating Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4858,9 +4753,9 @@
     "name": "Mike Lichti Contracting",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4868,9 +4763,9 @@
     "name": "Larry's Backhoe Service Limited",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4878,9 +4773,9 @@
     "name": "Louie Kay Excavation INC",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4888,9 +4783,9 @@
     "name": "J&J Miller Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4898,9 +4793,9 @@
     "name": "Ace Strong Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4908,9 +4803,9 @@
     "name": "D J Kuepfer & Family Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4918,9 +4813,9 @@
     "name": "Miller Brothers Mini Excavation Ltd.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4928,9 +4823,9 @@
     "name": "Shilson Excavation & Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4938,9 +4833,9 @@
     "name": "Hayter Excavating Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4948,9 +4843,9 @@
     "name": "Marshall Excavating Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4958,9 +4853,9 @@
     "name": "TSL Excavating Corp",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4968,9 +4863,9 @@
     "name": "Diesel Excavation INC",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4978,9 +4873,9 @@
     "name": "L.P. Dozer Service Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4988,9 +4883,9 @@
     "name": "Chuckles Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -4998,9 +4893,9 @@
     "name": "Sun County Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5008,9 +4903,9 @@
     "name": "Rottier Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5018,9 +4913,9 @@
     "name": "VanDriel Excavating Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5028,9 +4923,9 @@
     "name": "Overholt Excavating Services Inc",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5038,9 +4933,9 @@
     "name": "Vroom Excavating & Trucking",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5048,9 +4943,9 @@
     "name": "Stamml Inc. Excavating",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5058,9 +4953,9 @@
     "name": "CT Excavation",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5068,9 +4963,9 @@
     "name": "RJM Excavating inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
     ]
   },
   {
@@ -5078,9 +4973,241 @@
     "name": "Specialty Excavating Inc.",
     "city": "Location unverified",
     "missing": [
+      "website",
       "phone",
-      "address",
-      "website"
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0600",
+    "name": "Vanguard Alliance",
+    "city": "London",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0602",
+    "name": "PROREIT",
+    "city": "Woodstock",
+    "missing": [
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0603",
+    "name": "Servall Property Management",
+    "city": "Aylmer",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0604",
+    "name": "Chippewa Industrial Developments Ltd.",
+    "city": "Sarnia",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0605",
+    "name": "TW Properties",
+    "city": "Cambridge",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0606",
+    "name": "Rosati Group",
+    "city": "Windsor",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0607",
+    "name": "BlueStone Properties",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0608",
+    "name": "Davpart Inc.",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0609",
+    "name": "Dream Industrial REIT",
+    "city": "Cambridge",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0610",
+    "name": "CanFirst Capital Management",
+    "city": "Cambridge",
+    "missing": [
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0611",
+    "name": "Crestpoint Real Estate Investments",
+    "city": "Kitchener",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0612",
+    "name": "West Wind Properties",
+    "city": "Cambridge",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0613",
+    "name": "MAI Properties Inc.",
+    "city": "Cambridge",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0614",
+    "name": "Custom Properties",
+    "city": "Cambridge",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0615",
+    "name": "Unbun Land Holdings Inc.",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0616",
+    "name": "90 Charterhouse NDB Limited",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0617",
+    "name": "3600 White Oak Road Inc.",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0618",
+    "name": "2820810 Ontario Inc.",
+    "city": "Cambridge",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0619",
+    "name": "2535002 Ontario Inc.",
+    "city": "Brantford",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0620",
+    "name": "300 Henry Street (Brantford) Inc.",
+    "city": "Brantford",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0621",
+    "name": "Jim Pattison Developments Ltd.",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0622",
+    "name": "234 Exeter Inc.",
+    "city": "London",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0623",
+    "name": "Gunther Mele",
+    "city": "Brantford",
+    "missing": [
+      "website",
+      "phone"
+    ]
+  },
+  {
+    "id": "SOCI-0624",
+    "name": "New Hope Properties",
+    "city": "Cambridge",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0625",
+    "name": "Buildcraft Leasing",
+    "city": "Cambridge",
+    "missing": [
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "id": "SOCI-0627",
+    "name": "HOOPP / iPort industrial portfolio",
+    "city": "Cambridge",
+    "missing": [
+      "phone",
+      "address"
     ]
   }
 ]
