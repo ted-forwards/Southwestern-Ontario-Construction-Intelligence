@@ -20,3 +20,37 @@
 
 ## Interpretation
 Evidence score, opportunity screening and research completeness measure different things. Missing evidence is not evidence of low risk. Do not present inferred coverage categories as underwriting recommendations. Follow organizational privacy and CASL procedures.
+
+
+## Industry-specific outreach templates
+
+Use these as human-reviewed call preparation or draft messages only after confirming an authorized outreach channel and lawful basis. Replace bracketed details with verified facts; omit any unsupported trigger. Never imply an existing relationship, coverage gap, or confirmed insurance need.
+
+| Sector | Suggested role (not a verified person) | Reason to initiate a conversation | Discovery question |
+|---|---|---|---|
+| Industrial property owners and operators | Asset manager, CFO, property manager | Portfolio or tenant changes | How are property values, rental income interruption and tenant insurance obligations reviewed? |
+| General contractors | Owner, controller, risk manager | Publicly documented project or tender | How do you coordinate project coverage, subcontractor certificates and bonding? |
+| Excavation and civil construction | Operations manager, owner | Equipment-intensive operations | How do you manage equipment, underground utility and pollution exposures? |
+| Electrical and mechanical trades | Owner, operations manager | Installation and service contracts | How are installation materials, completed operations and design responsibilities handled? |
+| Trucking and logistics | Fleet manager, controller | Fleet or cargo operations | How do you review fleet, cargo and business interruption exposures? |
+| Manufacturing and fabrication | Plant manager, CFO | Production and equipment dependencies | How do you plan for machinery breakdown, downtime and product liability? |
+| Roofing and restoration | Owner, risk manager | Worksite and completed operations | How are hot work, water damage and subcontractor controls managed? |
+| Equipment rental | Owner, fleet manager | Rental and transport operations | How are rented assets, transit and customer damage responsibilities addressed? |
+
+### Example introductory call
+
+“Hello, I’m [name] with BFL. May I speak with the person responsible for [relevant function]? We work with businesses in [sector] and would welcome a conversation about [sector-specific discovery topic]. Is that something your team would be interested in discussing?”
+
+### Example written introduction
+
+Subject: Insurance discussion for [company]
+
+Hello [verified business contact],
+
+I'm [name] with BFL. [Optional verified public business development, with source checked.] We would welcome an opportunity to discuss how your team approaches [sector-specific topic]. Would a short introductory conversation be useful?
+
+[Approved signature and required identification, contact and unsubscribe information]
+
+### Review before use
+
+Confirm the company and role, verify any factual trigger, document the lawful basis in an authorized private system, and follow BFL-approved identification and unsubscribe procedures where applicable. Do not send automatically. Respect opt-outs and existing broker relationships. These are discovery prompts, not coverage recommendations.
