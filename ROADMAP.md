@@ -8,8 +8,8 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [ ] 1.1 Conduct live desktop browser review of all eight existing pages
 - [ ] 1.2 Test mobile layouts, navigation and responsive tables — in progress: Desktop and mobile smoke tests passed; visual layout and responsive table review outstanding.
-- [ ] 1.3 Test every search, filter, export and company profile link — in progress: Company profile smoke test added; broader filters and exports still need testing.
-- [ ] 1.4 Review GitHub Actions results and resolve errors — in progress: Three browser failures followed database growth to 625; hardcoded 597 assertion replaced with actual master length in fded411. New browser result pending.
+- [ ] 1.3 Test every search, filter, export and company profile link — in progress: Added browser checks for territory CSV download and company print action in 95bbeed; broader interaction coverage remains.
+- [x] 1.4 Review GitHub Actions results and resolve errors — implemented: Latest pre-change main 86c881c passed browser 46448127236, static QA 46448127284 and Pages 46448126962; previous hardcoded count failure resolved.
 - [ ] 1.5 Confirm consistent scoring methodologies — in progress: Five pages share exposure classification; evidence rankings remain explicitly distinct from provisional opportunity screening. Regression tests added.
 - [x] 1.6 Consolidate duplicated JavaScript into shared modules — implemented: Shared intelligence-core.js now used by five pages; static QA passed on earlier four-page refactor; final runtime verification tracked separately.
 - [x] 1.7 Add automated browser-based functional tests — implemented: Playwright desktop/mobile smoke workflow passed run 46202156525; broader interaction coverage remains task 1.3.
@@ -56,7 +56,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 - [ ] 5.4 Identify underserved markets and research gaps — in progress: Missing contact routes and unassigned records shown; market coverage cannot be inferred from database counts alone.
 - [ ] 5.5 Build industry-specific concentration maps
 - [ ] 5.6 Create insurance opportunity heatmaps with appropriate aggregation
-- [ ] 5.7 Develop territory prospect lists and management reports — in progress: Territory list browser test passed; CSV download contents still need verification.
+- [ ] 5.7 Develop territory prospect lists and management reports — in progress: Territory CSV filename, header, row count and selected territory assertions added in 95bbeed; execution pending.
 - [x] 5.8 Add territory filters to Executive and Insurance dashboards — implemented: Insurance and Executive territory filter browser tests passed run 46204485254.
 
 ## 6. Procurement intelligence expansion (High)
@@ -106,7 +106,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 ## 10. Market expansion and competitive intelligence (Medium)
 
 - [ ] 10.1 Identify additional companies through permitted public sources
-- [ ] 10.2 Expand toward 1,000 researched companies — in progress: Published November 29 monitoring snapshot records 625 companies toward 1,000; research completeness remains outstanding.
+- [ ] 10.2 Expand toward 1,000 researched companies — in progress: Main master database contains 628 companies on November 30; research completeness remains outstanding.
 - [ ] 10.3 Research associations and contractor directories
 - [ ] 10.4 Identify parents, acquisitions and corporate relationships
 - [ ] 10.5 Analyze regional industry concentrations
@@ -118,7 +118,7 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 - [x] 11.1 Execute and verify first monitoring workflow — implemented: Monitoring run 46204007944 succeeded; data/monitoring.json confirmed published.
 - [x] 11.2 Establish reliable daily snapshot baseline — implemented: Initial baseline dated 2026-11-28 published with 597 companies, 325 routes and 199 addresses; ongoing cadence still requires observation.
-- [ ] 11.3 Validate change detection and retention rules — in progress: Published monitoring snapshot 2026-11-29T22:40:35Z contains two daily baselines and added-company events; retention regression execution not verified.
+- [x] 11.3 Validate change detection and retention rules — implemented: QA run 46448127284 passed site-audit workflow including test_monitor.py baseline, changes and 90-day retention regression; published November 29 snapshot confirms two daily baselines.
 - [ ] 11.4 Track new contacts and verified research improvements — in progress: Monitoring snapshot tracks contact-route totals and research dates (337 routes, zero research dates on November 29); field-level verified contact changes still need validation.
 - [ ] 11.5 Track new awards and procurement changes
 - [ ] 11.6 Add opportunity ranking change detection
@@ -138,9 +138,9 @@ Historical baseline counts are not a fresh audit. Pending review does not mean a
 
 ## 13. Sales enablement tools (High)
 
-- [ ] 13.1 Build standardized downloadable company briefs — in progress: Company profile browser smoke tests passed run 46202449156; print/PDF output still needs review.
-- [ ] 13.2 Develop daily recommended prospect research list — in progress: Daily scheduled generator and top-ten Research Centre list implemented; first scheduled execution and deployment pending.
-- [ ] 13.3 Create tailored introductory call preparation guides — in progress: Company profiles now provide suggested decision-maker roles and introductory call preparation; browser verification pending.
+- [ ] 13.1 Build standardized downloadable company briefs — in progress: Print button invocation regression added in 95bbeed; actual PDF layout review remains outstanding.
+- [x] 13.2 Develop daily recommended prospect research list — implemented: November 29 decision-maker queue snapshot published with 224 companies; latest browser smoke run 46448127236 passed Research Centre. Individual role completion remains task 3.8.
+- [ ] 13.3 Create tailored introductory call preparation guides — in progress: Introductory call guidance exists; explicit browser assertions for guidance and suggested-role disclaimer added in 95bbeed; execution pending.
 - [x] 13.4 Generate company-specific insurance discovery questionnaires — implemented: Company profile sector-based discovery questions implemented; latest browser and static QA passed run 46203784260 and 46203784276; question relevance remains subject to human review.
 - [x] 13.5 Develop industry-specific outreach templates — implemented: USER-GUIDE.md includes eight sector-specific role, reason and discovery templates plus call and written introductions; human review and lawful outreach required. Commit 76b47f2.
 - [x] 13.6 Create pre-meeting research checklist — implemented: USER-GUIDE.md includes practical pre-meeting checklist.
