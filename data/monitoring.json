@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:40:35.316597+00:00",
+  "updated": "2026-12-01T06:52:19.243921+00:00",
   "baseline": "2026-11-28",
   "history": [
     {
@@ -16,6 +16,14 @@
       "contactRoutes": 337,
       "addresses": 220,
       "researchDates": 0,
+      "recordedAwards": 3
+    },
+    {
+      "date": "2026-12-01",
+      "companies": 628,
+      "contactRoutes": 340,
+      "addresses": 222,
+      "researchDates": 10,
       "recordedAwards": 3
     }
   ],
@@ -635,13 +643,182 @@
         "employeeEvidence",
         "fleetSize"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0001",
+      "name": "J-AAR Civil Infrastructures",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0002",
+      "name": "Bre-Ex Construction",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0003",
+      "name": "L82 Construction",
+      "type": "updated",
+      "fields": [
+        "address",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0004",
+      "name": "Van Bree Infrastructure",
+      "type": "updated",
+      "fields": [
+        "address",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0005",
+      "name": "VanRooyen Earthmoving",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate",
+        "employeeEvidence"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0006",
+      "name": "PV-EX Construction",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate",
+        "employeeEvidence"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0007",
+      "name": "Birnam Excavating",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0009",
+      "name": "Blue-Con Construction",
+      "type": "updated",
+      "fields": [
+        "address",
+        "contact",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0010",
+      "name": "Omega Contractors",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0012",
+      "name": "Elgin Construction",
+      "type": "updated",
+      "fields": [
+        "contact",
+        "lastResearchDate"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0626",
+      "name": "Intermarket Properties",
+      "type": "added",
+      "fields": [
+        "name",
+        "city",
+        "sector",
+        "phone",
+        "website",
+        "address",
+        "contact",
+        "contactEvidence",
+        "lastResearchDate",
+        "score",
+        "confidence",
+        "procurementStatus",
+        "employeeEvidence",
+        "fleetSize"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0627",
+      "name": "HOOPP / iPort industrial portfolio",
+      "type": "added",
+      "fields": [
+        "name",
+        "city",
+        "sector",
+        "phone",
+        "website",
+        "address",
+        "contact",
+        "contactEvidence",
+        "lastResearchDate",
+        "score",
+        "confidence",
+        "procurementStatus",
+        "employeeEvidence",
+        "fleetSize"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": "SOCI-0628",
+      "name": "Dancor Construction",
+      "type": "added",
+      "fields": [
+        "name",
+        "city",
+        "sector",
+        "phone",
+        "website",
+        "address",
+        "contact",
+        "contactEvidence",
+        "lastResearchDate",
+        "score",
+        "confidence",
+        "procurementStatus",
+        "employeeEvidence",
+        "fleetSize"
+      ]
     }
   ],
   "weekly": {
-    "from": "2026-11-23",
-    "changedCompanies": 28,
-    "events": 28,
-    "added": 28,
-    "procurementChanges": 28
+    "from": "2026-11-25",
+    "changedCompanies": 41,
+    "events": 41,
+    "added": 31,
+    "procurementChanges": 31
   }
 }
