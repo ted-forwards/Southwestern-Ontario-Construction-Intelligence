@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-12-01T06:00:24.541168+00:00",
   "metrics": {
-    "Companies": 597,
-    "Recorded contact routes": 325,
-    "Recorded addresses": 199,
-    "Recorded research dates": 0,
+    "Companies": 628,
+    "Recorded contact routes": 340,
+    "Recorded addresses": 222,
+    "Recorded research dates": 10,
     "Linked procurement records": 23,
     "Marked verified procurement records": 0
   },
@@ -15,23 +15,27 @@
     ],
     [
       "London",
-      51
+      60
     ],
     [
       "Aylmer",
-      18
+      20
     ],
     [
       "St. Thomas",
       15
     ],
     [
+      "Cambridge",
+      14
+    ],
+    [
       "Woodstock",
-      8
+      9
     ],
     [
       "Sarnia",
-      8
+      9
     ],
     [
       "Dorchester",
@@ -39,14 +43,18 @@
     ],
     [
       "Windsor",
+      7
+    ],
+    [
+      "Brantford",
+      7
+    ],
+    [
+      "Tillsonburg",
       6
     ],
     [
       "Waterloo Region (market)",
-      5
-    ],
-    [
-      "Tillsonburg",
       5
     ],
     [
@@ -59,6 +67,10 @@
     ],
     [
       "Waterloo",
+      4
+    ],
+    [
+      "Kitchener",
       4
     ],
     [
@@ -75,18 +87,6 @@
     ],
     [
       "Thamesville",
-      3
-    ],
-    [
-      "Brantford",
-      3
-    ],
-    [
-      "Cambridge",
-      3
-    ],
-    [
-      "Kitchener",
       3
     ],
     [
@@ -436,6 +436,10 @@
       30
     ],
     [
+      "Industrial property and multi-tenant facilities",
+      30
+    ],
+    [
       "Crushing and demolition",
       24
     ],
@@ -558,9 +562,19 @@
     [
       "Demolition",
       1
+    ],
+    [
+      "Industrial and commercial construction",
+      1
     ]
   ],
-  "weeklyChanges": null,
-  "monitorUpdated": null,
-  "note": "Initial snapshot generated from master data; missing monitoring history is not zero activity."
+  "weeklyChanges": {
+    "from": "2026-11-23",
+    "changedCompanies": 28,
+    "events": 28,
+    "added": 28,
+    "procurementChanges": 28
+  },
+  "monitorUpdated": "2026-11-29T22:40:35.316597+00:00",
+  "note": "Recorded evidence only. Missing monitoring history is not zero activity."
 }
