@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-11-29",
+  "snapshot": "2026-12-01",
   "note": "Research targets, not verified people or consent. Role completion is not tracked in this generated snapshot.",
   "companies": [
     {
@@ -7,7 +7,7 @@
       "name": "J-AAR Civil Infrastructures",
       "city": "London",
       "screening": 90,
-      "completeness": 5,
+      "completeness": 6,
       "roles": [
         "Owner / president",
         "Finance / controller",
@@ -68,35 +68,9 @@
       "status": "pending role verification"
     },
     {
-      "id": "SOCI-0005",
-      "name": "VanRooyen Earthmoving",
-      "city": "Woodstock",
-      "screening": 65,
-      "completeness": 4,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
       "id": "SOCI-0008",
       "name": "291 Construction",
       "city": "Dorchester",
-      "screening": 65,
-      "completeness": 4,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
-      "id": "SOCI-0010",
-      "name": "Omega Contractors",
-      "city": "London",
       "screening": 65,
       "completeness": 4,
       "roles": [
@@ -146,9 +120,9 @@
       "status": "pending role verification"
     },
     {
-      "id": "SOCI-0002",
-      "name": "Bre-Ex Construction",
-      "city": "London",
+      "id": "SOCI-0005",
+      "name": "VanRooyen Earthmoving",
+      "city": "Woodstock",
       "screening": 65,
       "completeness": 5,
       "roles": [
@@ -159,60 +133,8 @@
       "status": "pending role verification"
     },
     {
-      "id": "SOCI-0003",
-      "name": "L82 Construction",
-      "city": "London",
-      "screening": 65,
-      "completeness": 5,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
-      "id": "SOCI-0004",
-      "name": "Van Bree Infrastructure",
-      "city": "Warwick",
-      "screening": 65,
-      "completeness": 5,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
-      "id": "SOCI-0006",
-      "name": "PV-EX Construction",
-      "city": "London",
-      "screening": 65,
-      "completeness": 5,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
-      "id": "SOCI-0007",
-      "name": "Birnam Excavating",
-      "city": "Arkona",
-      "screening": 65,
-      "completeness": 5,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
-      "id": "SOCI-0009",
-      "name": "Blue-Con Construction",
+      "id": "SOCI-0010",
+      "name": "Omega Contractors",
       "city": "London",
       "screening": 65,
       "completeness": 5,
@@ -242,6 +164,84 @@
       "city": "Watford",
       "screening": 65,
       "completeness": 5,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0002",
+      "name": "Bre-Ex Construction",
+      "city": "London",
+      "screening": 65,
+      "completeness": 6,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0003",
+      "name": "L82 Construction",
+      "city": "London",
+      "screening": 65,
+      "completeness": 6,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0004",
+      "name": "Van Bree Infrastructure",
+      "city": "Warwick",
+      "screening": 65,
+      "completeness": 6,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0006",
+      "name": "PV-EX Construction",
+      "city": "London",
+      "screening": 65,
+      "completeness": 6,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0007",
+      "name": "Birnam Excavating",
+      "city": "Arkona",
+      "screening": 65,
+      "completeness": 6,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0009",
+      "name": "Blue-Con Construction",
+      "city": "London",
+      "screening": 65,
+      "completeness": 6,
       "roles": [
         "Owner / president",
         "Finance / controller",
@@ -1966,19 +1966,6 @@
       "status": "pending role verification"
     },
     {
-      "id": "SOCI-0012",
-      "name": "Elgin Construction",
-      "city": "St. Thomas",
-      "screening": 50,
-      "completeness": 5,
-      "roles": [
-        "Owner / president",
-        "Finance / controller",
-        "Operations / fleet / risk"
-      ],
-      "status": "pending role verification"
-    },
-    {
       "id": "SOCI-0014",
       "name": "Oxford Civil Group",
       "city": "Woodstock",
@@ -2114,6 +2101,19 @@
       "city": "London",
       "screening": 50,
       "completeness": 5,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0012",
+      "name": "Elgin Construction",
+      "city": "St. Thomas",
+      "screening": 50,
+      "completeness": 6,
       "roles": [
         "Owner / president",
         "Finance / controller",
@@ -2826,6 +2826,19 @@
     {
       "id": "SOCI-0306",
       "name": "King Drilling Ltd.",
+      "city": "London",
+      "screening": 40,
+      "completeness": 4,
+      "roles": [
+        "Owner / president",
+        "Finance / controller",
+        "Operations / fleet / risk"
+      ],
+      "status": "pending role verification"
+    },
+    {
+      "id": "SOCI-0628",
+      "name": "Dancor Construction",
       "city": "London",
       "screening": 40,
       "completeness": 4,
