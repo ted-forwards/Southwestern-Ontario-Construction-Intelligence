@@ -4,7 +4,7 @@
     "name": "J-AAR Civil Infrastructures",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Ryan Aarts; Sarhan Abu-Kwiek; Tom Wibberley; Public business phone: 519-652-2104",
+    "contact": "Ryan Aarts; Sarhan Abu-Kwiek; Tom Wibberley; Public business phone: 519-652-2104; Ryan Aarts (CEO); Brad Beattie (CFO); Michael Pratt (COO); Nishant Satish Sharma (Senior Manager, Asset and Logistics); Public business email: admin@j-aar.com",
     "owner": "Not verified",
     "features": "580+ team members; integrated heavy construction and concrete; $16.91M awarded tender; 15+ years listed; excavation (user-supplied listing)",
     "website": "https://j-aar.com/",
@@ -42,14 +42,31 @@
       "website": "https://j-aar.com",
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
-    }
+    },
+    "fieldResearchEvidence": [
+      {
+        "field": "contact",
+        "value": "Ryan Aarts (CEO); Brad Beattie (CFO); Michael Pratt (COO); Nishant Satish Sharma (Senior Manager, Asset and Logistics)",
+        "source": "https://j-aar.com/our-team",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "admin@j-aar.com",
+        "source": "https://j-aar.com/contact",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 2,
     "name": "Bre-Ex Construction",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Chris Brekelmans; Public business phone: 519-652-3225",
+    "contact": "Chris Brekelmans; Public business phone: 519-652-3225; Nathan McDaniel (CFO); Chris Brekelmans (Director of Finance); Cory Brekelmans (Director of Operations); Public business email: info@bre-ex.com",
     "owner": "Not verified",
     "features": "$12.90M bid on London infrastructure tender",
     "website": "https://www.bre-ex.com",
@@ -87,7 +104,24 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "4206 Raney Crescent",
-    "addressSource": "https://ldhca.com/ldhca-contractors/"
+    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "fieldResearchEvidence": [
+      {
+        "field": "contact",
+        "value": "Nathan McDaniel (CFO); Chris Brekelmans (Director of Finance); Cory Brekelmans (Director of Operations)",
+        "source": "https://bre-ex.com/our-team/",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "info@bre-ex.com",
+        "source": "https://bre-ex.com/contact/",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 3,
@@ -103,8 +137,8 @@
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
-    "address": "2070 Huron St",
-    "addressSource": "User-supplied Maps listing; unverified",
+    "address": "2070 Huron Street, Suite A, London, ON N5V 5A7",
+    "addressSource": "https://ldca.on.ca/members/?id=33463562",
     "id": "SOCI-0003",
     "phone": "519-649-1082",
     "researchStatus": "Existing evidence not independently reverified",
@@ -132,7 +166,17 @@
       "website": "https://l82construction.ca",
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
-    }
+    },
+    "fieldResearchEvidence": [
+      {
+        "field": "address",
+        "value": "2070 Huron Street, Suite A, London, ON N5V 5A7",
+        "source": "https://ldca.on.ca/members/?id=33463562",
+        "date": "2026-11-30",
+        "status": "Secondary source observed; official website not verified"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 4,
@@ -177,8 +221,8 @@
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
     },
-    "address": "7074 Nauvoo Road",
-    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "address": "7074 Nauvoo Road, Warwick Township, ON N0N 1J4",
+    "addressSource": "https://www.vanbree.ca/contact-vanbree",
     "contactEvidenceHistory": [
       {
         "phone": "519-828-3641",
@@ -188,14 +232,24 @@
         "source": "https://www.shcaon.com/contractors/",
         "status": "Published association listing; website not independently tested"
       }
-    ]
+    ],
+    "fieldResearchEvidence": [
+      {
+        "field": "address",
+        "value": "7074 Nauvoo Road, Warwick Township, ON N0N 1J4",
+        "source": "https://www.vanbree.ca/contact-vanbree",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 5,
     "name": "VanRooyen Earthmoving",
     "city": "Woodstock",
     "sector": "Earthworks",
-    "contact": "Not established; Public business phone: 519-424-2214",
+    "contact": "Not established; Public business phone: 519-424-2214; Public business email: info@vanrooyen.ca",
     "owner": "Not verified",
     "features": "$13.62M submitted bid for Innovation Park Approximately 100 employees as of 2020; over 80 pieces of equipment reported on corporate website.",
     "website": "https://vanrooyen.ca/",
@@ -220,7 +274,7 @@
     "confidence": "Provisional",
     "potentialExposure": "Equipment, fleet and contractor liability (inferred)",
     "procurementStatus": "Recorded bid; not award",
-    "employeeEvidence": "",
+    "employeeEvidence": "Approximately 100 employees as of 2020; over 80 equipment units reported (count date unspecified).",
     "fleetSize": null,
     "latitude": null,
     "longitude": null,
@@ -244,14 +298,31 @@
         "status": "Official corporate site checked"
       }
     ],
-    "websiteSource": "https://vanrooyen.ca/"
+    "websiteSource": "https://vanrooyen.ca/",
+    "fieldResearchEvidence": [
+      {
+        "field": "employeeEvidence",
+        "value": "Approximately 100 employees as of 2020; over 80 equipment units reported (count date unspecified).",
+        "source": "https://vanrooyen.ca/",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "info@vanrooyen.ca",
+        "source": "https://vanrooyen.ca/",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 6,
     "name": "PV-EX Construction",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Paul Van Oirshot; Public business phone: 519-652-4043",
+    "contact": "Paul Van Oirshot; Public business phone: 519-652-4043; Public business email: info@pvexconstruction.com",
     "owner": "Not verified",
     "features": "$15.26M submitted bid for Innovation Park; business representative also listed in regional heavy construction directory.; $9.939M submitted bid on Strathroy 2024148 (2024).; 20+ years listed; excavation (user-supplied listing)",
     "website": "https://www.pvexconstruction.com",
@@ -279,7 +350,7 @@
     "confidence": "Provisional",
     "potentialExposure": "Equipment, fleet and contractor liability (inferred)",
     "procurementStatus": "Recorded bid; not award",
-    "employeeEvidence": "",
+    "employeeEvidence": "Over 70 employees, over 50 equipment units and 11 trucks reported by company; count date unspecified.",
     "fleetSize": null,
     "latitude": null,
     "longitude": null,
@@ -290,15 +361,32 @@
       "website": "https://pvexconstruction.com",
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
-    }
+    },
+    "fieldResearchEvidence": [
+      {
+        "field": "employeeEvidence",
+        "value": "Over 70 employees, over 50 equipment units and 11 trucks reported by company; count date unspecified.",
+        "source": "https://pvexconstruction.com/about-pv-ex",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "info@pvexconstruction.com",
+        "source": "https://pvexconstruction.com/contact",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 7,
     "name": "Birnam Excavating",
     "city": "Arkona",
     "sector": "Earthworks",
-    "contact": "Kevin Van Bree; Bryan Van Bree; Public business phone: 519-828-3449",
-    "owner": "Not verified",
+    "contact": "Kevin Van Bree; Bryan Van Bree; Public business phone: 519-828-3449; Public business email: office@birnam.ca",
+    "owner": "Privately owned, family-run company; individual ownership not established.",
     "features": "$15.98M submitted bid for Innovation Park; business representative also listed in regional heavy construction directory.; $8.184M submitted bid on Strathroy 2024148 road reconstruction (2024).",
     "website": "https://www.birnam.ca",
     "source": "https://london.lillianskinner.ca/Meetings%2FInfrastructure%20and%20Corporate%20Services%20Committee%2F2025%2F02-24%2FAgenda_Revised.pdf",
@@ -346,7 +434,24 @@
         "source": "https://www.shcaon.com/contractors/",
         "status": "Published association listing; website not independently tested"
       }
-    ]
+    ],
+    "fieldResearchEvidence": [
+      {
+        "field": "owner",
+        "value": "Privately owned, family-run company; individual ownership not established.",
+        "source": "https://www.birnam.ca/",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "office@birnam.ca",
+        "source": "https://www.birnam.ca/contact/",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 8,
@@ -399,7 +504,7 @@
     "name": "Blue-Con Construction",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Gerald Devries; Brandon Haasen; Public business phone: 519-659-2400",
+    "contact": "Gerald Devries; Brandon Haasen; Public business phone: 519-659-2400; Public business email: info@bluecon.on.ca",
     "owner": "Not verified",
     "features": "$16.82M submitted bid for Innovation Park; 15+ years; excavation (user-supplied listing)",
     "website": "https://www.bluecon.on.ca",
@@ -408,8 +513,8 @@
     "revenue": "Not estimated",
     "value": "Not established",
     "why": "Review bonding capacity, contractor liability, equipment and fleet coverage.",
-    "address": "1995 Crumlin Rd",
-    "addressSource": "User-supplied Maps listing; unverified",
+    "address": "1995 Crumlin Sideroad, London, ON N5V 3B8",
+    "addressSource": "https://www.bluecon.on.ca/contact-us",
     "id": "SOCI-0009",
     "phone": "519-659-2400",
     "researchStatus": "Existing evidence not independently reverified",
@@ -437,14 +542,31 @@
       "website": "https://bluecon.on.ca",
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
-    }
+    },
+    "fieldResearchEvidence": [
+      {
+        "field": "address",
+        "value": "1995 Crumlin Sideroad, London, ON N5V 3B8",
+        "source": "https://www.bluecon.on.ca/contact-us",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "info@bluecon.on.ca",
+        "source": "https://www.bluecon.on.ca/contact-us",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 10,
     "name": "Omega Contractors",
     "city": "London",
     "sector": "Civil infrastructure",
-    "contact": "Tammy Cudney; Chris Dixon; Peter Medeiros; Public business phone: 519-652-6188",
+    "contact": "Tammy Cudney; Chris Dixon; Peter Medeiros; Public business phone: 519-652-6188; Chris Dixon (President, BBB listing; primary confirmation outstanding)",
     "owner": "Not verified",
     "features": "$17.37M submitted bid for Innovation Park; $9.520M submitted bid on Strathroy 2024148 (2024).",
     "website": "",
@@ -483,7 +605,17 @@
       "website": null,
       "source": "https://ldhca.com/ldhca-contractors/",
       "status": "Association directory; official website not independently checked"
-    }
+    },
+    "fieldResearchEvidence": [
+      {
+        "field": "contact",
+        "value": "Chris Dixon (President, BBB listing; primary confirmation outstanding)",
+        "source": "https://www.bbb.org/ca/on/london/profile/general-contractor/omega-contractors-inc-0187-15289",
+        "date": "2026-11-30",
+        "status": "Secondary source observed; official website not verified"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 11,
@@ -527,7 +659,7 @@
     "name": "Elgin Construction",
     "city": "St. Thomas",
     "sector": "Civil infrastructure",
-    "contact": "Brad DeCourcy; Public business phone: 519-631-5041",
+    "contact": "Brad DeCourcy; Public business phone: 519-631-5041; Anne-Marie Nicli (VP, finance and administration); Brad DeCourcy (President, operations and co-owner); Public business email: admin@elginconstruction.net",
     "owner": "Not verified",
     "features": "Heavy construction association member; user-supplied listing identifies Elgin Construction Company Limited, 80+ years in business, St. Thomas, 519-631-5041.; 80+ years; St. Thomas (user-supplied listing)",
     "website": "https://www.elginconstruction.net",
@@ -565,7 +697,24 @@
       "status": "Association directory; official website not independently checked"
     },
     "address": "140 Burwell Road",
-    "addressSource": "https://ldhca.com/ldhca-contractors/"
+    "addressSource": "https://ldhca.com/ldhca-contractors/",
+    "fieldResearchEvidence": [
+      {
+        "field": "contact",
+        "value": "Anne-Marie Nicli (VP, finance and administration); Brad DeCourcy (President, operations and co-owner)",
+        "source": "https://www.elginconstruction.net/our-team",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      },
+      {
+        "field": "contact",
+        "value": "admin@elginconstruction.net",
+        "source": "https://www.elginconstruction.net/our-team",
+        "date": "2026-11-30",
+        "status": "Official company source observed"
+      }
+    ],
+    "lastResearchDate": "2026-11-30"
   },
   {
     "rank": 13,
