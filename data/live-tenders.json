@@ -1,49 +1,13 @@
 {
-  "updated": "2026-12-15T11:39:31+00:00",
+  "updated": "2026-12-16T07:08:45+00:00",
   "source": "CanadaBuys",
   "health": {
     "sourceRows": 990,
-    "published": 61,
+    "published": 58,
     "duplicates": 0,
     "invalidUrls": 0
   },
   "records": [
-    {
-      "title": "2BH6218155/A - Apple 16-inch MacBook Pro with M5 Max Chip(space black) or equivalent for DND",
-      "id": "SSC-26-00035676:T",
-      "buyer": "Shared Services Canada",
-      "region": "*Canada\n*Ontario (except NCR)",
-      "closes": "2026-12-16T14:00:00",
-      "url": "",
-      "construction": false,
-      "source": "CanadaBuys",
-      "status": "open notice",
-      "category": "*GD"
-    },
-    {
-      "title": "Mobility Medical Devices & Supplies",
-      "id": "WS5816036092-Doc6005382632",
-      "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Ontario (except NCR)",
-      "closes": "2026-12-16T14:00:00",
-      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032333?anId=ANONYMOUS",
-      "construction": false,
-      "source": "CanadaBuys",
-      "status": "open notice",
-      "category": "*GD"
-    },
-    {
-      "title": "23240-270312 Hot Extractive Gas Analyzer System RFP",
-      "id": "WS5828794590-Doc5986355866",
-      "buyer": "Department of Public Works and Government Services (PSPC)",
-      "region": "*Ontario (except NCR)",
-      "closes": "2026-12-16T14:00:00",
-      "url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031454?anId=ANONYMOUS",
-      "construction": false,
-      "source": "CanadaBuys",
-      "status": "open notice",
-      "category": "*GD"
-    },
     {
       "title": "Red Hat Enterprise Linux for DND",
       "id": "SSC-26-00035695:T",
