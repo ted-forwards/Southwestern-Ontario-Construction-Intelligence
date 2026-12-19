@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:31:10.680534+00:00",
+  "updated": "2026-12-19T19:50:00.412615+00:00",
   "baseline": "2026-11-28",
   "history": [
     {
@@ -148,6 +148,14 @@
     },
     {
       "date": "2026-12-18",
+      "companies": 628,
+      "contactRoutes": 340,
+      "addresses": 222,
+      "researchDates": 10,
+      "recordedAwards": 3
+    },
+    {
+      "date": "2026-12-19",
       "companies": 628,
       "contactRoutes": 340,
       "addresses": 222,
@@ -943,7 +951,7 @@
     }
   ],
   "weekly": {
-    "from": "2026-12-12",
+    "from": "2026-12-13",
     "changedCompanies": 0,
     "events": 0,
     "added": 0,
