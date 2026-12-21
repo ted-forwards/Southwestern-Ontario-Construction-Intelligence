@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:09:20.588113+00:00",
+  "generated": "2026-12-21T22:42:41.640900+00:00",
   "metrics": {
     "Companies": 628,
     "Recorded contact routes": 340,
@@ -569,12 +569,12 @@
     ]
   ],
   "weeklyChanges": {
-    "from": "2026-12-08",
+    "from": "2026-12-14",
     "changedCompanies": 0,
     "events": 0,
     "added": 0,
     "procurementChanges": 0
   },
-  "monitorUpdated": "2026-12-14T06:26:21.336034+00:00",
+  "monitorUpdated": "2026-12-20T20:03:26.342500+00:00",
   "note": "Recorded evidence only. Missing monitoring history is not zero activity."
 }
